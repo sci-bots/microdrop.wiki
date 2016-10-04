@@ -10,7 +10,9 @@
 
 ## **Launch** ##
 
-After installing, MicroDrop can be **launched** using the **"MicroDrop"** shortcut.
+After installing, MicroDrop can be **launched** using the **"MicroDrop"** shortcut (see shortcuts below).
+
+![MicroDrop shortcuts](images/microdrop-shortcuts.png)
 
 ## **Import** profile ##
 
