@@ -1,3 +1,7 @@
+= '''WARNGIN''' These instructions are out of date.  Linux is not currently supported =
+
+------------
+
 = Setting up the development environment on Ubuntu 12.04 =
 
 First you will need to install git (version control software).
