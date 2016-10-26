@@ -1,4 +1,4 @@
-= '''WARNGIN''' These instructions are out of date.  Linux is not currently supported =
+= '''WARNING''' These instructions are out of date.  Linux is not currently supported =
 
 ------------
 
