@@ -1,5 +1,7 @@
-{{{
-#!md
+# **WARNING** PortablePython support has been deprecated in favour of [Miniconda](http://conda.pydata.org/miniconda.html)
+
+
+***
 
 # Overview #
 
@@ -47,4 +49,3 @@ While the packages listed in the previous section are not included in PortablePy
 [3]: http://pyvisa.readthedocs.org/en/latest/
 [4]: /microdrop/ticket/144
 [5]: http://legroom.net/software/uniextract
-}}}
