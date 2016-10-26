@@ -1,0 +1,21 @@
+= How to edit the Windows path =
+
+== Windows Vista/7 ==
+
+# Open up the Windows Start menu and right click on "Computer".
+# Choose "Properties" from the menu.
+# Click on "Advanced system settings" link.
+# Click the "Environment Variables..." button.
+# From the "System variables" list select the "Path" variable and click on the "Edit..." button.
+# Add any additional paths to the "Variable value" list separating paths with a semicolon.
+# Click "OK" to close all dialog boxes.
+
+== Windows XP ==
+
+# Open up the Windows Start menu and right click on "My Computer".
+# Choose "Properties" from the menu.
+# Select the "Advanced" tab.
+# Click the "Environment Variables" button.
+# From the "System variables" list select the "Path" variable and click on the "Edit" button.
+# Add any additional paths to the "Variable value" list separating paths with a semicolon.
+# Click "OK" to close all dialog boxes.
