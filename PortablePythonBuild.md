@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [**WARNING** PortablePython support has been deprecated in favour of Miniconda](#warning-portablepython-support-has-been-deprecated-in-favour-of-miniconda)
+- [Overview](#overview)
+- [PortablePython: MicroDrop edition](#portablepython-microdrop-edition)
+  - [Creating a custom PortablePython build with Microdrop binary dependencies](#creating-a-custom-portablepython-build-with-microdrop-binary-dependencies)
+    - [Supported packages](#supported-packages)
+    - [Unsupported packages](#unsupported-packages)
+    - [Including custom dependencies in PortablePython build](#including-custom-dependencies-in-portablepython-build)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # **WARNING** PortablePython support has been deprecated in favour of [Miniconda](http://conda.pydata.org/miniconda.html)
 
 
