@@ -1,0 +1,96 @@
+[[PageOutline(1-2, UserGuide)]]
+
+== Downloading the Microdrop software ==
+
+The latest Microdrop release is available [http://microfluidics.utoronto.ca/update/application/latest/microdrop/ here] (see [ChangeLog what's new] in this version). Note that if you have previously installed a pre 1.0 version, you should uninstall it before installing the latest version. By default, every time you launch the application, it will check for updates online.
+
+We also provide a [http://microfluidics.utoronto.ca/downloads/microdrop_portable-1.0.exe self-extracting portable version] which you can run from a folder on your computer or a USB thumb drive. Note that this option does not require Administrator privileges and allows you to easily switch between multiple versions of the software on the same computer.
+
+== Installing the control board plugin ==
+
+Before you can actually use the ''Microdrop'' software, you will need to install a control board plugin. We currently support the [http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software dmf_control_board plugin] (used for the [http://microfluidics.utoronto.ca/dropbot DropBot]) and have recently added support for the [http://www.gaudi.ch/GaudiLabs/?page_id=392 OpenDrop] (note that you need to be connected to the internet for this next step).
+
+ 1. Select "!File/Manage Plugins" from the menu.
+ 1. Click the "Download plugin" button.
+ 1. Select "dmf_control_board" or "open_drop" from the list and click "OK".
+
+A few seconds later you should see a message box telling you that the plugin was installed successfully. Plugins are stored in a folder called "Microdrop/plugins" which will be automatically created in your "My Documents" folder (or in the root of the portable distribution). The program will then shut itself down and you will need to restart it to finish the plugin installation.
+
+If you haven't flashed the firmware onto your system, you may need to do so before you can connect to it through Microdrop. Here are links to instructions for the [http://microfluidics.utoronto.ca/trac/dropbot/wiki/TroubleshootingGuide#FlashingnewfirmwareontotheArduino DropBot] and [https://pypi.python.org/pypi/open-drop/ OpenDrop].
+
+== Installing the device driver ==
+
+The first time you plug in the Arduino, Windows will try to find the driver automatically and it will fail. Open the "Device Manager" (right click on "My Computer" or "Computer" in the Windows start menu, click on "Properties", and you should be able to access "Device Manager" from the resulting window). It should look something like the following image.
+
+[[Image(device manager.png)]]
+
+ 1. Right click on the "Arduino Mega 2560" (!DropBot) or "Arduino Uno" (!OpenDrop) entry and click "Update Driver Software".
+ 1. Choose "Browse my computer for driver software".
+ 1. Browse to the folder "Microdrop/plugins/dmf_control_board" (!DropBot) or "Microdrop/plugins/opendrop_plugin" (!OpenDrop) which is located in your "My Documents" folder  (or in the root of the portable distribution) and click "Next".
+ 1. Windows will pop up a security error saying that it can't verify the publisher of the driver software. Choose "Install this driver software anyway".
+
+== Loading a DMF device file ==
+
+To load an example device, download [http://microfluidics.utoronto.ca/microdrop/attachment/wiki/UserGuide/device this file] somewhere on your computer (or here's the device file for the [http://microfluidics.utoronto.ca/dropbot/media/OpenDrop/opendrop%20v1.0.dev OpenDrop v1.0]). Then from the ''Microdrop'' menu, choose "!File/Device/Load" and select the "device" file that you just downloaded. Once you've loaded a device for the first time, a copy of it will be stored in the "Microdrop/devices" folder  (located in "My !Documents" or in the root of the portable distribution).
+
+== Importing a new DMF device ==
+
+New device designs can be imported into ''Microdrop'' from [http://en.wikipedia.org/wiki/Scalable_Vector_Graphics svg] files. To convert from dxf to svg, you can use the freely available [http://inkscape.org/ Inkscape]. The first time that you start Inkscape, open the menu item "!File/Inkscape Preferences...". Then click on "SVG output" and make sure that "Allow relative coordinates" is unchecked and that "Force repeat commands" is checked (as shown in the image below).
+
+[[Image(inkscape_prefs.png)]]
+
+Before converting a device mask to an svg file, you should apply some modifications. These can be performed in either AutoCAD or in Inkscape:
+ 1. Delete all devices except for the desired one.
+ 1. Delete contact pads, borders, and any other closed paths that are not electrodes. Make sure to remove any hatching. Wire traces and text are ok (they will be ignored).
+ 1. Rotate the mask appropriately.
+
+The following steps should be performed in Inkscape:
+ 1. ''Microdrop'' does not support circles or arcs. You can convert curved paths to straight-line approximations by selecting "!Extensions/Modify !Paths/Flatten Bezier" from the menu. A lower flatness will produce a better approximation but a larger device file.
+ 1. Set the colour of the electrodes. This is the colour that will be used to display electrodes in their "off" state within the ''Microdrop'' interface. Avoid red and white if possible, since red is used to represent electrodes with no assigned channel and white is used for actuated electrodes.
+ 1. Make sure that there are no groups.
+ 1. Save the file as an svg.
+
+Now from the ''Microdrop'' application:
+ 1. Choose "File/device/import" from the menu and select your svg file.
+ 1. Right click any electrode and edit the electrode area (mm2).
+ 1. Right click and edit electrode channels according to the [http://microfluidics.utoronto.ca/microdrop/attachment/wiki/UserGuide/90-pin-map.pdf 90-pin] or [http://microfluidics.utoronto.ca/microdrop/attachment/wiki/UserGuide/120-pin-map-v1.1.pdf 120-pin] mappings. Assigned electrodes will change from red to your chosen colour. Note: The number assignments of the 90/120 pin formats are very different
+ 1. "File/device/save" your design.  
+
+== Starting an experiment ==
+
+ 1. Turn on Amplifier '''(make sure that the amplifier is off before you launch Microdrop, otherwise [http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/ you may cause damage to the system])'''.
+ 1. Insert device with the correct orientation.
+ 1. Load your device in Microdrop.
+ 1. Turn on webcam lighting (if applicable).
+ 1. If using video, right click device and choose "Register device" from the menu. Click sequentially on the device map and image (4 points each) and click "Ok".
+
+== Realtime mode ==
+
+ 1. Set actuation parameters (Voltage (rms), frequency etc.) WARNING: Be sure to keep your voltage set under ~200 Vrms.
+ 1. Click on the real time mode check-button.
+ 1. Click electrodes to turn on, and again to turn off (white electrodes are live).
+
+== Creating and running protocols ==
+
+ 1. Uncheck the real time mode check-button.
+ 1. Click on electrodes you wish to charge.
+ 1. Click the forward arrow to goto (or add) the next step - alternatively press 'd'.
+ 1. Repeat steps 2-3 until your protocol steps have all been entered.
+ 1. Assign voltages, frequencies and minimum durations to all steps. This can be individually by scrolling through each step, directly in the list menu or in bulk by selecting two or more steps (shift-click), right clicking on any voltage/freq in the list menu --> "set voltage/frequency/duration to...".
+ 1. Go to your first step by clicking on the left arrow line button - alternatively press 'a'.
+ 1. Choose "!File/Protocol/Save".
+ 1. Press the play button to run protocol.
+
+== Shut Down ==
+
+ 1. Turn off Amplifier.
+ 1. Remove device.
+ 1. Close the ''Microdrop'' program.
+
+== Feedback ==
+
+ 1. To calibrate for the dielectric layer, actuate one or more electrodes that are completely covered with your fluid, then right click and select "Measure capacitance of liquid".
+ 1. To calibrate for the filler fluid, actuate one or more electrodes that are completely covered by the filler fluid (e.g., oil or air), then right click and select "Measure capacitance of filler media".
+ 1. Feedback can be turned on/off for each step by checking/unchecking the "Feedback enabled" button in the list menu.
+ 1. Feedback options can be accessed for each step from "!Tools/Feedback options".
+ 1. With feedback on, the program will run your step until either the feedback parameters have been satisfied (under options) AND the duration that is set for each step have been met. If the maximum number of repeats (under options) is exceeded, the protocol will fail.

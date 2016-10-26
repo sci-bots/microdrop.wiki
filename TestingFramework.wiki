@@ -1,0 +1,5 @@
+= References =
+ * 3 part series on Python testing frameworks ([http://www.ibm.com/developerworks/aix/library/au-python_test/index.html 1], [http://www.ibm.com/developerworks/aix/library/au-pythontesting2/index.html 2], [http://www.ibm.com/developerworks/aix/library/au-pythontesting3/index.html, 3])
+ * [http://stackoverflow.com/questions/191673/preferred-python-unit-testing-framework Comparison] of Python unit testing frameworks
+ * Python [http://stackoverflow.com/questions/361675/python-doctest-vs-unittest doctest vs unittest]
+ * [http://wiki.python.org/moin/PythonTestingToolsTaxonomy Comprehensive list] of available Python test-related tools

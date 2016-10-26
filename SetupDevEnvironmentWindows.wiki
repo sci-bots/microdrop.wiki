@@ -1,0 +1,27 @@
+= Setting up the development environment on Windows 7 =
+
+The first thing that you should do is download and install [http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi Python 2.7]. After the installation is complete, you will need to add "C:\Python27" and "C:\Python27\Scripts" to your Windows path ([HowToEditTheWindowsPath instructions for editing the windows path]).
+
+Next you will need to install git (version control software), available [http://git-scm.com/download here]. Using Windows Explorer, choose a folder on your computer where you would like to install ''Microdrop'' and right click on it. You should see an option called "Git Bash", which will launch a command line shell within that folder. From the command line, type:
+
+{{{
+git clone http://microfluidics.utoronto.ca/git/microdrop.git
+}}}
+
+This will copy the latest ''Microdrop'' source code to a folder new folder on your computer called "microdrop". Next you'll need to issue commands to initialize and update submodules:
+
+{{{
+cd microdrop
+git submodule init
+git submodule update
+}}}
+
+== Installing dependencies ==
+
+Within the "microdrop" folder, there should be a script called "install_dependencies.py". This script will download and install all of the software that you need to run ''Microdrop'' and to build an executable package for distribution. This script will need to be run from an Administrator's shell ([HowToLaunchAnAdministratorsShell instructions for launching an Administrator's shell]). Just run the command {{{python.exe install_dependencies.py}}} and install all of the software packages with the default options (Note: if you wish to edit or develop new GUI objects, you will also want to select the "Glade Designer" during the PyGTK installation).
+
+Once the "install_dependencies.py" script has completed, you will be prompted to add a couple of new directories to your path ([HowToEditTheWindowsPath instructions for editing the windows path]). Exit your current command shell and start a new one in order for the path changes to take effect. Now if you run the {{{python.exe install_dependencies.py}}} again, it should give you a message that all dependencies have been installed.
+
+== Installing !PyDev ==
+
+Download the latest version of !PyDev which is a plugin for Eclipse. Instructions and download links can be found on the [http://pydev.org/download.html PyDev website].
