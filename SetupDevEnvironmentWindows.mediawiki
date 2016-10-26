@@ -1,3 +1,9 @@
+= '''WARNING''' These instructions are out of date =
+
+'''TODO''' Update instructions for developing in a Conda environment.
+
+------------
+
 = Setting up the development environment on Windows 7 =
 
 The first thing that you should do is download and install [http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi Python 2.7]. After the installation is complete, you will need to add "C:\Python27" and "C:\Python27\Scripts" to your Windows path ([HowToEditTheWindowsPath instructions for editing the windows path]).
