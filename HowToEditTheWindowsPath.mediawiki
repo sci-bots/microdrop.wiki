@@ -1,5 +1,13 @@
 = How to edit the Windows path =
 
+== Windows 10 ==
+
+# Press the Windows key
+# Type "Edit environment variables for your Account" and press <code>Enter</code>
+# From the "System variables" list select the "Path" variable and click on the "Edit..." button.
+# Add any additional paths to the "Variable value" list separating paths with a semicolon.
+# Click "OK" to close all dialog boxes.
+
 == Windows Vista/7 ==
 
 # Open up the Windows Start menu and right click on "Computer".
