@@ -1,0 +1,22 @@
+= Doxygen =
+
+== Python support ==
+
+* [http://stackoverflow.com/questions/58622/can-i-document-python-code-with-doxygen-and-does-it-make-sense "two methods"] of marking documentation for processing using Doxygen
+** more details [http://www.stack.nl/~dimitri/doxygen/docblocks.html#pythonblocks here]
+* [http://engtech.wordpress.com/2007/03/20/automatic_documentation_python_doxygen/ example] of Python Doxygen config file with explanation
+
+= Call graphs =
+
+* [http://code.google.com/p/jrfonseca/wiki/Gprof2Dot gprof2dot.py] takes output from various profiling tools and generates call graphs
+** supports both C++ (gprof) and Python ([http://docs.python.org/library/profile.html cProfile])
+** requires [http://www.graphviz.org/ "graphviz/dot"]
+
+= Sphinx =
+
+* Sphinx intro tutorial [http://scienceoss.com/use-sphinx-for-documentation/ 1]
+* [http://scienceoss.com/minimal-sphinx-setup-for-autodocumenting-python-modules/ Minimal setup for autodocumentation]
+
+= Misc =
+
+* git [http://progit.org/book/ch7-4.html hooks]
