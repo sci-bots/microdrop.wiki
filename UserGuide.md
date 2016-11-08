@@ -69,7 +69,7 @@ click on "My Computer" or "Computer" in the Windows start menu, click on
 "Properties", and you should be able to access "Device Manager" from the
 resulting window). It should look something like the following image.
 
-![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/device manager.png)
+![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/images/device manager.png)
 
 1.  Right click on the "Arduino Mega 2560" (DropBot) or "Arduino
     Uno" (OpenDrop) entry and click "Update Driver Software".
@@ -108,7 +108,7 @@ on "SVG output" and make sure that "Allow relative coordinates" is
 unchecked and that "Force repeat commands" is checked (as shown in the
 image below).
 
-![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/inkscape_prefs.png)
+![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/images/inkscape_prefs.png)
 
 Before converting a device mask to an svg file, you should apply some
 modifications. These can be performed in either AutoCAD or in Inkscape:
