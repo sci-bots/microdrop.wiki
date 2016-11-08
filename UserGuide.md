@@ -15,32 +15,25 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-Downloading the Microdrop software
+Installing the MicroDrop software
 ----------------------------------
 
-The latest Microdrop release is available
-[here](https://github.com/wheeler-microfluidics/microdrop/releases/latest) (see
-[what's new](ChangeLog) in this version).
+The latest MicroDrop release is available [here](https://github.com/wheeler-microfluidics/microdrop/releases/latest) (see [what's new](ChangeLog) in this version).
 
-Note that if you have previously installed MicroDrop, you should uninstall it
-before installing the latest version.
+Note that if you have previously installed MicroDrop, you should uninstall it before installing the latest version. By default, every time you launch the application, it will check for updates online.
 
-By default, every time you launch the application, it will check for updates
-online.
+If you are using Windows 8 or 10, you  may see a SmartScreen message because the installer file is not signed. Just click on the "More info" link and the "Run anyway" button to bypass this warning.
 
-**TODO** Update to describe installation from Miniconda installer.
+![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/images/smart-screen.png)
+
+When the installer asks about installing for "Just Me (recommended)" or "All Users (requires admin privileges)", choose "Just me (recommended)". Installing with the "All Users" option can cause problems when updating and installing plugins.
+
+Once the installation has finished, you can launch MicroDrop from the Windows Start Menu or from Desktop shortcut.
 
 Installing the control board plugin
 -----------------------------------
 
-Before you can actually use the *Microdrop* software, you will need to
-install a control board plugin. We currently support the
-[dmf_control_board
-plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software)
-(used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and
-have recently added support for the
-[OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you
-need to be connected to the internet for this next step).
+Before you can actually use the *MicroDrop* software, you will need to install a control board plugin. We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
 
 1.  Select "File/Manage Plugins" from the menu.
 2.  Click the "Download plugin" button.
