@@ -15,8 +15,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-Installing the MicroDrop software
-----------------------------------
+Installing MicroDrop
+--------------------
 
 The latest MicroDrop release is available [here](https://github.com/wheeler-microfluidics/microdrop/releases/latest) (see [what's new](ChangeLog) in this version).
 
