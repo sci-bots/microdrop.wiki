@@ -3,7 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Installing MicroDrop](#installing-microdrop)
-- [**Shortcuts**](#shortcuts)
+- [Shortcuts](#shortcuts)
 - [Installing plugins](#installing-plugins)
   - [Featured plugins](#featured-plugins)
   - [Install plugins through MicroDrop GUI](#install-plugins-through-microdrop-gui)
