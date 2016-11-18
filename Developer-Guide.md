@@ -6,7 +6,11 @@ If you're new to programming in Python, we've compiled a list of [Programming Re
 
 ## Setting up the MicroDrop development environment
 
-**TODO** Update for Conda-based installer
+You can develop MicroDrop using the official installer version (as described in the [[Quick Start Guide]]) or you can install MicroDrop within an [[existing Python distribution|Advanced Installation Options]]. In either case, once you have a working version, simply clone the [[MicroDrop github repository|https://github.com/wheeler-microfluidics/microdrop]] and install the development version using pip and the -e (editable) switch:
+
+```
+pip install -e <path to local microdrop git repository>
+```
 
 ## Building the Windows installer
 
