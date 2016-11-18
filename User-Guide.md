@@ -52,10 +52,7 @@ Before you can actually use the MicroDrop software, you will need to install plu
 
 ### Featured plugins ###
 
-
-
-
- We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
+We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
 
 1.  Select "File/Manage Plugins" from the menu.
 2.  Click the "Download plugin" button.
@@ -116,8 +113,7 @@ To load an example device, download [this file](https://github.com/wheeler-micro
 somewhere on your computer (or here's the device file for the [OpenDrop v1.0](http://microfluidics.utoronto.ca/dropbot/media/OpenDrop/opendrop%20v1.0.dev)). Then from the MicroDrop menu, choose "File/Device/Load" and select
 the "device" file that you just downloaded. Once you've loaded a device for the first time, a copy of it will be stored in the "MicroDrop/devices" folder (located in "My Documents" or in the root of the portable distribution).
 
-Importing a new DMF device
---------------------------
+## Importing a new DMF device ##
 
 New device designs can be imported into MicroDrop from [svg](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics) files. To convert from dxf to svg, you can use the freely available [Inkscape](http://inkscape.org/). The first time that you start Inkscape, open the menu item "File/Inkscape Preferences...". Then click on "SVG output" and make sure that "Allow relative coordinates" is unchecked and that "Force repeat commands" is checked (as shown in the
 image below).
@@ -204,3 +200,4 @@ Now from the MicroDrop application:
 
 [github]: https://github.com/wheeler-microfluidics/microdrop/
 [readthedocs]: http://microdrop.readthedocs.io/
+[install-plugins]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugins-install.gif
