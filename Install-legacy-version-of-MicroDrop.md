@@ -1,16 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [**Install** the latest **MicroDrop v1.0 release**](#install-the-latest-microdrop-v10-release)
-  - [**Shortcuts**](#shortcuts)
-  - [**Import** profile](#import-profile)
-- [Profile Manager **(new)**](#profile-manager-new)
-  - [Import profile](#import-profile)
-  - [Remove profile](#remove-profile)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 For new users, we recommend installing the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
 
 For previous users upgrading from v1.0 to v2.0, there are a few caveats to consider:
