@@ -151,16 +151,10 @@ Now from the MicroDrop application:
 
 1.  Uncheck the real time mode check-button.
 2.  Click on electrodes you wish to charge.
-3.  Click the forward arrow to goto (or add) the next step -
-    alternatively press 'd'.
+3.  Click the forward arrow to goto (or add) the next step - alternatively press <kbd>d</kbd>.
 4.  Repeat steps 2-3 until your protocol steps have all been entered.
-5.  Assign voltages, frequencies and minimum durations to all steps.
-    This can be individually by scrolling through each step, directly in
-    the list menu or in bulk by selecting two or more steps
-    (shift-click), right clicking on any voltage/freq in the list menu
-    --&gt; "set voltage/frequency/duration to...".
-6.  Go to your first step by clicking on the left arrow line button -
-    alternatively press 'a'.
+5.  Assign voltages, frequencies and minimum durations to all steps. This can be individually by scrolling through each step, directly in the list menu or in bulk by selecting two or more steps (shift-click), right clicking on any voltage/freq in the list menu --&gt; "set voltage/frequency/duration to...".
+6.  Go to your first step by clicking on the left arrow line button - alternatively press <kbd>a</kbd>.
 7.  Choose "File/Protocol/Save".
 8.  Press the play button to run protocol.
 
@@ -172,21 +166,11 @@ Now from the MicroDrop application:
 
 ## Feedback ##
 
-1.  To calibrate for the dielectric layer, actuate one or more
-    electrodes that are completely covered with your fluid, then right
-    click and select "Measure capacitance of liquid".
-2.  To calibrate for the filler fluid, actuate one or more electrodes
-    that are completely covered by the filler fluid (e.g., oil or air),
-    then right click and select "Measure capacitance of filler media".
-3.  Feedback can be turned on/off for each step by checking/unchecking
-    the "Feedback enabled" button in the list menu.
-4.  Feedback options can be accessed for each step from
-    "Tools/Feedback options".
-5.  With feedback on, the program will run your step until either the
-    feedback parameters have been satisfied (under options) AND the
-    duration that is set for each step have been met. If the maximum
-    number of repeats (under options) is exceeded, the protocol
-    will fail.
+1.  To calibrate for the dielectric layer, actuate one or more electrodes that are completely covered with your fluid, then right click and select "Measure capacitance of liquid".
+2.  To calibrate for the filler fluid, actuate one or more electrodes that are completely covered by the filler fluid (e.g., oil or air), then right click and select "Measure capacitance of filler media".
+3.  Feedback can be turned on/off for each step by checking/unchecking the "Feedback enabled" button in the list menu.
+4.  Feedback options can be accessed for each step from "Tools/Feedback options".
+5.  With feedback on, the program will run your step until either the feedback parameters have been satisfied (under options) AND the duration that is set for each step have been met. If the maximum number of repeats (under options) is exceeded, the protocol will fail.
 
 [github]: https://github.com/wheeler-microfluidics/microdrop/
 [readthedocs]: http://microdrop.readthedocs.io/
