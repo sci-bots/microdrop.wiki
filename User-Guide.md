@@ -63,7 +63,7 @@ Before you can actually use the MicroDrop software, you will need to install plu
      * Displays interactive DMF chip geometry.
      * Optional augmented reality interface, where device drawing is overlaid
        on live webcam video feed.
- - [**`droplet_planning_plugin`**][droplet_planning_plugin]
+ - [`droplet_planning_plugin`][droplet_planning_plugin]
      * Click and drag mouse over series of electrodes to create a route.
      * Hold <kbd>Alt</kbd>, click on source electrode, and drag to target
        electrode to automatically route between electrodes.
