@@ -12,9 +12,9 @@ There are several programs that you'll need to install before you can start deve
 
 Assuming that you've got your development environment setup properly, creating an executable and Windows installer should be as simple as going to the root "microdrop" folder and typing the command {{{scons}}}. This command will cause a few things to happen: 1. It will generate documentation in the "microdrop/doc" directory. 1. It will create an executable distribution in the "microdrop/dist/microdrop" folder. This folder is a self-contained version of the ''MicroDrop'' program and can be copied and run on another Windows computer. 1. Finally, the {{{scons}}} command will generate a Windows installer file "microdrop/microdrop-a.b.c.msi", where a.b.c is the software version. You can use this file to install ''MicroDrop'' on another computer. If the computer already has an older version installed, it will be updated.
 
-# Mailing list
+# Issue tracker and mailing list
 
-Sign up for the developer \[https://groups.google.com/group/microdrop-dev mailing list\].
+We use github for [issue tracking](https://github.com/wheeler-microfluidics/microdrop/issues) and have a [DropBot ​development mailing list](https://groups.google.com/forum/#!forum/dropbot-dev) for reporting issues or asking questions related to DropBot and/or MicroDrop.
 
 ## Plugin framework
 
