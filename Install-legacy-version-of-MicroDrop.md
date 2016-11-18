@@ -1,4 +1,4 @@
-For new users, we recommend installing the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
+For new users, we recommend installing the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[Quick Start Guide]].
 
 ## Caveats for migrating from MicroDrop v1.0 to v2.0
 
@@ -24,7 +24,7 @@ For these users, the following instructions describe the recommended method for 
 
  3. Rename your existing MicroDrop **profile** directory to `<Documents>\MicroDrop-v1.0`.
 
- 4. Install the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
+ 4. Install the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[Quick Start Guide]].
 
  5. Once MicroDrop v2.0 has been installed, launch the MicroDrop environment command prompt using the following shortcut:
 
