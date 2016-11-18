@@ -30,21 +30,6 @@ appropriate.
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## **Shortcuts** ##
-
-If MicroDrop is installed using a Conda Python distribution (including the [official installer][1])
-
- - **Documentation**: Open [online MicroDrop documentation][readthedocs].
- - **GitHub project**: Open MicroDrop [GitHub project page][github].
- - **MicroDrop Profile Manager**: Launch MicroDrop profile manager.
- - **MicroDrop environment prompt**: Launch Windows command prompt with
-   MicroDrop Conda environment activated.
- - **MicroDrop**: Launch MicroDrop if only one **profile** is available
-   *(default)*.  Otherwise, launch **MicroDrop Profile Manager** to select
-   **profile** to launch.
-     * **Tip**: Right-click on shortcut to **pin** to **taskbar** for easy
-       access.
-
 ## **Import** profile ##
 
 If existing **profile** directory is not automatically found, it can be
@@ -137,7 +122,7 @@ To install featured plugins:
 [14]: https://github.com/wheeler-microfluidics/mpm
 [15]: http://conda.pydata.org/docs/using/envs.html
 
-[github]: https://github.com/wheeler-microfluidics/microdrop/tree/dev
+[github]: https://github.com/wheeler-microfluidics/microdrop/
 [readthedocs]: http://microdrop.readthedocs.io/
 [install-plugins]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugins-install.gif
 [microdrop-environment-shortcut]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-environment-shortcut.png
