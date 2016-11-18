@@ -12,10 +12,6 @@ You can develop MicroDrop using the official installer version (as described in 
 pip install -e <path to local microdrop git repository>
 ```
 
-## Building the Windows installer
-
-**TODO** Update for Conda-based installer
-
 # Issue tracker and mailing list
 
 We use github for [issue tracking](https://github.com/wheeler-microfluidics/microdrop/issues) and have a [DropBot ​development mailing list](https://groups.google.com/forum/#!forum/dropbot-dev) for reporting issues or asking questions related to DropBot and/or MicroDrop.
