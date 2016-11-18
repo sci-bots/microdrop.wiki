@@ -27,7 +27,7 @@ If you are using Windows 8 or 10, you  may see a SmartScreen message because the
 
 When the installer asks about installing for "Just Me (recommended)" or "All Users (requires admin privileges)", choose "Just me (recommended)". Installing with the "All Users" option can cause problems when updating and installing plugins.
 
-Once the installation has finished, you can launch MicroDrop from the Windows Start Menu or from Desktop shortcut.
+Once the installation has finished, you can launch MicroDrop from the Windows Start Menu or from the Desktop shortcut.
 
  <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
 
