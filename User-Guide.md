@@ -100,8 +100,7 @@ The first time you plug in the Arduino, Windows will try to find the driver auto
 ## Loading a DMF device file ##
 
 To load an example device, download [this file](https://github.com/wheeler-microfluidics/microdrop/wiki/files/device)
-somewhere on your computer (or here's the device file for the [OpenDrop v1.0](http://microfluidics.utoronto.ca/dropbot/media/OpenDrop/opendrop%20v1.0.dev)). Then from the MicroDrop menu, choose "File/Device/Load" and select
-the "device" file that you just downloaded. Once you've loaded a device for the first time, a copy of it will be stored in the "MicroDrop/devices" folder (located in "My Documents" or in the root of the portable distribution).
+somewhere on your computer. Then from the MicroDrop menu, choose "File/Device/Load" and select the "device" file that you just downloaded. Once you've loaded a device for the first time, a copy of it will be stored in the "MicroDrop/devices" folder (located in "My Documents").
 
 ## Importing a new DMF device ##
 
