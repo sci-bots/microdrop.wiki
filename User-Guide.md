@@ -15,8 +15,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-Installing MicroDrop
---------------------
+## Installing MicroDrop ##
 
 The latest MicroDrop release is available [here](https://github.com/wheeler-microfluidics/microdrop/releases/latest) (see [what's new](ChangeLog) in this version).
 
@@ -30,8 +29,24 @@ When the installer asks about installing for "Just Me (recommended)" or "All Use
 
 Once the installation has finished, you can launch MicroDrop from the Windows Start Menu or from Desktop shortcut.
 
-Installing the control board plugin
------------------------------------
+ <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
+
+## **Shortcuts** ##
+
+The following shortcuts are available:
+
+ - **Documentation**: Open [online MicroDrop documentation][readthedocs].
+ - **GitHub project**: Open MicroDrop [GitHub project page][github].
+ - **MicroDrop Profile Manager**: Launch [[MicroDrop profile manager|MicroDrop Profile Manager]]
+ - **MicroDrop environment prompt**: Launch Windows command prompt with
+   MicroDrop Conda environment activated.
+ - **MicroDrop**: Launch MicroDrop if only one **profile** is available
+   *(default)*.  Otherwise, launch [[MicroDrop Profile Manager|MicroDrop Profile Manager]] to select
+   **profile** to launch.
+     * **Tip**: Right-click on shortcut to **pin** to **taskbar** for easy
+       access.
+
+## Installing the control board plugin ##
 
 Before you can actually use the MicroDrop software, you will need to install a control board plugin. We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
 
@@ -205,3 +220,6 @@ Feedback
     duration that is set for each step have been met. If the maximum
     number of repeats (under options) is exceeded, the protocol
     will fail.
+
+[github]: https://github.com/wheeler-microfluidics/microdrop/
+[readthedocs]: http://microdrop.readthedocs.io/
