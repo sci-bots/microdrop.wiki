@@ -70,7 +70,7 @@ and [OpenDrop](https://pypi.python.org/pypi/open-drop/).
 
 ## Installing the device driver ##
 
-The first time you plug in the Arduino, Windows will try to find the driver automatically. If it fails, you may have to [[install the driver manually|Install Arduino Driver]]. 
+The first time you plug in the Arduino, Windows will try to find the driver automatically. If it fails, you may have to [[install the driver manually|Installing Arduino Driver]].
 
 ## Loading a DMF device file ##
 
