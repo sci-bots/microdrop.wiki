@@ -1,10 +1,10 @@
 ## Getting Started
 
-MicroDrop is developed primarily in the [[Python|http://python.org/]] programming language. It has been designed with a [plugin framework](#Pluginframework) that makes it easy for developers to add custom functionality. Plugins are a great way to do things like add an interface to a new kind of hardware, sensor, etc. If you'd like to do something that cannot be accomplished through a plugin, you may want to try doing some core development by downloading the source code and setting up the development environment. In either case, we suggest that you read our [CodingStyle](http://microfluidics.utoronto.ca/trac/dropbot/wiki/CodingStyle) document.
+MicroDrop is developed primarily in the [[Python|http://python.org/]] programming language. It has been designed with a [plugin framework](#Pluginframework) that makes it easy for developers to add custom functionality. Plugins are a great way to do things like add an interface to a new kind of hardware, sensor, etc. If you'd like to do something that cannot be accomplished through a plugin, you may want to try doing some core development by downloading the source code and setting up the development environment. In either case, we suggest that you read our [Coding Style](http://microfluidics.utoronto.ca/trac/dropbot/wiki/CodingStyle) document.
 
 If you're new to programming in Python, we've compiled a list of [ProgrammingResources](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ProgrammingResources) that should help get you up to speed quickly.
 
-## Seting up the MicroDrop development environment
+## Setting up the MicroDrop development environment
 
 There are several programs that you'll need to install before you can start developing. Instructions for installing these dependencies are available for \[SetupDevEnvironmentWindows Windows 7\] and for \[SetupDevEnvironmentLinux Ubuntu\].
 
@@ -18,4 +18,4 @@ Sign up for the developer \[https://groups.google.com/group/microdrop-dev mailin
 
 ## Plugin framework
 
-''MicroDrop's'' plugin framework uses the \[https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf Plugin Component Architecture\] from the \[https://software.sandia.gov/trac/pyutilib PyUtilib project\], which is based on the framework used in the \[http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture Trac project\].
+MicroDrop's plugin framework uses the [Plugin Component Architecture](https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf) from the [PyUtilib project](https://software.sandia.gov/trac/pyutilib), which is based on the framework used in the [Trac project](http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture).
