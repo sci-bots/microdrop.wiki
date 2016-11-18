@@ -17,36 +17,36 @@ Troubleshooting
 **Note:** *If you are having hardware-related problems, check out the
 [DropBot TroubleshootingGuide](http://microfluidics.utoronto.ca/trac/dropbot/wiki/TroubleshootingGuide).*
 
-1. Microdrop fails to start after upgrading
+1. MicroDrop fails to start after upgrading
 -------------------------------------------
 
 The most common cause of this problem is an incompatible plugin. The
 easiest fix is to delete everything in your plugins directory (usually
-located at `Documents\Microdrop\plugins`), then restart the
+located at `Documents\MicroDrop\plugins`), then restart the
 application and reinstall the latest version of each plugin.
 
-2. Microdrop fails to start after upgrading `dmf_control_board` plugin
+2. MicroDrop fails to start after upgrading `dmf_control_board` plugin
 --------------------------------------------------------------------------
 
 We're still trying to track down the root cause of this issue, but as a
 workaround, try the following:
 
-1.  Find the directory where Microdrop is installed. We'll refer to this
+1.  Find the directory where MicroDrop is installed. We'll refer to this
     directory as `<microdrop_dir>` in the remaining steps.
 
-    -   If Microdrop was installed using the installer, it should be in
-        `C:\Program Files (x86)\Microdrop`.
-    -   If using the portable version of Microdrop, it will be wherever
+    -   If MicroDrop was installed using the installer, it should be in
+        `C:\Program Files (x86)\MicroDrop`.
+    -   If using the portable version of MicroDrop, it will be wherever
         the archive was extracted (e.g.,
         `C:\Users\<username>\Desktop\microdrop-1.0`).
 
-1.  Find the Microdrop `plugins` directory. We'll refer to this
+1.  Find the MicroDrop `plugins` directory. We'll refer to this
     directory as `<plugins_dir>` in the remaining steps.
 
-    -   If Microdrop was installed using the installer, it should be in
-        `C:\Users\<username>\Documents\Microdrop\plugins`.
-    -   If using the portable version of Microdrop, it should be in
-        `<microdrop_dir>\Microdrop\plugins`.
+    -   If MicroDrop was installed using the installer, it should be in
+        `C:\Users\<username>\Documents\MicroDrop\plugins`.
+    -   If using the portable version of MicroDrop, it should be in
+        `<microdrop_dir>\MicroDrop\plugins`.
 
 1.  Launch a Windows command prompt as adminstrator. The process may
     vary based on the version of Windows, but should be similar to the
@@ -66,4 +66,4 @@ workaround, try the following:
 
         <microdrop_dir>\python-2.7.9\python.exe -m pip install -r requirements.txt
 
-1.  Start Microdrop.
+1.  Start MicroDrop.

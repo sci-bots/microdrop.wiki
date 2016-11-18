@@ -33,7 +33,7 @@ Once the installation has finished, you can launch MicroDrop from the Windows St
 Installing the control board plugin
 -----------------------------------
 
-Before you can actually use the *MicroDrop* software, you will need to install a control board plugin. We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
+Before you can actually use the MicroDrop software, you will need to install a control board plugin. We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
 
 1.  Select "File/Manage Plugins" from the menu.
 2.  Click the "Download plugin" button.
@@ -42,13 +42,13 @@ Before you can actually use the *MicroDrop* software, you will need to install a
 
 A few seconds later you should see a message box telling you that the
 plugin was installed successfully. Plugins are stored in a folder called
-"Microdrop/plugins" which will be automatically created in your "My
+"MicroDrop/plugins" which will be automatically created in your "My
 Documents" folder (or in the root of the portable distribution). The
 program will then shut itself down and you will need to restart it to
 finish the plugin installation.
 
 If you haven't flashed the firmware onto your system, you may need to do
-so before you can connect to it through Microdrop. Here are links to
+so before you can connect to it through MicroDrop. Here are links to
 instructions for the
 [DropBot](http://microfluidics.utoronto.ca/trac/dropbot/wiki/TroubleshootingGuide#FlashingnewfirmwareontotheArduino)
 and [OpenDrop](https://pypi.python.org/pypi/open-drop/).
@@ -68,8 +68,8 @@ resulting window). It should look something like the following image.
     Uno" (OpenDrop) entry and click "Update Driver Software".
 2.  Choose "Browse my computer for driver software".
 3.  Browse to the folder
-    "Microdrop/plugins/dmf_control_board" (DropBot) or
-    "Microdrop/plugins/opendrop_plugin" (OpenDrop) which is located in
+    "MicroDrop/plugins/dmf_control_board" (DropBot) or
+    "MicroDrop/plugins/opendrop_plugin" (OpenDrop) which is located in
     your "My Documents" folder (or in the root of the
     portable distribution) and click "Next".
 4.  Windows will pop up a security error saying that it can't verify the
@@ -83,16 +83,16 @@ To load an example device, download [this
 file](http://microfluidics.utoronto.ca/microdrop/attachment/wiki/UserGuide/device)
 somewhere on your computer (or here's the device file for the [OpenDrop
 v1.0](http://microfluidics.utoronto.ca/dropbot/media/OpenDrop/opendrop%20v1.0.dev)).
-Then from the *Microdrop* menu, choose "File/Device/Load" and select
+Then from the MicroDrop menu, choose "File/Device/Load" and select
 the "device" file that you just downloaded. Once you've loaded a device
 for the first time, a copy of it will be stored in the
-"Microdrop/devices" folder (located in "My Documents" or in the root of
+"MicroDrop/devices" folder (located in "My Documents" or in the root of
 the portable distribution).
 
 Importing a new DMF device
 --------------------------
 
-New device designs can be imported into *Microdrop* from
+New device designs can be imported into MicroDrop from
 [svg](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics) files. To
 convert from dxf to svg, you can use the freely available
 [Inkscape](http://inkscape.org/). The first time that you start
@@ -114,20 +114,20 @@ modifications. These can be performed in either AutoCAD or in Inkscape:
 
 The following steps should be performed in Inkscape:
 
-1.  *Microdrop* does not support circles or arcs. You can convert curved
+1.  MicroDrop does not support circles or arcs. You can convert curved
     paths to straight-line approximations by selecting
     "Extensions/Modify Paths/Flatten Bezier" from the menu. A lower
     flatness will produce a better approximation but a larger
     device file.
 2.  Set the colour of the electrodes. This is the colour that will be
     used to display electrodes in their "off" state within the
-    *Microdrop* interface. Avoid red and white if possible, since red is
+    MicroDrop interface. Avoid red and white if possible, since red is
     used to represent electrodes with no assigned channel and white is
     used for actuated electrodes.
 3.  Make sure that there are no groups.
 4.  Save the file as an svg.
 
-Now from the *Microdrop* application:
+Now from the MicroDrop application:
 
 1.  Choose "File/device/import" from the menu and select your svg file.
 2.  Right click any electrode and edit the electrode area (mm2).
@@ -144,10 +144,10 @@ Starting an experiment
 ----------------------
 
 1.  Turn on Amplifier **(make sure that the amplifier is off before you
-    launch Microdrop, otherwise [you may cause damage to the
+    launch MicroDrop, otherwise [you may cause damage to the
     system](http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/))**.
 2.  Insert device with the correct orientation.
-3.  Load your device in Microdrop.
+3.  Load your device in MicroDrop.
 4.  Turn on webcam lighting (if applicable).
 5.  If using video, right click device and choose "Register device" from
     the menu. Click sequentially on the device map and image (4
@@ -185,7 +185,7 @@ Shut Down
 
 1.  Turn off Amplifier.
 2.  Remove device.
-3.  Close the *Microdrop* program.
+3.  Close the MicroDrop program.
 
 Feedback
 --------

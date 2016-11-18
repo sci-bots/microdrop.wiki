@@ -14,12 +14,12 @@
 # **Install** the latest **MicroDrop v1.0 release** #
 
  1. **Back up** existing MicroDrop **profile** directory (e.g.,
-    `<Documents>\Microdrop`) containing `devices` and `plugins` subdirectories.
+    `<Documents>\MicroDrop`) containing `devices` and `plugins` subdirectories.
  2. **Uninstall** existing MicroDrop installation (if applicable).
      - For portable installations, move **profile** directory out of portable
-       release (e.g., to `<Documents>\Microdrop`) and delete portable
+       release (e.g., to `<Documents>\MicroDrop`) and delete portable
        installation directory.
- 3. **Download** latest [Microdrop 1.0 - Windows x86 `.exe`][1].
+ 3. **Download** latest [MicroDrop 1.0 - Windows x86 `.exe`][1].
  4. **Run** installer.  When prompted during installation, we recommend
     installing for current user only (does not require admin privileges).
 
@@ -55,7 +55,7 @@ MicroDrop **profiles**.  Each MicroDrop **profile** contains **devices** and
 
 The **MicroDrop Profile Manager** provides an interface to manage one or more
 MicroDrop profiles.  Initially, the **default profile path** (i.e.,
-`<Documents>\Microdrop`) is listed.
+`<Documents>\MicroDrop`) is listed.
 
 As shown below:
 

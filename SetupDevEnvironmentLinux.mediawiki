@@ -26,7 +26,7 @@ git submodule update
 
 == Installing dependencies ==
 
-Within the "microdrop" folder, there should be a script called "linux_install_dependencies.py". This script will download and install all of the software that you need to run ''Microdrop''. Run the command:
+Within the "microdrop" folder, there should be a script called "linux_install_dependencies.py". This script will download and install all of the software that you need to run ''MicroDrop''. Run the command:
 
 ```
 sudo python linux_install_dependencies.py

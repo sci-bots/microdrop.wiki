@@ -5,7 +5,7 @@
 - [**WARNING** PortablePython support has been deprecated in favour of Miniconda](#warning-portablepython-support-has-been-deprecated-in-favour-of-miniconda)
 - [Overview](#overview)
 - [PortablePython: MicroDrop edition](#portablepython-microdrop-edition)
-  - [Creating a custom PortablePython build with Microdrop binary dependencies](#creating-a-custom-portablepython-build-with-microdrop-binary-dependencies)
+  - [Creating a custom PortablePython build with MicroDrop binary dependencies](#creating-a-custom-portablepython-build-with-microdrop-binary-dependencies)
     - [Supported packages](#supported-packages)
     - [Unsupported packages](#unsupported-packages)
     - [Including custom dependencies in PortablePython build](#including-custom-dependencies-in-portablepython-build)
@@ -23,7 +23,7 @@ This page discusses the development of a MicroDrop distribution based on [fork][
 
 # PortablePython: MicroDrop edition #
 
-## Creating a custom PortablePython build with Microdrop binary dependencies ##
+## Creating a custom PortablePython build with MicroDrop binary dependencies ##
 
 The goal is to collect all MicroDrop Python package dependencies that cannot be installed in Windows using `pip` without a modified environment.  This includes packages that currently must be installed using `.msi` or `.exe` installers.
 
