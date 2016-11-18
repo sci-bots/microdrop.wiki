@@ -119,7 +119,7 @@ MicroDrop **profiles**.  Each MicroDrop **profile** contains **devices** and
 
 The **MicroDrop Profile Manager** provides an interface to manage one or more
 MicroDrop profiles.  Initially, the **default profile path** (i.e.,
-`<Documents>\Microdrop`) is listed.
+`<Documents>\MicroDrop`) is listed.
 
 As shown below:
 
@@ -197,8 +197,8 @@ interface](#install-plugins-through-microdrop-gui).
 
 ### Install plugins through MicroDrop plugin manager (`mpm`) ###
 
-The Microdrop plugin manager is a command-line tool (inspired by `pip`) for
-managing (e.g., install, uninstall) Microdrop plugins.
+The MicroDrop plugin manager is a command-line tool (inspired by `pip`) for
+managing (e.g., install, uninstall) MicroDrop plugins.
 
 For full usage details, see the [project home page][14].
 
