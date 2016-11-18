@@ -1,12 +1,12 @@
 For new users, we recommend installing the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
 
-For previous users upgrading from v1.0 to v2.0, there are a few caveats to consider:
+For previous users upgrading from MicroDrop v1.0 to v2.0, there are a few caveats to consider:
 
 1. Protocols created with MicroDrop v1.0 are not compatible with v2.0.
 2. MicroDrop v1.0 plugins are not compatible with v2.0.
 3. DMF device files have a new format (v1.0 devices can be imported into v2.0).
 
-Development of MicroDrop v1.0 is no longer active, so we recommend that everyone upgrade to the v2.0 release; however, we recognize that some users may wish to continue using existing protocols, plugins, etc. For these users, the following instructions describe our recommended method for installing bother versions (Microdrop v1.0 and v2.0) side-by-side.
+Development of MicroDrop v1.0 is no longer active, so we recommend that everyone upgrade to the v2.0 release; however, we recognize that some users may wish to continue using existing protocols, plugins, etc. For these users, the following instructions describe the recommended method for installing both versions (Microdrop v1.0 and v2.0) side-by-side.
 
 ## Installing MicroDrop v1.0 as a separate environment ##
 
@@ -16,8 +16,15 @@ Development of MicroDrop v1.0 is no longer active, so we recommend that everyone
      - For portable installations, move the **profile** directory out of the 
        portable release (e.g., to `<Documents>\MicroDrop`) and delete portable
        installation directory.
- 3. Install the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
- 4. Once v2.0 has been installed, launch the Microdrop environment prompt and run the following command:
-```
-conda create -n v1.0 -c wheeler-microfluidics "microdrop>=1.0,<2.0" microdrop-launcher
-```
+ 3. Rename your existing MicroDrop **profile** directory to `<Documents>\MicroDrop-v1.0`.
+ 4. Install the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
+ 5. Once v2.0 has been installed, launch the MicroDrop environment command prompt using the following shortcut:
+   ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-environment-shortcut.png)
+ 6. In the MicroDrop environment command prompt, run:
+    ```
+    conda create -n v1.0 -c wheeler-microfluidics "microdrop>=1.0,<2.0" microdrop-launcher
+    ```
+ 7. The above command creates a separate environment for MicroDrop v1.0 and a new set of Windows shortcuts with the suffix `(v1.0)`:
+    ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-v1.0-shortcuts.png)
+ 8. Launch the MicroDrop Profile Manager (v1.0) shortcut:
+    ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-profile-manager-v1.0-shortcut.png)
