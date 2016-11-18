@@ -46,9 +46,16 @@ The following shortcuts are available:
      * **Tip**: Right-click on shortcut to **pin** to **taskbar** for easy
        access.
 
-## Installing the control board plugin ##
+## Installing plugins ##
 
-Before you can actually use the MicroDrop software, you will need to install a control board plugin. We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
+Before you can actually use the MicroDrop software, you will need to install plugins. Plugins can be installed through the [MicroDrop user interface](#install-plugins-through-microdrop-gui) (easy) or through the [[MicroDrop plugin manager|MicroDrop plugin manager]] command-line tool (advanced).
+
+### Featured plugins ###
+
+
+
+
+ We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot](http://microfluidics.utoronto.ca/dropbot)) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
 
 1.  Select "File/Manage Plugins" from the menu.
 2.  Click the "Download plugin" button.
@@ -58,6 +65,46 @@ Before you can actually use the MicroDrop software, you will need to install a c
 A few seconds later you should see a message box telling you that the plugin was installed successfully. Plugins are stored in a folder called "MicroDrop/plugins" which will be automatically created in your "My Documents" folder. The program will then shut itself down and you will need to restart it to finish the plugin installation.
 
 If you haven't flashed the firmware onto your system, you may need to do so before you can connect to it through MicroDrop. Here are links to instructions for the [DropBot](http://microfluidics.utoronto.ca/trac/dropbot/wiki/TroubleshootingGuide#FlashingnewfirmwareontotheArduino) and [OpenDrop](https://pypi.python.org/pypi/open-drop/).
+
+
+
+ - [`device_quality_control_plugin`][6]:
+     * Perform impedance scan across all channels on microfluidics chip.
+     * Can be used to identify suspected broken electrode traces.
+     * **Requires `dmf_control_board_plugin`**.
+ - [`dmf_control_board_plugin`][7]
+     * Control actuation parameters for the [DropBot][12] open-source Digital
+       Microfluidic (DMF) automation system.
+ - [`dmf_device_ui_plugin`][8]
+     * Displays interactive DMF chip geometry.
+     * Optional augmented reality interface, where device drawing is overlaid
+       on live webcam video feed.
+ - [**`droplet_planning_plugin`**][13]
+     * Click and drag mouse over series of electrodes to create a route.
+     * Hold <kbd>Alt</kbd>, click on source electrode, and drag to target
+       electrode to automatically route between electrodes.
+     * Finish route at starting point to form a cycle that may be repeated
+       (i.e., mixing) either:
+         - A set number of repetitions
+         - A time duration
+ - [`step_label_plugin`][10]
+     * Optionally add text label to any step in protocol.
+     * Most recent and next upcoming labelled steps are indicated while running
+       protocol.
+ - [`user_prompt_plugin`][11]
+     * Add (optional) user prompt for each step in protocol (e.g., "Confirm
+       sample is loaded.")
+     * Protocol execution is paused until user confirms **OK** to proceed.
+     * If user selects `Cancel`, protocol is stopped.
+
+
+### Install plugins through MicroDrop GUI ###
+
+ 1. Install plugins:
+
+     ![Install MicroDrop plugins][install-plugins]
+
+ 2. Relaunch MicroDrop.
 
 ## Installing the device driver ##
 
