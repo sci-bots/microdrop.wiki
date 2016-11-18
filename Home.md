@@ -24,4 +24,4 @@ All source-code code is open-source and released under the [GPL](http://www.gnu.
 
 ## Troubleshooting
 
-If you're having problems, see the [[TroubleshootingGuide|TroubleshootingGuide]].
+If you're having problems, see the **[[TroubleshootingGuide|TroubleshootingGuide]]**.
