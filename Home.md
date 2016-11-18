@@ -19,7 +19,7 @@ All source-code code is open-source and released under the [GPL](https://github.
 
 ## Troubleshooting
 
-If you're having problems, see the **[[TroubleshootingGuide|TroubleshootingGuide]]** and check the [issue tracker](https://github.com/wheeler-microfluidics/microdrop/issues) for any known issues or to report new ones.
+If you're having problems, see the **[[Troubleshooting Guide]]** and check the [issue tracker](https://github.com/wheeler-microfluidics/microdrop/issues) for any known issues or to report new ones.
 
 ## Mailing lists
 
