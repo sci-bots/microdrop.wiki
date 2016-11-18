@@ -205,4 +205,3 @@ Feedback
     duration that is set for each step have been met. If the maximum
     number of repeats (under options) is exceeded, the protocol
     will fail.
-
