@@ -26,7 +26,7 @@ Once the installation has finished, you can launch MicroDrop from the Windows St
 
  <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
 
-## **Shortcuts** ##
+## Shortcuts ##
 
 The following shortcuts are available:
 
