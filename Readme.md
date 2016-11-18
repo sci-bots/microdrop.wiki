@@ -122,8 +122,6 @@ To install featured plugins:
 [14]: https://github.com/wheeler-microfluidics/mpm
 [15]: http://conda.pydata.org/docs/using/envs.html
 
-[github]: https://github.com/wheeler-microfluidics/microdrop/
-[readthedocs]: http://microdrop.readthedocs.io/
 [install-plugins]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugins-install.gif
 [microdrop-environment-shortcut]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-environment-shortcut.png
 
