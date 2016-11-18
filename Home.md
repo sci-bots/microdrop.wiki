@@ -1,5 +1,5 @@
-Welcome to MicroDrop
-====================
+# Welcome to MicroDrop #
+
 
 | Stable release (v1.0) | [msi](http://microfluidics.utoronto.ca/update/application/data/microdrop-1.0.0.msi) | [portable](http://microfluidics.utoronto.ca/downloads/microdrop_portable-1.0.exe) |
 | --- |:---:|:---:|
@@ -12,7 +12,6 @@ MicroDrop also supports the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=39
 
 Take a look at some [[screenshots|Screenshots]] or [videos](http://microfluidics.utoronto.ca/dropbot/#videos) of the software in action. For instructions on how to download and use the software, see the [[User Guide]].
 
-All source-code code is open-source and released under the [GPL](http://www.gnu.org/licenses/gpl.html). If your would like to
-contribute to this software, please check out the [[DeveloperGuide|DeveloperGuide]].
+All source-code code is open-source and released under the [GPL](http://www.gnu.org/licenses/gpl.html). If your would like to contribute to this software, please check out the [[DeveloperGuide|DeveloperGuide]].
 
 If you're having problems, see the [[TroubleshootingGuide|TroubleshootingGuide]].
