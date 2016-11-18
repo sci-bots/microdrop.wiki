@@ -1,5 +1,7 @@
 # Welcome to MicroDrop #
 
+[![Documentation Status](https://readthedocs.org/projects/microdrop/badge/?version=dev)](http://microdrop.readthedocs.io/en/dev/?badge=dev)
+[![Join the chat at https://gitter.im/wheeler-microfluidics/microdrop](https://badges.gitter.im/wheeler-microfluidics/microdrop.svg)](https://gitter.im/wheeler-microfluidics/microdrop?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 | Stable release (v1.0) | [msi](http://microfluidics.utoronto.ca/update/application/data/microdrop-1.0.0.msi) | [portable](http://microfluidics.utoronto.ca/downloads/microdrop_portable-1.0.exe) |
 | --- |:---:|:---:|
