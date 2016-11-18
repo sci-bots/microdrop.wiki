@@ -52,5 +52,3 @@ information.
 **Note** *`192.99.4.95` is the IP address of the official MicroDrop update
 server where MicroDrop dependencies not available on PyPI are stored as
 wheels*.
-
-<img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
