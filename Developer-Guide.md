@@ -12,9 +12,9 @@ You can develop MicroDrop using the official installer version (as described in 
 pip install -e <path to local microdrop git repository>
 ```
 
-# Issue tracker and mailing list
+## Issue tracker and mailing list
 
-We use github for [issue tracking](https://github.com/wheeler-microfluidics/microdrop/issues) and have a [DropBot ​development mailing list](https://groups.google.com/forum/#!forum/dropbot-dev) for reporting issues or asking questions related to DropBot and/or MicroDrop.
+For viewing open tickets and reporting new issues, use the github [issue tracker](https://github.com/wheeler-microfluidics/microdrop/issues). You can also join the [DropBot ​development mailing list](https://groups.google.com/forum/#!forum/dropbot-dev) to report issues or ask questions related to DropBot and/or MicroDrop.
 
 ## Plugin framework
 
