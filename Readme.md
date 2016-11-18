@@ -85,7 +85,7 @@ information.
 server where MicroDrop dependencies not available on PyPI are stored as
 wheels*.
 
-<img align="right" src="microdrop/static/images/microdrop-shortcuts.png" />
+<img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
 
 ## **Shortcuts** ##
 
@@ -241,13 +241,13 @@ To install featured plugins:
 [14]: https://github.com/wheeler-microfluidics/mpm
 [15]: http://conda.pydata.org/docs/using/envs.html
 
-[github]: https://github.com/wheeler-microfluidics/microdrop/tree/release-1.0
+[github]: https://github.com/wheeler-microfluidics/microdrop/tree/dev
 [readthedocs]: http://microdrop.readthedocs.io/
-[install-plugins]: microdrop/static/images/plugins-install.gif
-[microdrop-environment-shortcut]: microdrop/static/images/microdrop-environment-shortcut.png
-[microdrop-profile-manager]: microdrop/static/images/microdrop-plugin-manager-annotated.png
-[install-dependencies]: microdrop/static/images/plugin-manager-install-dependencies.png
-[remove-profile]: microdrop/static/images/plugin-manager-remove.png
+[install-plugins]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugins-install.gif
+[microdrop-environment-shortcut]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-environment-shortcut.png
+[microdrop-profile-manager]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-plugin-manager-annotated.png
+[install-dependencies]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin-manager-install-dependencies.png
+[remove-profile]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin-manager-remove.png
 
 Credits
 =======
