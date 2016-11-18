@@ -86,12 +86,13 @@ Before you can actually use the MicroDrop software, you will need to install plu
  1.  Select "File/Manage Plugins..." from the menu.
  2.  Click the "Download plugin..." button.
  3.  Select one or more plugins from the and click "OK".
+ 4. A few seconds later you should see a series of message boxes telling you that
+    the plugins were installed successfully. Plugins are stored in the MicroDrop
+    **profile** directory (`<Documents>\MicroDrop` by default) in a "plugins" sub-folder
+    (i.e., `<Documents>\MicroDrop\plugins`).
+ 5. The program will then shut itself down and you will need to restart it to finish the plugin installation.
 
-A few seconds later you should see a series of message boxes telling you that the plugins were installed successfully. Plugins are stored in a folder called "MicroDrop/plugins" which will be automatically created in your "My Documents" folder. The program will then shut itself down and you will need to restart it to finish the plugin installation.
-
-![Install MicroDrop plugins][install-plugins]
-
- 2. Relaunch MicroDrop.
+    ![Install MicroDrop plugins][install-plugins]
 
 ## Installing the device driver ##
 
@@ -100,7 +101,7 @@ The first time you plug in the Arduino, Windows will try to find the driver auto
 ## Loading a DMF device file ##
 
 To load an example device, download [this file](https://github.com/wheeler-microfluidics/microdrop/wiki/files/device)
-somewhere on your computer. Then from the MicroDrop menu, choose "File/Device/Load" and select the "device" file that you just downloaded. Once you've loaded a device for the first time, a copy of it will be stored in the "MicroDrop/devices" folder (located in "My Documents").
+somewhere on your computer. Then from the MicroDrop menu, choose "File/Device/Load" and select the "device" file that you just downloaded. Once you've loaded a device for the first time, a copy of it will be stored in the "MicroDrop/devices" folder (located in <Documents>).
 
 ## Importing a new DMF device ##
 
