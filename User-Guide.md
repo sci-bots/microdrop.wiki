@@ -80,7 +80,7 @@ Loading a DMF device file
 -------------------------
 
 To load an example device, download [this
-file](http://microfluidics.utoronto.ca/microdrop/attachment/wiki/UserGuide/device)
+file](https://github.com/wheeler-microfluidics/microdrop/wiki/files/device)
 somewhere on your computer (or here's the device file for the [OpenDrop
 v1.0](http://microfluidics.utoronto.ca/dropbot/media/OpenDrop/opendrop%20v1.0.dev)).
 Then from the MicroDrop menu, choose "File/Device/Load" and select
@@ -132,9 +132,9 @@ Now from the MicroDrop application:
 1.  Choose "File/device/import" from the menu and select your svg file.
 2.  Right click any electrode and edit the electrode area (mm2).
 3.  Right click and edit electrode channels according to the
-    [90-pin](http://microfluidics.utoronto.ca/microdrop/attachment/wiki/UserGuide/90-pin-map.pdf)
+    [90-pin](https://github.com/wheeler-microfluidics/microdrop/wiki/files/90-pin-map.pdf)
     or
-    [120-pin](http://microfluidics.utoronto.ca/microdrop/attachment/wiki/UserGuide/120-pin-map-v1.1.pdf) mappings.
+    [120-pin](https://github.com/wheeler-microfluidics/microdrop/wiki/files/120-pin-map-v1.1.pdf) mappings.
     Assigned electrodes will change from red to your chosen colour.
     Note: The number assignments of the 90/120 pin formats are very
     different
