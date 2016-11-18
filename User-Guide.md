@@ -89,7 +89,7 @@ Before you can actually use the MicroDrop software, you will need to install plu
 
 A few seconds later you should see a series of message boxes telling you that the plugins were installed successfully. Plugins are stored in a folder called "MicroDrop/plugins" which will be automatically created in your "My Documents" folder. The program will then shut itself down and you will need to restart it to finish the plugin installation.
 
-     ![Install MicroDrop plugins][install-plugins]
+![Install MicroDrop plugins][install-plugins]
 
  2. Relaunch MicroDrop.
 
@@ -195,6 +195,7 @@ Now from the MicroDrop application:
 [device_quality_control_plugin]: https://github.com/wheeler-microfluidics/device-quality-control-plugin
 [dmf_control_board_plugin]: https://github.com/wheeler-microfluidics/dmf_control_board_plugin
 [dmf_device_ui_plugin]: https://github.com/wheeler-microfluidics/dmf_device_ui_plugin
+[droplet_planning_plugin]: https://github.com/wheeler-microfluidics/droplet_planning_plugin
 [metadata_plugin]: https://github.com/wheeler-microfluidics/metadata_plugin
 [step_label_plugin]: https://github.com/wheeler-microfluidics/step_label_plugin
 [user_prompt_plugin]: https://github.com/wheeler-microfluidics/user_prompt_plugin
