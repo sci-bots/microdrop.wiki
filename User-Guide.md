@@ -52,18 +52,7 @@ Before you can actually use the MicroDrop software, you will need to install plu
 
 ### Featured plugins ###
 
-We currently support the [dmf_control_board plugin](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ControlBoard#Software) (used for the [DropBot][dropbot]) and have recently added support for the [OpenDrop](http://www.gaudi.ch/GaudiLabs/?page_id=392) (note that you need to be connected to the internet for this next step).
-
-1.  Select "File/Manage Plugins" from the menu.
-2.  Click the "Download plugin" button.
-3.  Select "dmf_control_board" or "open_drop" from the list and
-    click "OK".
-
-A few seconds later you should see a message box telling you that the plugin was installed successfully. Plugins are stored in a folder called "MicroDrop/plugins" which will be automatically created in your "My Documents" folder. The program will then shut itself down and you will need to restart it to finish the plugin installation.
-
-If you haven't flashed the firmware onto your system, you may need to do so before you can connect to it through MicroDrop. Here are links to instructions for the [DropBot](http://microfluidics.utoronto.ca/trac/dropbot/wiki/TroubleshootingGuide#FlashingnewfirmwareontotheArduino) and [OpenDrop](https://pypi.python.org/pypi/open-drop/).
-
-- [`device_quality_control_plugin`][device_quality_control_plugin]:
+ - [`device_quality_control_plugin`][device_quality_control_plugin]:
      * Perform impedance scan across all channels on microfluidics chip.
      * Can be used to identify suspected broken electrode traces.
      * **Requires `dmf_control_board_plugin`**.
@@ -94,7 +83,11 @@ If you haven't flashed the firmware onto your system, you may need to do so befo
 
 ### Install plugins through MicroDrop GUI ###
 
- 1. Install plugins:
+ 1.  Select "File/Manage Plugins..." from the menu.
+ 2.  Click the "Download plugin..." button.
+ 3.  Select one or more plugins from the and click "OK".
+
+A few seconds later you should see a series of message boxes telling you that the plugins were installed successfully. Plugins are stored in a folder called "MicroDrop/plugins" which will be automatically created in your "My Documents" folder. The program will then shut itself down and you will need to restart it to finish the plugin installation.
 
      ![Install MicroDrop plugins][install-plugins]
 
