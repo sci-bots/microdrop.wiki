@@ -8,16 +8,20 @@ For previous users upgrading from MicroDrop v1.0 to v2.0, there are a few caveat
 
 Development of MicroDrop v1.0 is no longer active, so we recommend that everyone upgrade to the v2.0 release; however, we recognize that some users may wish to continue using existing protocols, plugins, etc. For these users, the following instructions describe the recommended method for installing both versions (Microdrop v1.0 and v2.0) side-by-side.
 
-## Installing MicroDrop v1.0 as a separate environment ##
+## Installing MicroDrop v2.0 (and v1.0 as a separate environment) ##
 
  1. **Back up** existing MicroDrop **profile** directory (e.g.,
     `<Documents>\MicroDrop`) containing `devices` and `plugins` subdirectories.
+
  2. **Uninstall** existing MicroDrop installation (if applicable).
      - For portable installations, move the **profile** directory out of the 
        portable release (e.g., to `<Documents>\MicroDrop`) and delete portable
        installation directory.
+
  3. Rename your existing MicroDrop **profile** directory to `<Documents>\MicroDrop-v1.0`.
+
  4. Install the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
+
  5. Once MicroDrop v2.0 has been installed, launch the MicroDrop environment command prompt using the following shortcut:
 
    ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-environment-shortcut.png)
