@@ -1,4 +1,4 @@
-# Profile Manager **(new)** #
+# Profile Manager #
 
 In environments where, for example, multiple users are using the same computer
 to perform MicroDrop experiments, it can be helpful to create separate
