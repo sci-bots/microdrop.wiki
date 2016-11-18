@@ -1,13 +1,6 @@
-\[\[PageOutline\]\] {{{ \#!md
+## Getting Started
 
-Update
-======
-
-We're migrating to new installer method based on [PortablePython](http://portablepython.com), so some of this information is likely to change in the near future. See [here](PortablePythonBuild) for more details.
-
-}}}
-
-= Getting Started = ''MicroDrop'' is developed primarily in the \[http://python.org/ Python\] programming language. It has been designed with a \[\#Pluginframework plugin framework\] that makes it easy for developers to add custom functionality. Plugins are a great way to do things like add an interface to a new kind of hardware, sensor, etc. If you'd like to do something that cannot be accomplished through a plugin, you may want to try doing some core development by downloading the source code and setting up the development environment. In either case, we suggest that you read our \[http://microfluidics.utoronto.ca/trac/dropbot/wiki/CodingStyle CodingStyle\] document.
+MicroDrop is developed primarily in the [[Python|http://python.org/]] programming language. It has been designed with a [plugin framework](#Pluginframework) that makes it easy for developers to add custom functionality. Plugins are a great way to do things like add an interface to a new kind of hardware, sensor, etc. If you'd like to do something that cannot be accomplished through a plugin, you may want to try doing some core development by downloading the source code and setting up the development environment. In either case, we suggest that you read our \[http://microfluidics.utoronto.ca/trac/dropbot/wiki/CodingStyle CodingStyle\] document.
 
 If you're new to programming in Python, we've compiled a list of \[http://microfluidics.utoronto.ca/trac/dropbot/wiki/ProgrammingResources ProgrammingResources\] that should help get you up to speed quickly.
 
