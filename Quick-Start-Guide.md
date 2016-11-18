@@ -3,7 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Installing MicroDrop](#installing-microdrop)
-- [**Shortcuts**](#shortcuts)
+- [Shortcuts](#shortcuts)
 - [Installing plugins](#installing-plugins)
   - [Featured plugins](#featured-plugins)
   - [Install plugins through MicroDrop GUI](#install-plugins-through-microdrop-gui)
@@ -26,7 +26,7 @@ Once the installation has finished, you can launch MicroDrop from the Windows St
 
  <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
 
-## **Shortcuts** ##
+## Shortcuts ##
 
 The following shortcuts are available:
 
