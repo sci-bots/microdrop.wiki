@@ -43,3 +43,5 @@ can be imported to add it back to the profile list.
 **Warning:** Clicking the **Remove with data** button in the dialog removes the
 corresponding **profile** from the list, **and deletes the profile directory**.
 This **cannot be undone**.
+
+[microdrop-profile-manager]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-plugin-manager-annotated.png
