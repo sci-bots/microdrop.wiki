@@ -28,6 +28,6 @@ Within the "microdrop" folder, there should be a script called "install_dependen
 
 Once the "install_dependencies.py" script has completed, you will be prompted to add a couple of new directories to your path ([HowToEditTheWindowsPath instructions for editing the windows path]). Exit your current command shell and start a new one in order for the path changes to take effect. Now if you run the {{{python.exe install_dependencies.py}}} again, it should give you a message that all dependencies have been installed.
 
-== Installing !PyDev ==
+== Installing PyDev ==
 
 Download the latest version of !PyDev which is a plugin for Eclipse. Instructions and download links can be found on the [http://pydev.org/download.html PyDev website].
