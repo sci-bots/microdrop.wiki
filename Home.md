@@ -7,7 +7,7 @@
 
 MicroDrop is a graphical user interface for the [DropBot](http://microfluidics.utoronto.ca/dropbot) Digital Microfluidics control system (described in detail in ["Fobel et al., Appl. Phys. Lett. 102, 193513 (2013); doi: 10.1063/1.4807118"](http://dx.doi.org/10.1063/1.4807118)). If you use this information in work that you publish, please cite as appropriate.
 
-Take a look at some [screenshots](https://github.com/wheeler-microfluidics/microdrop/wiki/screenshots) or [videos](http://microfluidics.utoronto.ca/dropbot/#videos) of the software in action.
+Take a look at some [screenshots](https://github.com/wheeler-microfluidics/microdrop/wiki/screenshots) or [videos](https://www.youtube.com/playlist?list=PLIt-zp-hJBUE_vrqJAru6HLWtXAPULHTL) of the software in action.
 
 ## Getting started
 
