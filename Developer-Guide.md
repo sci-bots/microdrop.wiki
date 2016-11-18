@@ -19,3 +19,5 @@ We use github for [issue tracking](https://github.com/wheeler-microfluidics/micr
 ## Plugin framework
 
 MicroDrop's plugin framework uses the [Plugin Component Architecture](https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf) from the [PyUtilib project](https://software.sandia.gov/trac/pyutilib), which is based on the framework used in the [Trac project](http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture).
+
+Here's a [link to PowerPoint slides](https://github.com/wheeler-microfluidics/microdrop/files/2012-05-25-Microdrop plugin tutorial.pptx) from a tutorial on developing MicroDrop plugins.
