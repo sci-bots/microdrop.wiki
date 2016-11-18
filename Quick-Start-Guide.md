@@ -3,15 +3,10 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Installing MicroDrop](#installing-microdrop)
-- [Installing the control board plugin](#installing-the-control-board-plugin)
-- [Installing the device driver](#installing-the-device-driver)
-- [Loading a DMF device file](#loading-a-dmf-device-file)
-- [Importing a new DMF device](#importing-a-new-dmf-device)
-- [Starting an experiment](#starting-an-experiment)
-- [Realtime mode](#realtime-mode)
-- [Creating and running protocols](#creating-and-running-protocols)
-- [Shut Down](#shut-down)
-- [Feedback](#feedback)
+- [**Shortcuts**](#shortcuts)
+- [Installing plugins](#installing-plugins)
+  - [Featured plugins](#featured-plugins)
+  - [Install plugins through MicroDrop GUI](#install-plugins-through-microdrop-gui)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

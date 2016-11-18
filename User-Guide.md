@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Installing the device driver](#installing-the-device-driver)
+- [Loading a DMF device file](#loading-a-dmf-device-file)
+- [Importing a new DMF device](#importing-a-new-dmf-device)
+- [Starting an experiment](#starting-an-experiment)
+- [Realtime mode](#realtime-mode)
+- [Creating and running protocols](#creating-and-running-protocols)
+- [Shut Down](#shut-down)
+- [Feedback](#feedback)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Installing the device driver ##
 
 The first time you plug in the Arduino, Windows will try to find the driver automatically. If it fails, you may have to [[install the driver manually|Installing Arduino Driver]].
