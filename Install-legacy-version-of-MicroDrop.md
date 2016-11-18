@@ -1,6 +1,6 @@
-## New Users ##
+## New users
 
-For **new users**, we recommend installing the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[Quick Start Guide]].
+**For new users, we recommend installing the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[Quick Start Guide]].**
 
 ## Caveats for migrating from MicroDrop v1.0 to v2.0
 
