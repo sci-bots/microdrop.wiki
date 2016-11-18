@@ -1,10 +1,12 @@
 For new users, we recommend installing the [latest MicroDrop 2.0 - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[User Guide|User Guide]].
 
+## Caveats for migrating from MicroDrop v1.0 to v2.0
+
 For previous users upgrading from MicroDrop v1.0 to v2.0, there **are a few caveats to consider**:
 
 1. **Protocols created with MicroDrop v1.0 are not compatible with v2.0.**
 2. **MicroDrop v1.0 plugins are not compatible with v2.0.**
-3. **DMF device files have a new format (v1.0 devices can be imported into v2.0).**
+3. **DMF device files have a [[new format (v1.0 devices can be imported into v2.0) | MicroDrop2.0DeviceFormat]].**
 
 Development of MicroDrop v1.0 is no longer active, so we recommend that everyone upgrade to the v2.0 release; however, we recognize that some users may wish to continue using existing protocols, plugins, etc. For these users, the following instructions describe the recommended method for installing both versions (Microdrop v1.0 and v2.0) side-by-side.
 
