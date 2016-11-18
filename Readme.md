@@ -198,7 +198,6 @@ To install featured plugins:
 [readthedocs]: http://microdrop.readthedocs.io/
 [install-plugins]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugins-install.gif
 [microdrop-environment-shortcut]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-environment-shortcut.png
-[microdrop-profile-manager]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-plugin-manager-annotated.png
 [install-dependencies]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin-manager-install-dependencies.png
 [remove-profile]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin-manager-remove.png
 
