@@ -15,7 +15,7 @@ For instructions on how to download and use the software, see the **[[Quick Star
 
 ## Contributing
 
-All source-code code is open-source and released under the [GPL](http://www.gnu.org/licenses/gpl.html). If you would like to contribute to this software, please check out the **[[DeveloperGuide|DeveloperGuide]]**.
+All source-code code is open-source and released under the [GPL](https://github.com/wheeler-microfluidics/microdrop/blob/master/COPYING). If you would like to contribute to this software, please check out the **[[DeveloperGuide|DeveloperGuide]]**.
 
 ## Troubleshooting
 
