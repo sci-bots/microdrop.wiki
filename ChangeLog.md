@@ -19,7 +19,7 @@
   must match the major version of MicroDrop)
 * Add `on_plugin_install` hook to plugins (triggered on subsequent
   program launch). This may be used, for example, to
-  install dependencies.
+  install dependencies
 * Log serial number, hardware version and software versions of all
   hardware devices to the experiment log
 * Log all enabled plugins and their versions to the experiment log
