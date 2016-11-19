@@ -1,12 +1,12 @@
 ## Version 2.0
 
-* Device view implemented as a separate window/plugin
-* Improved video registration
+* Implement Device view as a separate window/plugin
+* Improve video registration
 * Add new profile manager which enables switching between multiple
   MicroDrop profile directories (e.g., plugins, devices, etc.) on the
   same computer
-* New microdrop plugin manager (mpm) command-line tool
-* Improved system for installing plugin dependencies and auto-updating
+* Add new microdrop plugin manager (mpm) command-line tool
+* Improve system for installing plugin dependencies and auto-updating
 * Lots of bug fixes
 
 ## Version 1.0
