@@ -7,7 +7,7 @@
 - [Installing plugins](#installing-plugins)
   - [Featured plugins](#featured-plugins)
   - [Install plugins through MicroDrop GUI](#install-plugins-through-microdrop-gui)
-- [Next steps](#next-steps)
+- [User guide](#user-guide)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -90,7 +90,7 @@ Before you can actually use the MicroDrop software, you will need to install plu
 
     ![Install MicroDrop plugins][install-plugins]
 
-## Next steps ##
+## User guide ##
 
 If you've made it this far, you should have a working MicroDrop installation. For further details on how to use the software, please check out the [User Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/User-Guide).
 
