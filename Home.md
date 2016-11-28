@@ -11,7 +11,7 @@ Take a look at some [screenshots](https://github.com/wheeler-microfluidics/micro
 
 ## Getting started
 
-For instructions on how to download and use the software, see the **[Quick Start Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Quick-Start-Guide)**.
+Check out the **[Quick Start Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Quick-Start-Guide)** for detailed instructions on downloading and installing MicroDrop. For further instructions on using the software, see the **[User Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/User-Guide).**
 
 ## Contributing
 
