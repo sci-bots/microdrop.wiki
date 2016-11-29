@@ -2,19 +2,19 @@
 
 **For new users, we recommend installing the [latest MicroDrop 2.x - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[Quick Start Guide]].**
 
-## Caveats for migrating from MicroDrop v1.0 to v2.0
+## Caveats for migrating from MicroDrop v1.x to v2.x
 
-For previous users upgrading from MicroDrop v1.0 to v2.0, there **are a few caveats to consider**:
+For previous users upgrading from MicroDrop v1.x to v2.x, there **are a few caveats to consider**:
 
-1. **Protocols created with MicroDrop v1.0 are not compatible with v2.0.**
-2. **MicroDrop v1.0 plugins are not compatible with v2.0.**
-3. **DMF device files have a [[new format|MicroDrop2.0DeviceFormat]] (v1.0 devices can be imported into v2.0).**
+1. **Protocols created with MicroDrop v1.x are not compatible with v2.x.**
+2. **MicroDrop v1.x plugins are not compatible with v2.x.**
+3. **DMF device files have a [[new format|MicroDrop2.0DeviceFormat]] (v1.x devices can be imported into v2.x).**
 
-Development of MicroDrop v1.0 is no longer active, so we recommend that everyone upgrade to the v2.0 release; however, we recognize that some users may wish to continue using existing protocols, plugins, etc.
+Development of MicroDrop v1.x is no longer active, so we recommend that everyone upgrade to the v2.x release; however, we recognize that some users may wish to continue using existing protocols, plugins, etc.
 
-For these users, the following instructions describe the recommended method for **installing both versions (Microdrop v1.0 and v2.0) side-by-side**.
+For these users, the following instructions describe the recommended method for **installing both versions (Microdrop v1.x and v2.x) side-by-side**.
 
-## Installing MicroDrop v2.0 (and v1.0 as a separate environment) ##
+## Installing MicroDrop v2.x (and v1.x as a separate environment) ##
 
  1. **Back up** existing MicroDrop **profile** directory (e.g.,
     `<Documents>\MicroDrop`) containing `devices` and `plugins` subdirectories.
@@ -28,7 +28,7 @@ For these users, the following instructions describe the recommended method for 
 
  4. Install the [latest MicroDrop 2.x - Windows `.exe`](https://github.com/wheeler-microfluidics/microdrop/releases/latest) according to the [[Quick Start Guide]].
 
- 5. Once MicroDrop v2.0 has been installed, launch the MicroDrop environment command prompt using the following shortcut:
+ 5. Once MicroDrop v2.x has been installed, launch the MicroDrop environment command prompt using the following shortcut:
 
    ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-environment-shortcut.png)
 
@@ -54,7 +54,7 @@ For these users, the following instructions describe the recommended method for 
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin-manager-install-dependencies.png)
 
- 11. Finally, you can launch Microdrop v1.0 by clicking on the `Launch` button.
+ 11. Finally, you can launch Microdrop v1.x by clicking on the `Launch` button.
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-profile-manager-v1.0.png)
 
