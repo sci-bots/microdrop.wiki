@@ -54,7 +54,7 @@ For these users, the following instructions describe the recommended method for 
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin-manager-install-dependencies.png)
 
- 11. Finally, you can launch Microdrop v1.x by clicking on the `Launch` button.
+ 11. Finally, you can launch Microdrop v1.0 by clicking on the `Launch` button.
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-profile-manager-v1.0.png)
 
