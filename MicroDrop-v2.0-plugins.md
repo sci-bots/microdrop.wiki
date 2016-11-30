@@ -68,5 +68,16 @@ Called immediately after a plugin has been extracted but before it is launched. 
 
 **Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe). See [this issue][197]**
 
+## Packaging plugins
+
+We currently use a `release.py` file included in each plugin's code repository to generate the `properties.yml` metadata file and package the plugin in a `*.tar.gz` archive file. The plugin `version` field is generated from each plugin's git repository (currently using the [`microdrop_utility.Version.from_git_repository`](https://github.com/wheeler-microfluidics/microdrop_utility/blob/d5863610d268d3cf35d8562e9d04730a32f76980/microdrop_utility/__init__.py#L185) method).
+
+Here are some ideas to support current use and language agnostic plugins down the road (note that not all of these need to be done all at once, or at all):
+
+1. Formally define our plugin version scheme (this might also be an opportunity to adopt the same versioning as the Conda build tool uses?). See [this issue][198]
+2. Write a command line tool to return the version string given a path to a git repository root and package this command line tool as a Conda package. See [this issue][198]
+3. Create a tool similar to Conda build (maybe we can figure out a way to actually use Conda build?) to package up a plugin release (replacing `release.py`). Even if we used Conda build to package plugins, we could still manually host and install those plugins like we are doing now.
+
 [pyutilib]: https://software.sandia.gov/trac/pyutilib]
 [197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
+[198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
