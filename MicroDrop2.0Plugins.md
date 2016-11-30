@@ -1,0 +1,57 @@
+## Introduction
+
+MicroDrop v1.0's plugin framework was based on the [Plugin Component Architecture](https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf) from the [PyUtilib project][pyutilib], which itself was based on the framework used in the [Trac project](http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture).
+
+Going forward, we aim to replace this framework with a new one based on [zeromq](http://zeromq.org/) sockets, with the goals of:
+1. allowing people to write plugins in any language
+2. allowing plugins to run in separate processes on the same or different computers connected over the network
+3. allowing the main process (i.e., the event loop) to run on one computer (perhaps an embedded system integrated into the DropBot on a raspberry PI or similar) which can then be controlled by one or more remote/thin clients (e.g., on other PCs, phones, or tablets)
+
+## Plugin structure
+
+A MicroDrop plugin is simply an archive file folder (either `*.zip` or `*.tar.gz`) containing the following files (at a minimum):
+
+```
+/
+  __init__.py
+  properties.yml
+  hooks /
+          Windows /
+                    on_plugin_install.bat
+          Linux /
+                    on_plugin_install.sh
+```
+
+### __init__.py
+
+This file is necessary for [PyUtilib][pyutilib] based plugins, in which plugins are loaded by importing the plugin root directory. This should probably be replaced by an `on_plugin_start` hook (or similar) which will start a separate plugin process in a way that is language agnostic.
+
+### properties.yml
+
+A [YAML](https://en.wikipedia.org/wiki/YAML) file which contains plugin metadata. For example, here are the contents of the `properties.yml` file from the [dmf_control_board_plugin](https://github.com/wheeler-microfluidics/dmf_control_board_plugin):
+
+```
+{
+  package_name: dmf_control_board_plugin,
+  plugin_name: wheelerlab.dmf_control_board_plugin,
+  version: 2.2.4
+}
+```
+
+Here's a description for each of the metadata keys:
+
+* `package_name`: name of the folder in which the plugin will be extracted (must be a valid Python package name and unique across all plugins). **Note: maybe we don't need this if we're not importing plugins as Python packages?**
+* `plugin_name`: MicroDrop plugin name (must be unique across all plugins)
+* `version`: plugin version
+
+### hooks
+
+The following plugin hooks are defined. For Windows, these are `*.bat` files stored in the `hooks/Windows` folder. For Linux/Mac OS, they are `*.sh` files stored in the `hooks/Linux` folder.
+
+#### on_plugin_install
+
+Called immediately after a plugin has been extracted but before it is run. Commonly used to install plugin requirements (e.g., using pip). This script receives the path to the Python executable as it's first argument.
+
+**Note: how can we generalize this? Might plugins written in other languages need some kind of similar information?**
+
+[pyutilib]: https://software.sandia.gov/trac/pyutilib]
