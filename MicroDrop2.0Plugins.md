@@ -4,7 +4,7 @@
 
 - [Introduction](#introduction)
 - [Plugin structure](#plugin-structure)
-  - [__init__.py](#__init__py)
+  - [\_\_init\_\_.py](#%5C_%5C_init%5C_%5C_py)
   - [properties.yml](#propertiesyml)
   - [hooks](#hooks)
     - [on_plugin_install](#on_plugin_install)
@@ -36,7 +36,7 @@ A MicroDrop plugin is simply a file folder (which can be installed from an archi
                     on_plugin_install.sh
 ```
 
-### __init__.py
+### \_\_init\_\_.py
 
 This file is necessary for [PyUtilib][pyutilib] based plugins, in which plugins are loaded by importing the plugin root directory. This should probably be replaced by an `on_plugin_start` hook (or similar) which will start a separate plugin process in a way that is language agnostic. See [this issue][197].
 
