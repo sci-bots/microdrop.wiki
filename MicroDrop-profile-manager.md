@@ -1,11 +1,11 @@
-# Profile Manager #
+# Profile manager
 
 In environments where, for example, multiple users are using the same computer
 to perform MicroDrop experiments, it can be helpful to create separate
 MicroDrop **profiles**.  Each MicroDrop **profile** contains **devices** and
 **plugins**, as well as **experiment logs**.
 
-The **MicroDrop Profile Manager** provides an interface to manage one or more
+The **MicroDrop profile manager** provides an interface to manage one or more
 MicroDrop profiles.  Initially, the **default profile path** (i.e.,
 `<Documents>\MicroDrop`) is listed.
 
@@ -19,7 +19,7 @@ As shown below:
  - Listed profiles may be **opened** in the system file browser.
  - MicroDrop may be **launched** using any of the listed profiles.
 
-![MicroDrop Profile Manager][microdrop-profile-manager]
+![MicroDrop profile manager][microdrop-profile-manager]
 
 
 ## Import profile ##
@@ -27,14 +27,14 @@ As shown below:
 When an existing **profile** is imported, **plugin** dependencies are installed
 while the following dialog is displayed:
 
-![MicroDrop Profile Manager - install dependencies][install-dependencies]
+![MicroDrop profile manager - install dependencies][install-dependencies]
 
 ## Remove profile ##
 
 The following **dialog** is displayed when the **Remove** button for a listed
 profile is **clicked**:
 
-![MicroDrop Profile Manager - remove profile][remove-profile]
+![MicroDrop profile manager - remove profile][remove-profile]
 
 Clicking the **Remove** button in the dialog removes the corresponding
 **profile** from the list, but **does not** delete any files.  The **profile**
