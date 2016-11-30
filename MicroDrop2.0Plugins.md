@@ -25,7 +25,7 @@ A MicroDrop plugin is simply a file folder (which can be installed from an archi
 
 ### __init__.py
 
-This file is necessary for [PyUtilib][pyutilib] based plugins, in which plugins are loaded by importing the plugin root directory. This should probably be replaced by an `on_plugin_start` hook (or similar) which will start a separate plugin process in a way that is language agnostic.
+This file is necessary for [PyUtilib][pyutilib] based plugins, in which plugins are loaded by importing the plugin root directory. This should probably be replaced by an `on_plugin_start` hook (or similar) which will start a separate plugin process in a way that is language agnostic. See [this issue][197].
 
 ### properties.yml
 
@@ -53,6 +53,7 @@ The following plugin hooks are defined. For Windows, these are `*.bat` files sto
 
 Called immediately after a plugin has been extracted but before it is launched. This file is commonly used to install plugin requirements (e.g., using pip). This script receives the path to the Python executable as it's first argument.
 
-**Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe).**
+**Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe). See [this issue][197]**
 
 [pyutilib]: https://software.sandia.gov/trac/pyutilib]
+[197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
