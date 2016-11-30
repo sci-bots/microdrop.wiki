@@ -33,11 +33,11 @@ The following shortcuts are available:
 
  - **Documentation**: Open [online MicroDrop documentation][readthedocs].
  - **GitHub project**: Open MicroDrop [GitHub project page][github].
- - **MicroDrop Profile Manager**: Launch [[MicroDrop profile manager|MicroDrop Profile Manager]]
+ - **MicroDrop Profile Manager**: Launch [MicroDrop profile manager]
  - **MicroDrop environment prompt**: Launch Windows command prompt with
    MicroDrop Conda environment activated.
  - **MicroDrop**: Launch MicroDrop if only one **profile** is available
-   *(default)*.  Otherwise, launch [[MicroDrop Profile Manager|MicroDrop Profile Manager]] to select
+   *(default)*.  Otherwise, launch [MicroDrop profile Manager] to select
    **profile** to launch.
      * **Tip**: Right-click on shortcut to **pin** to **taskbar** for easy
        access.
@@ -92,7 +92,7 @@ Before you can actually use the MicroDrop software, you will need to install plu
 
 ## User guide ##
 
-If you've made it this far, you should have a working MicroDrop installation. For further details on how to use the software, please check out the [User Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/User-Guide).
+If you've made it this far, you should have a working MicroDrop installation. For further details on how to use the software, please check out the [User guide](https://github.com/wheeler-microfluidics/microdrop/wiki/User-guide).
 
 [github]: https://github.com/wheeler-microfluidics/microdrop/
 [readthedocs]: http://microdrop.readthedocs.io/
