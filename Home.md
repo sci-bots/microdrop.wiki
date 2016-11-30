@@ -11,15 +11,15 @@ Take a look at some [screenshots](https://github.com/wheeler-microfluidics/micro
 
 ## Getting started
 
-Check out the **[Quick Start Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Quick-Start-Guide)** for detailed instructions on downloading and installing MicroDrop. For further instructions on using the software, please see the **[User Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/User-Guide).**
+Check out the **[Quick start guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Quick-Start-Guide)** for detailed instructions on downloading and installing MicroDrop. For further instructions on using the software, please see the **[User guide](https://github.com/wheeler-microfluidics/microdrop/wiki/User-Guide).**
 
 ## Contributing
 
-All source-code code is open-source and released under the [GPL](https://github.com/wheeler-microfluidics/microdrop/blob/master/COPYING). If you would like to contribute to this software, please check out the **[Developer Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Developer-Guide)**.
+All source-code code is open-source and released under the [GPL](https://github.com/wheeler-microfluidics/microdrop/blob/master/COPYING). If you would like to contribute to this software, please check out the **[Developer guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Developer-Guide)**.
 
 ## Troubleshooting
 
-If you're having problems, see the **[Troubleshooting Guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Troubleshooting-Guide)** and check the [issue tracker](https://github.com/wheeler-microfluidics/microdrop/issues) for any known issues or to report new ones.
+If you're having problems, see the **[Troubleshooting guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Troubleshooting-Guide)** and check the [issue tracker](https://github.com/wheeler-microfluidics/microdrop/issues) for any known issues or to report new ones.
 
 ## Mailing lists
 
