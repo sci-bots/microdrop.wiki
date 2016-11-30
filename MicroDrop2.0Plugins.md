@@ -53,6 +53,6 @@ The following plugin hooks are defined. For Windows, these are `*.bat` files sto
 
 Called immediately after a plugin has been extracted but before it is launched. This file is commonly used to install plugin requirements (e.g., using pip). This script receives the path to the Python executable as it's first argument.
 
-**Note: how can we generalize this? Might plugins written in other languages need some kind of similar information?**
+**Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe).**
 
 [pyutilib]: https://software.sandia.gov/trac/pyutilib]
