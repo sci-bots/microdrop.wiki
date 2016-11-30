@@ -17,6 +17,8 @@ Troubleshooting
 **Note:** *If you are having hardware-related problems, check out the
 [DropBot TroubleshootingGuide](http://microfluidics.utoronto.ca/trac/dropbot/wiki/TroubleshootingGuide).*
 
+If you can't find the solution to your problem here, check the [DropBot dev list](https://groups.google.com/forum/#!forum/dropbot-dev). Please search the archived messages first, but if that fails, send an email to the list and we'll be happy to help.
+
 1. MicroDrop fails to start after upgrading
 -------------------------------------------
 
@@ -28,42 +30,4 @@ application and reinstall the latest version of each plugin.
 2. MicroDrop fails to start after upgrading `dmf_control_board` plugin
 --------------------------------------------------------------------------
 
-We're still trying to track down the root cause of this issue, but as a
-workaround, try the following:
-
-1.  Find the directory where MicroDrop is installed. We'll refer to this
-    directory as `<microdrop_dir>` in the remaining steps.
-
-    -   If MicroDrop was installed using the installer, it should be in
-        `C:\Program Files (x86)\MicroDrop`.
-    -   If using the portable version of MicroDrop, it will be wherever
-        the archive was extracted (e.g.,
-        `C:\Users\<username>\Desktop\microdrop-1.0`).
-
-1.  Find the MicroDrop `plugins` directory. We'll refer to this
-    directory as `<plugins_dir>` in the remaining steps.
-
-    -   If MicroDrop was installed using the installer, it should be in
-        `C:\Users\<username>\Documents\MicroDrop\plugins`.
-    -   If using the portable version of MicroDrop, it should be in
-        `<microdrop_dir>\MicroDrop\plugins`.
-
-1.  Launch a Windows command prompt as adminstrator. The process may
-    vary based on the version of Windows, but should be similar to the
-    following:
-
-    -   Press `Windows` key.
-    -   Type `cmd`.
-    -   Right-click on `Command Prompt` and select `Run
-        as administrator`.
-1.  Change directory into `<plugins_dir>\dmf_control_board` plugin
-    directory:
-
-        cd <plugins_dir>\dmf_control_board
-
-1.  Run the following command to update/install the requirements for the
-    updated control board plugin:
-
-        <microdrop_dir>\python-2.7.9\python.exe -m pip install -r requirements.txt
-
-1.  Start MicroDrop.
+If your version of MicroDrop is < v2.4, try updating to the latest version using the [[Quick start guide]]. If you're MicroDrop version is >= v2.4 and you are still experiencing this issue, please send an email to the [DropBot dev list](https://groups.google.com/forum/#!forum/dropbot-dev).
