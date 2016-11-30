@@ -3,13 +3,14 @@
 MicroDrop v1.0's plugin framework was based on the [Plugin Component Architecture](https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf) from the [PyUtilib project][pyutilib], which itself was based on the framework used in the [Trac project](http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture).
 
 Going forward, we aim to replace this framework with a new one based on [zeromq](http://zeromq.org/) sockets, with the goals of:
-1. allowing people to write plugins in any language
-2. allowing plugins to run in separate processes on the same or different computers connected over the network
-3. allowing the main process (i.e., the event loop) to run on one computer (perhaps an embedded system integrated into the DropBot on a raspberry PI or similar) which can then be controlled by one or more remote/thin clients (e.g., on other PCs, phones, or tablets)
+
+ 1. supporting plugins written in any language
+ 2. allowing plugins to run in separate processes on the same or different computers connected over the network
+ 3. running the main process (i.e., the event loop) to run on one computer (perhaps an embedded system integrated into the DropBot on a raspberry PI or similar) which can then be controlled by one or more remote/thin clients (e.g., on other PCs, phones, or tablets)
 
 ## Plugin structure
 
-A MicroDrop plugin is simply an archive file folder (either `*.zip` or `*.tar.gz`) containing the following files (at a minimum):
+A MicroDrop plugin is simply a file folder (which can be installed from an archived `*.zip` or `*.tar.gz` file) containing the following files (at a minimum):
 
 ```
 /
@@ -50,7 +51,7 @@ The following plugin hooks are defined. For Windows, these are `*.bat` files sto
 
 #### on_plugin_install
 
-Called immediately after a plugin has been extracted but before it is run. Commonly used to install plugin requirements (e.g., using pip). This script receives the path to the Python executable as it's first argument.
+Called immediately after a plugin has been extracted but before it is launched. This file is commonly used to install plugin requirements (e.g., using pip). This script receives the path to the Python executable as it's first argument.
 
 **Note: how can we generalize this? Might plugins written in other languages need some kind of similar information?**
 
