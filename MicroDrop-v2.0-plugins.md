@@ -11,6 +11,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+**See [project page][1]**
+
 ## Introduction
 
 MicroDrop v1.0's plugin framework was based on the [Plugin Component Architecture](https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf) from the [PyUtilib project][pyutilib], which itself was based on the framework used in the [Trac project](http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture).
