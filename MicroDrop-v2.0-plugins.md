@@ -62,13 +62,13 @@ Here's a description for each of the metadata keys:
 
 ### hooks
 
-The following plugin hooks are defined. For Windows, these are `*.bat` files stored in the `hooks/Windows` folder. For Linux/Mac OS, they are `*.sh` files stored in the `hooks/Linux` folder.
+The following plugin hooks are defined. For Windows, these are `*.bat` files stored in the `hooks/Windows` folder. For Linux/Mac OS, they are `*.sh` files stored in the `hooks/Linux` folder.  (See also [this issue][197])
 
 #### on_plugin_install
 
 Called immediately after a plugin has been extracted but before it is launched. This file is commonly used to install plugin requirements (e.g., using pip). This script receives the path to the Python executable as it's first argument.
 
-**Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe). See [this issue][197]**
+**Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe). See [this issue][198] for more info.**
 
 ## Packaging plugins
 
@@ -84,3 +84,4 @@ Here are some ideas to support current use and language agnostic plugins down th
 [pyutilib]: https://software.sandia.gov/trac/pyutilib]
 [197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
 [198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
+[199]: https://github.com/wheeler-microfluidics/microdrop/issues/199
