@@ -11,7 +11,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-**See [project page][1]**
+**See [project page][project-page]**
 
 ## Introduction
 
@@ -80,6 +80,7 @@ Here are some ideas to support current use and language agnostic plugins down th
 2. Write a command line tool to return the version string given a path to a git repository root and package this command line tool as a Conda package. See [this issue][198]
 3. Create a tool similar to Conda build (maybe we can figure out a way to actually use Conda build?) to package up a plugin release (replacing `release.py`). Even if we used Conda build to package plugins, we could still manually host and install those plugins like we are doing now.
 
+[project-page]: https://github.com/wheeler-microfluidics/microdrop/projects/1
 [pyutilib]: https://software.sandia.gov/trac/pyutilib]
 [197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
 [198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
