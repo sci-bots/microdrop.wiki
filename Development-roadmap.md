@@ -1,18 +1,11 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Improvements to build/package/testing infrastructure](#improvements-to-buildpackagetesting-infrastructure)
 - [Transition user interface to the browser](#transition-user-interface-to-the-browser)
 - [New plugin framework](#new-plugin-framework)
 - [MicroDrop protocols 2.0](#microdrop-protocols-20)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-**Table of Contents**
-
-- [Improvements to build/package/testing infrastructure](#improvements-to-buildpackagetesting-infrastructure)
-- [Transition user interface to the browser](#transition-user-interface-to-the-browser)
-- [New plugin framework](#new-plugin-framework)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
