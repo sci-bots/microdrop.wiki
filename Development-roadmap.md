@@ -2,6 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+- [Improvements to build/package/testing infrastructure](#improvements-to-buildpackagetesting-infrastructure)
+- [Transition user interface to the browser](#transition-user-interface-to-the-browser)
+- [New plugin framework](#new-plugin-framework)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Improvements to build/package/testing infrastructure
 
 For MicroDrop v2.0, we moved to a [Miniconda](http://conda.pydata.org/miniconda.html)-based installer. There's a lot of work to do in creating conda packages for all of our projects, making these packages cross-platform, and setting up automated build and testing triggered by git hooks.
