@@ -15,7 +15,9 @@ For MicroDrop v2.0, we moved to a [Miniconda](http://conda.pydata.org/miniconda.
 
 ## Transition user interface to the browser
 
-We'd like to rewrite MicroDrop's user interface using a [Jupyter Lab](http://jupyterlab.github.io/jupyterlab/)/[PhosphoJS](http://phosphorjs.github.io/) browser-based layout (e.g., existing [webui-plugin](https://github.com/wheeler-microfluidics/webui-plugin)). This will make it easier to install/maintain a version of MicroDrop that can easily run on different platforms including phones and tablets.
+We'd like to rewrite MicroDrop's user interface using a [Jupyter Lab](http://jupyterlab.github.io/jupyterlab/)/[PhosphorJS][phosphor.js] browser-based layout (e.g., existing [webui-plugin](https://github.com/wheeler-microfluidics/webui-plugin)). This will make it easier to install/maintain a version of MicroDrop that can easily run on different platforms including phones and tablets.
+
+The plan is to have each component of the UI be packaged independently as a [PhosphorJS][phosphor.js] widget.  Each [PhosphorJS][phosphor.js] widget is a simple class that corresponds to a `<div>` tag in the browser window, which can be filled with arbitrary HTML (e.g., existing [webui-plugin](https://github.com/wheeler-microfluidics/webui-plugin)).
 
 ## New plugin framework
 
@@ -32,3 +34,4 @@ Some outstanding issues related to this process:
 * [Add support to specify plugin requirements as Conda packages (i.e., `conda-requirements.txt`)](https://github.com/wheeler-microfluidics/microdrop/issues/199)
 
 [hub-spoke]: http://www.enterpriseintegrationpatterns.com/ramblings/03_hubandspoke.html
+[phosphor.js]: http://phosphorjs.github.io/
