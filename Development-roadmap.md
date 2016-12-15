@@ -33,5 +33,16 @@ Some outstanding issues related to this process:
 * [New hook for launching v2.0 plugins](https://github.com/wheeler-microfluidics/microdrop/issues/197)
 * [Add support to specify plugin requirements as Conda packages (i.e., `conda-requirements.txt`)](https://github.com/wheeler-microfluidics/microdrop/issues/199)
 
+## MicroDrop protocols 2.0
+
+Current MicroDrop protocols consist of a list of steps that are executed sequentially. This makes it difficult to do things like conditional branching (e.g., based on input from a sensor). We'd like to develop a new protocol data structure that can support these types control flows and also a user interface for creating/editing them.
+
+Related to the new protocol structure, we will need to create one or more new UI(s) for programming protocols.
+
+For example:
+
+ - Graphical flow chart/directed graph
+ - Domain specific language?
+
 [hub-spoke]: http://www.enterpriseintegrationpatterns.com/ramblings/03_hubandspoke.html
 [phosphor.js]: http://phosphorjs.github.io/
