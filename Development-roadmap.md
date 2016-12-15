@@ -1,0 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Improvements to build/package/testing infrastructure
+
+For MicroDrop v2.0, we moved to a [Miniconda](http://conda.pydata.org/miniconda.html)-based installer. There's a lot of work to do in creating conda packages for all of our projects, making these packages cross-platform, and setting up automated build and testing triggered by git hooks.
+
+## Transition user interface to the browser
+
+We'd like to rewrite MicroDrop's user interface using a [Jupyter Lab](http://jupyterlab.github.io/jupyterlab/)/[PhosphoJS](http://phosphorjs.github.io/) browser-based layout (e.g., existing [webui-plugin](https://github.com/wheeler-microfluidics/webui-plugin)). This will make it easier to install/maintain a version of MicroDrop that can easily run on different platforms including phones and tablets.
+
+## New plugin framework
+
+We are planning to transition to a new plugin framework based on [zeromq](http://zeromq.org/) messaging. The goal is allow each plugin to operate as an independent process that registers with a [central hub](https://github.com/wheeler-microfluidics/zmq-plugin). Other goals of this framework are:
+
+1. To be language agnostic (i.e., support plugins written in any language)
+2. Allow plugins to run on a single computer or multiple computers connected over the network
+3. Others?
+
+Plugins can publish and subscribe to messages exposed through the hub. Some of this functionality is already implemented in MicroDrop 2.0 (e.g., the [central hub](https://github.com/wheeler-microfluidics/zmq-plugin), [dmf_device_ui_plugin](https://github.com/wheeler-microfluidics/dmf_device_ui_plugin)) but the intention is to migrate all existing plugins to using this framework and drop the PyUtilib-based system.
+
+Some outstanding issues related to this process:
+* [New hook for launching v2.0 plugins](https://github.com/wheeler-microfluidics/microdrop/issues/197)
+* [Add support to specify plugin requirements as Conda packages (i.e., `conda-requirements.txt`)](https://github.com/wheeler-microfluidics/microdrop/issues/199)
