@@ -19,7 +19,7 @@ We'd like to rewrite MicroDrop's user interface using a [Jupyter Lab](http://jup
 
 ## New plugin framework
 
-We are planning to transition to a new plugin framework based on [zeromq](http://zeromq.org/) messaging. The goal is allow each plugin to operate as an independent process that registers with a [central hub](https://github.com/wheeler-microfluidics/zmq-plugin). Other goals of this framework are:
+We are planning to transition to a new plugin framework using a [hub and spoke][hub-spoke] architecture (our current implementation is based on [zeromq](http://zeromq.org/) messaging). The goal is allow each plugin to operate as an independent process that registers with a [central hub](https://github.com/wheeler-microfluidics/zmq-plugin). Other goals of this framework are:
 
 1. To be language agnostic (i.e., support plugins written in any language)
 2. Allow plugins to run on a single computer or multiple computers connected over the network
@@ -30,3 +30,5 @@ Plugins can publish and subscribe to messages exposed through the hub. Some of t
 Some outstanding issues related to this process:
 * [New hook for launching v2.0 plugins](https://github.com/wheeler-microfluidics/microdrop/issues/197)
 * [Add support to specify plugin requirements as Conda packages (i.e., `conda-requirements.txt`)](https://github.com/wheeler-microfluidics/microdrop/issues/199)
+
+[hub-spoke]: http://www.enterpriseintegrationpatterns.com/ramblings/03_hubandspoke.html
