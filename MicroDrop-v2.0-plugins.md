@@ -1,27 +1,8 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents** *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+This document describes details of the MicroDrop plugin framework.
 
-- [Introduction](#introduction)
-- [Plugin structure](#plugin-structure)
-  - [\_\_init\_\_.py](#%5C_%5C_init%5C_%5C_py)
-  - [properties.yml](#propertiesyml)
-  - [hooks](#hooks)
-    - [on_plugin_install](#on_plugin_install)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-**See [project page][project-page]**
-
-## Introduction
-
-MicroDrop v1.0's plugin framework was based on the [Plugin Component Architecture](https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf) from the [PyUtilib project][pyutilib], which itself was based on the framework used in the [Trac project](http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture).
-
-Going forward, we aim to replace this framework with a new one based on [zeromq](http://zeromq.org/) sockets, with the goals of:
-
- 1. supporting plugins written in any language
- 2. allowing plugins to run in separate processes on the same or different computers connected over the network
- 3. running the main process (i.e., the event loop) to run on one computer (perhaps an embedded system integrated into the DropBot on a raspberry PI or similar) which can then be controlled by one or more remote/thin clients (e.g., on other PCs, phones, or tablets)
+It will be updated according as progress proceeds along the [development
+roadmap](MicroDrop-RoadMap) for [MicroDrop
+v2.0](MicroDrop-v2.0-SoftwareArchitecture).
 
 ## Plugin structure
 
@@ -80,8 +61,6 @@ Here are some ideas to support current use and language agnostic plugins down th
 2. Write a command line tool to return the version string given a path to a git repository root and package this command line tool as a Conda package. See [this issue][198]
 3. Create a tool similar to Conda build (maybe we can figure out a way to actually use Conda build?) to package up a plugin release (replacing `release.py`). Even if we used Conda build to package plugins, we could still manually host and install those plugins like we are doing now.
 
-[project-page]: https://github.com/wheeler-microfluidics/microdrop/projects/1
-[pyutilib]: https://software.sandia.gov/trac/pyutilib]
 [197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
 [198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
-[199]: https://github.com/wheeler-microfluidics/microdrop/issues/199
+[pyutilib]: https://software.sandia.gov/trac/pyutilib]
