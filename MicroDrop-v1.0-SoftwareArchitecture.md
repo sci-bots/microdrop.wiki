@@ -7,6 +7,9 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+**See also: [MicroDrop v2.0 Software Architecture](MicroDrop-v2.0-SoftwareArchitecture)**
+
+
 **Key characteristics**:
 
  - All code written in Python (version 2.7).
