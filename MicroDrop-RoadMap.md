@@ -28,7 +28,10 @@ See [here](MicroDrop-v2.0-SoftwareArchitecture) for more details.
 
 **Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
 
- - **[ ]** **Language agnostic**, **network compatible** plugin
+ - **[i]** Bundle MicroDrop and dependencies as [Conda][conda] packages
+     * **[x]** Windows 32-bit
+     * **[i]** Linux 32-bit
+ - **[i]** **Language agnostic**, **network compatible** plugin
    **communication** (see [here][p1])
      * **[x]** Add [`zmq_hub_plugin`][md-zmq-hub] as a core MicroDrop plugin
      * **[i]** Port **[PyUtilib Component Architecture][pca]
@@ -44,7 +47,7 @@ See [here](MicroDrop-v2.0-SoftwareArchitecture) for more details.
    remove all UI code from core MicroDrop application).
 
 
-# MicroDrop v3.0 #
+# MicroDrop v3.0: ZeroMQ plugins (including cloud/web UI plugin) #
 
 [[images/microdrop-remote.png]]
 
@@ -68,8 +71,9 @@ architecture:
 **Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
 
  - **[i]** Develop web-browser based MicroDrop UI (see [here][webui-plugin])
- - **[ ]** Package MicroDrop v2.0 for ARM (after removing GTK code from core
-   application) for Linux on ARM processors
+ - **[ ]** Bundle MicroDrop and dependencies (after removing GTK code from core
+   application) as [Conda][conda] packages
+     * **[ ]** ARM (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip])
  - **[ ]** Remote monitoring
      * **[ ]** WebRTC video stream from webcam connected to embedded computer
        (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip]) (**TODO** create
