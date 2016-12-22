@@ -1,5 +1,7 @@
 # MicroDrop v1.0: pyutilib Python plugins #
 
+[[images/microdrop-local.png]]
+
 See [here](MicroDrop-v1.0-SoftwareArchitecture) for more details.
 
  - All code written in Python (version 2.7).
@@ -43,6 +45,8 @@ See [here](MicroDrop-v2.0-SoftwareArchitecture) for more details.
 
 
 # MicroDrop v3.0 #
+
+[[images/microdrop-remote.png]]
 
 Both [MicroDrop v1.0](MicroDrop-v1.0-SoftwareArchitecture) and [MicroDrop
 v2.0](MicroDrop-v2.0-SoftwareArchitecture) assume the MicroDrop application is
