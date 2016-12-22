@@ -81,8 +81,8 @@ architecture:
      * **[ ]** ARM (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip])
  - **[ ]** Remote monitoring
      * **[ ]** WebRTC video stream from webcam connected to embedded computer
-       (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip]) (**TODO** create
-       issue)
+       (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip])  (see [issue
+       #205][i205])
      * **[ ]** Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin`
        API][zmq-plugin].
      * **[ ]** Connect to remote WebRTC video stream from [MicroDrop web
@@ -97,6 +97,7 @@ architecture:
 [i202]: https://github.com/wheeler-microfluidics/microdrop/issues/202
 [i203]: https://github.com/wheeler-microfluidics/microdrop/issues/203
 [i204]: https://github.com/wheeler-microfluidics/microdrop/issues/204
+[i205]: https://github.com/wheeler-microfluidics/microdrop/issues/205
 [mpa]: https://blog.chromium.org/2008/09/multi-process-architecture.html
 [p1]: https://github.com/wheeler-microfluidics/microdrop/projects/1
 [1]: https://en.wikipedia.org/wiki/Process_isolation
