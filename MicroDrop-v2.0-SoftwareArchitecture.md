@@ -112,7 +112,6 @@ See the [MicroDrop development roadmap](MicroDrop-RoadMap).
 [mpa]: https://blog.chromium.org/2008/09/multi-process-architecture.html
 [microdrop-current]: https://github.com/wheeler-microfluidics/microdrop/tree/19d4393a26a556ed79b902c12d98c50d23578c5c
 [1]: https://en.wikipedia.org/wiki/Process_isolation
-[2]: http://www.enterpriseintegrationpatterns.com/ramblings/03_hubandspoke.html
 [init-plugin]: https://github.com/wheeler-microfluidics/microdrop/tree/46c1c31a2bf3c3d953d35195667ccc1af7df3c04
 [dropbots]: http://microfluidics.utoronto.ca/trac/dropbot/wiki/DropBotsInTheWild
 [dropbot]: http://microfluidics.utoronto.ca/dropbot/
