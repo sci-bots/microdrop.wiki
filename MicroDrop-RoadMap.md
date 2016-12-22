@@ -20,6 +20,8 @@ See [here](MicroDrop-v1.0-SoftwareArchitecture) for more details.
 
 # MicroDrop v2.0: pyutilib Python plugins + ZeroMQ plugins #
 
+[[images/plugins-hub-spoke.png]]
+
 See [here](MicroDrop-v2.0-SoftwareArchitecture) for more details.
 
 **Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
