@@ -33,7 +33,7 @@ However, a lot has changed since then:
   - Javascript has matured into a popular server/application language (thanks
     in large part to [Node.js][nodejs])
 
-With **MicroDrop v2.0**, our goal is to pivot development to we take these
+With **MicroDrop v2.0**, our goal is to pivot development to take these
 points (and more) into consideration.
 
 At a high-level, the goals of MicroDrop v2.0 are to:
