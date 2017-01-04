@@ -113,3 +113,4 @@ architecture:
 [chip]: https://getchip.com/pages/chip
 [rasp-pi]: https://www.raspberrypi.org/
 [webui-plugin]: https://github.com/wheeler-microfluidics/webui-plugin
+[conda]: http://conda.pydata.org/docs/
