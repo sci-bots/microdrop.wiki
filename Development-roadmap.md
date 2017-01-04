@@ -36,7 +36,7 @@ See [here](MicroDrop-v2.0-SoftwareArchitecture) for more details.
  - **[i]** **Language agnostic**, **network compatible** plugin
    **communication** (see [project 1][p1] and [issue 203][i203])
      * **[x]** Add [`zmq_hub_plugin`][md-zmq-hub] as a core MicroDrop plugin
-     * **[i]** Port **[PyUtilib Component Architecture][pca]
+     * **[i]** Port **[PyUtilib Component Architecture][pca]**
        [plugin](MicroDrop-v2.0-plugins) API in MicroDrop
        [plugins](MicroDrop-v2.0-plugins) with [`zmq-plugin`][zmq-plugin] API.
  - **[i]** Support [plugins written in **any language**][p1] (see [issue 203][i203])
