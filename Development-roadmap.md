@@ -48,9 +48,9 @@ Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
  - Develop web-browser based MicroDrop UI (see [webui-plugin][webui-plugin] and [#202])
  - Bundle MicroDrop and dependencies as [Conda][conda] packages that can run on embedded ARM processors (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip]) [#213]
  - Remote monitoring/control: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ARemote%20monitoring%2Fcontrol)
-     * Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin` API][zmq-plugin].
-     * Connect to remote WebRTC video stream from [MicroDrop web browser UI][webui-plugin].
-     * Send commands to remote DropBot WebRTC from [MicroDrop web browser UI][webui-plugin] through WebRTC data channels.
+     * Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin` API][zmq-plugin]
+     * Connect to remote WebRTC video stream from [MicroDrop web browser UI][webui-plugin]
+     * Send commands to remote DropBot WebRTC from [MicroDrop web browser UI][webui-plugin] through WebRTC data channels
  - Develop new protocol format: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AProtocols)
 
 [#200]: https://github.com/wheeler-microfluidics/microdrop/issues/200
