@@ -7,7 +7,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-**See also: [MicroDrop v2.0 Software Architecture](MicroDrop-v2.0-SoftwareArchitecture)**
+**See also: [MicroDrop v2.0 Software Architecture](MicroDrop-v2.0-Software-Architecture)**
 
 
 **Key characteristics**:
