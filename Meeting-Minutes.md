@@ -17,6 +17,8 @@ Topics:
  - Christian mentioned that [JupyterLab][JupyterLab] has added some documentation for its [plugins][JupyterLab-plugins] and [extensions][JupyterLab-extensions].
      * It would be great to get a hello world JupyterLab extension packaged up as a Conda package.
      * See also JupyterLab [extension-builder][jlab-ext-builder].
+ - Christian published repository for bundling [`webui.js`][webui.js] javascript library (dependency of [`webui-plugin`][webui-plugin]).
+     * Christian will work on putting together remaining documentation to build/run `webui-plugin`.
 
 [JupyterLab]: https://github.com/jupyterlab/jupyterlab
 [JupyterLab-plugins]: http://jupyterlab-tutorial.readthedocs.io/en/latest/plugins.html
@@ -24,3 +26,5 @@ Topics:
 [jlab-ext-builder]: https://github.com/jupyterlab/extension-builder
 [i209]: https://github.com/wheeler-microfluidics/microdrop/issues/209
 [i205]: https://github.com/wheeler-microfluidics/microdrop/issues/205
+[webui.js]: https://github.com/wheeler-microfluidics/webui.js
+[webui-plugin]: https://github.com/wheeler-microfluidics/webui-plugin
