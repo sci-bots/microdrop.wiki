@@ -2,7 +2,7 @@
 
 [[images/microdrop-local.png]]
 
-See [here](MicroDrop-v1.0-software-architecture) for more details.
+See [here][v1.0-arch] for more details.
 
  - All code written in Python (version 2.7)
  - Single process executing GTK 2.0 main run loop
@@ -23,20 +23,20 @@ See [here](MicroDrop-v1.0-software-architecture) for more details.
 
 [[images/plugins-hub-spoke.png]]
 
-See [here](MicroDrop-v2.0-software-architecture) for more details.
+See [here][v2.0-arch] for more details. This is the current release branch and represents a transitional state between the existing MicroDrop [v1.0][v1.0-arch] and [v2.0][v2.0-arch] software architectures and lay the groundwork for the v3.0 release. The goals for this milestone include:
 
- - convert all plugins to new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
- - package all MicroDrop dependencies as [Conda][conda] packages: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
-  - configure continuous integration to build/test [Conda][conda] packages: [#201]
-  - this will allow rollback after installing/updating MicroDrop or plugins: [#200]
- - add Linux support: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
- - transition user interface to the browser: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AWeb%20UI)
+ - converting all plugins to a new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
+ - packaging all MicroDrop dependencies as [Conda][conda] packages: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
+  - this will improve reliability [#201], and allow rollback after installing/updating MicroDrop or plugins [#200]
+ - adding Linux support: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
+ - transitioning the user interface to the browser: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AWeb%20UI)
+  - this will make it easier for users to install/update MicroDrop and should reduce support requirements
 
 # MicroDrop v3.0: ZeroMQ plugins (including cloud/web UI plugin) #
 
 [[images/microdrop-remote.png]]
 
-Both [MicroDrop v1.0](MicroDrop-v1.0-software-architecture) and [MicroDrop v2.0](MicroDrop-v2.0-software-architecture) assume the MicroDrop application is running one-to-one to a computer connected to an instrument; however, embedded systems such as the [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip] challenge this paradigm by making it possible to integrate the following capabilities directly into an embedded instrument (e.g., DropBot):
+Both [MicroDrop v1.0][v1.0-arch] and [MicroDrop v2.0][v2.0-arch] assume the MicroDrop application is running one-to-one to a computer connected to an instrument; however, embedded systems such as the [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip] challenge this paradigm by making it possible to integrate the following capabilities directly into an embedded instrument (e.g., DropBot):
 
  - High-level control software
  - Network connectivity (e.g., Wi-Fi)
@@ -79,3 +79,5 @@ Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
 [rasp-pi]: https://www.raspberrypi.org/
 [webui-plugin]: https://github.com/wheeler-microfluidics/webui-plugin
 [conda]: http://conda.pydata.org/docs/
+[v1.0-arch]: https://github.com/wheeler-microfluidics/microdrop/wiki/MicroDrop-v1.0-software-architecture
+[v2.0-arch]: https://github.com/wheeler-microfluidics/microdrop/wiki/MicroDrop-v2.0-software-architecture
