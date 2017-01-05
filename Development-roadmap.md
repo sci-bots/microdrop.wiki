@@ -48,8 +48,7 @@ Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
 **Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
 
  - **[i]** Develop web-browser based MicroDrop UI (see [webui-plugin][webui-plugin] and [#202])
- - **[ ]** Bundle MicroDrop and dependencies (after removing GTK code from core application) as [Conda][conda] packages
-     * **[ ]** ARM (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip])
+ - **[ ]** Bundle MicroDrop and dependencies (after removing GTK code from core application) as [Conda][conda] packages that can run on embedded ARM processors (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip]) [#213]
  - **[ ]** Remote monitoring/control: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ARemote%20monitoring%2Fcontrol)
      * **[ ]** Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin` API][zmq-plugin].
      * **[ ]** Connect to remote WebRTC video stream from [MicroDrop web browser UI][webui-plugin].
@@ -62,6 +61,7 @@ Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
 [#203]: https://github.com/wheeler-microfluidics/microdrop/issues/203
 [#204]: https://github.com/wheeler-microfluidics/microdrop/issues/204
 [#205]: https://github.com/wheeler-microfluidics/microdrop/issues/205
+[#213]: https://github.com/wheeler-microfluidics/microdrop/issues/213
 [App]: https://github.com/wheeler-microfluidics/microdrop/blob/4542b056397735ce1e7fbaec5f126c5a53e544a2/microdrop/app.py#L112-L113
 [Dmf1]: https://github.com/wheeler-microfluidics/dmf_control_board_plugin/blob/release-v1.0/__init__.py#L251-L253
 [Dmf2]: https://github.com/wheeler-microfluidics/dmf_control_board_plugin/blob/release-v1.0/__init__.py#L256-L258
