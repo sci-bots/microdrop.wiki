@@ -23,7 +23,7 @@ See [here][v1.0-arch] for more details.
 
 [[images/plugins-hub-spoke.png]]
 
-See [here][v2.0-arch] for more details. This is the current release branch and represents a transitional state between the existing MicroDrop [v1.0][v1.0-arch] and [v2.0][v2.0-arch] software architectures and lay the groundwork for the v3.0 release. The goals for this milestone include:
+See [here][v2.0-arch] for more details. This is the current release branch and represents a transitional state between the existing MicroDrop [v1.0][v1.0-arch] and [v2.0][v2.0-arch] software architectures and lays the groundwork for the v3.0 release. The goals for this milestone include:
 
  - Converting all plugins to a new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
  - Packaging all MicroDrop dependencies as [Conda][conda] packages: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
