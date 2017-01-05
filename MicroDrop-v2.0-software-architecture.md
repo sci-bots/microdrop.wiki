@@ -70,8 +70,7 @@ Component Architecture][pca] from the [PyUtilib project][pyutilib].
 ## MicroDrop v2.0 plugins ##
 
 To address the short-comings of the existing MicroDrop v1.0 plugins framework,
-in MicroDrop v2.0 we aim to replace the framework according to the following
-**goals**:
+we are developing a new [ZeroMQ-based plugin framework](https://github.com/wheeler-microfluidics/microdrop/wiki/ZeroMQ-plugin-framework) for MicroDrop v2.0. This framework has to the following **goals**:
 
  1. Support plugins written in **any language**
  2. [**Process isolation**][1] through a [**multi-process architecture**][mpa]
@@ -94,18 +93,15 @@ in MicroDrop v2.0 we aim to replace the framework according to the following
    format
  - If communicating over a public network, **security** must be addressed
 
-
 # Current status #
 
 See the [MicroDrop development roadmap](Development-roadmap).
-
 
 [project-page]: https://github.com/wheeler-microfluidics/microdrop/projects/1
 [pyutilib]: https://software.sandia.gov/trac/pyutilib]
 [197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
 [198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
 [199]: https://github.com/wheeler-microfluidics/microdrop/issues/199
-
 [pca]: https://software.sandia.gov/trac/pyutilib/export/1831/pyutilib.component.doc/trunk/doc/plugin/pca.pdf
 [trac-ca]: http://trac.edgewall.org/wiki/TracDev/ComponentArchitecture
 [zmq]: http://zeromq.org/
