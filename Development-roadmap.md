@@ -27,6 +27,9 @@ See [here](MicroDrop-v1.0-software-architecture) for more details.
 See [here](MicroDrop-v2.0-software-architecture) for more details.
 
 **Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
+ - convert all plugins to new [ZeroMQ plugin framework](ZeroMQ-plugin-framework) ([open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20Framework))
+
+https://github.com/wheeler-microfluidics/microdrop/wiki/
 
  - **[i]** Bundle MicroDrop and dependencies as [Conda][conda] packages
      * **[x]** Windows 32-bit
