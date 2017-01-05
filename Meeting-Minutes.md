@@ -14,7 +14,7 @@ Topics:
      * Michal read up on DropBot and MicroDrop documentation and is waiting for Raspberry Pi hardware to arrive to start working on WebRTC video.
  - Ryan updated [[Development roadmap]]
      * Added [JupyterLab style labels for issues][i209] to assign categories to roadmap tasks.
- - Christian mentioned that [JupyterLab][JupyterLab] has added some documentation for its [plugins][JupyterLab-plugins] and [extensions][[JupyterLab-extensions].
+ - Christian mentioned that [JupyterLab][JupyterLab] has added some documentation for its [plugins][JupyterLab-plugins] and [extensions][JupyterLab-extensions].
      * It would be great to get a hello world JupyterLab extension packaged up as a Conda package.
      * See also JupyterLab [extension-builder][jlab-ext-builder].
 
