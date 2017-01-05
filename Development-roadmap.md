@@ -25,7 +25,7 @@ See [here](MicroDrop-v1.0-software-architecture) for more details.
 
 See [here](MicroDrop-v2.0-software-architecture) for more details.
 
- - convert all plugins to new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework) | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20Framework)
+ - convert all plugins to new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework) | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
  - package all MicroDrop dependencies as [Conda][conda] packages | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
   - [#201] Configure continuous integration to build/test [Conda][conda] packages
   - this will allow rollback after installing/updating MicroDrop or plugins [#200]
