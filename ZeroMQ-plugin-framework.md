@@ -17,7 +17,7 @@ A MicroDrop plugin is simply a file folder (which can be installed from an archi
 
 ### \_\_init\_\_.py
 
-This file is necessary for [PyUtilib][pyutilib] based plugins, in which plugins are loaded by importing the plugin root directory. This should probably be replaced by an `on_plugin_start` hook (or similar) which will start a separate plugin process in a way that is language agnostic. See [this issue][197].
+This file is necessary for [PyUtilib][pyutilib] based plugins, in which plugins are loaded by importing the plugin root directory. This should probably be replaced by an `on_plugin_start` hook (or similar) which will start a separate plugin process in a way that is language agnostic. See [#197].
 
 ### properties.yml
 
@@ -39,13 +39,13 @@ Here's a description for each of the metadata keys:
 
 ### hooks
 
-The following plugin hooks are defined. For Windows, these are `*.bat` files stored in the `hooks/Windows` folder. For Linux/Mac OS, they are `*.sh` files stored in the `hooks/Linux` folder.  (See also [this issue][197])
+The following plugin hooks are defined. For Windows, these are `*.bat` files stored in the `hooks/Windows` folder. For Linux/Mac OS, they are `*.sh` files stored in the `hooks/Linux` folder.  (See also [#197])
 
 #### on_plugin_install
 
 Called immediately after a plugin has been extracted but before it is launched. This file is commonly used to install plugin requirements (e.g., using pip). This script receives the path to the Python executable as it's first argument.
 
-**Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe). See [this issue][198] for more info.**
+**Note: how can we generalize this? Plugins written in other languages will probably require similar information (i.e., if we had a node.js plugin, it would need the path to node.exe). See [#198] for more info.**
 
 ## Packaging plugins
 
@@ -53,10 +53,11 @@ We currently use a `release.py` file included in each plugin's code repository t
 
 Here are some ideas to support current use and language agnostic plugins down the road (note that not all of these need to be done all at once, or at all):
 
-1. Formally define our plugin version scheme (this might also be an opportunity to adopt the same versioning as the Conda build tool uses?). See [this issue][198]
-2. Write a command line tool to return the version string given a path to a git repository root and package this command line tool as a Conda package. See [this issue][198]
-3. Create a tool similar to Conda build (maybe we can figure out a way to actually use Conda build?) to package up a plugin release (replacing `release.py`). Even if we used Conda build to package plugins, we could still manually host and install those plugins like we are doing now.
+1. Formally define our plugin version scheme (this might also be an opportunity to adopt the same versioning as the Conda build tool uses?). See [#198]
+2. Write a command line tool to return the version string given a path to a git repository root and package this command line tool as a Conda package. See [#198]
+3. Create a tool similar to Conda build ([maybe we can figure out a way to actually use Conda build?][#216]) to package up a plugin release (replacing `release.py`). Even if we used Conda build to package plugins, we could still manually host and install those plugins like we are doing now.
 
-[197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
-[198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
+[#197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
+[#198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
+[#216]: https://github.com/wheeler-microfluidics/microdrop/issues/216
 [pyutilib]: https://software.sandia.gov/trac/pyutilib]
