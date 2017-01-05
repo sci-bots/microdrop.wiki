@@ -3,7 +3,7 @@ Desirable feature:
 * human readable/writable (files can be viewed/edited using a text editor)
 * upgradable (software should be able to seamlessly read old versions)
 
-It looks like the candidates to consider are are:
+Some of the candidates to consider are:
 * [http://docs.python.org/library/pickle.html pickle] (Current implementation)
 * [http://pyyaml.org/wiki/PyYAML PyYAML]
 * [http://jsonpickle.github.com/ jsonpickle]
@@ -11,8 +11,6 @@ It looks like the candidates to consider are are:
 * [http://pypi.python.org/pypi/configobj/ ConfigObj]
 * [https://software.sandia.gov/trac/pyutilib/wiki/Documentation pyutilib.component.config] ([https://software.sandia.gov/trac/pyutilib/export/2707/pyutilib.component.doc/trunk/doc/plugin/pca.pdf reference paper])
 
+[Pandas](http://pandas.pydata.org/) provides multiple serialization formats fro its [DataFrame](http://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html) class including pickle, json, hdf, csv, msgpack, and excel.
+
 For online discussions of the relative merits of these different options, see: [http://stackoverflow.com/questions/3444436/configobj-configparser-vs-using-yaml-for-python-settings-file 1] and [http://wiki.python.org/moin/ConfigParserShootout 2].
-
-Ryan will try playing with these and write up a list of pros and cons for each as a format for storing configuration and/or objects. Storage of configuration data and objects don't necessarily need to use the same format.
-
-Refer to tickets #10 and #16.
