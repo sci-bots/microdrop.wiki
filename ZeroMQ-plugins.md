@@ -1,6 +1,4 @@
-This document describes details of the MicroDrop ZeroMQ plugin framework.
-
-It will be updated according as progress proceeds along the [development roadmap](Development-roadmap) for [MicroDrop v2.0](MicroDrop-v2.0-software-architecture).
+This document describes details of the MicroDrop ZeroMQ plugin framework that is being introduced as part of [MicroDrop v2.0](MicroDrop-v2.0-software-architecture) development. It will be updated as progress proceeds along the [development roadmap](Development-roadmap).
 
 ## Plugin structure
 
