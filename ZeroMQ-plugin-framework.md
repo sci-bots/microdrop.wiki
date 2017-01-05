@@ -55,7 +55,7 @@ Here are some ideas to support current use and language agnostic plugins down th
 
 1. Formally define our plugin version scheme (this might also be an opportunity to adopt the same versioning as the Conda build tool uses?). See [#198]
 2. Write a command line tool to return the version string given a path to a git repository root and package this command line tool as a Conda package. See [#198]
-3. Create a tool similar to Conda build ([maybe we can figure out a way to actually use Conda build?][#216]) to package up a plugin release (replacing `release.py`). Even if we used Conda build to package plugins, we could still manually host and install those plugins like we are doing now.
+3. Create a tool similar to Conda build (maybe we can figure out a way to actually use Conda build? See [#216]) to package up a plugin release (replacing `release.py`). Even if we used Conda build to package plugins, we could still manually host and install those plugins like we are doing now.
 
 [#197]: https://github.com/wheeler-microfluidics/microdrop/issues/197
 [#198]: https://github.com/wheeler-microfluidics/microdrop/issues/198
