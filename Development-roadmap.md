@@ -25,7 +25,7 @@ See [here][v1.0-arch] for more details.
 
 See [here][v2.0-arch] for more details. This is the current release branch and represents a transitional state between the existing MicroDrop [v1.0][v1.0-arch] and [v2.0][v2.0-arch] software architectures and lays the groundwork for the v3.0 release. The goals for this milestone include:
 
- - Converting all plugins to a new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
+ - Converting all plugins to a new **language agnostic**, **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
  - Packaging all MicroDrop dependencies as [Conda][conda] packages: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
    - This will improve reliability [#201], and allow rollback after installing/updating MicroDrop or plugins [#200]
  - Adding Linux support: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
@@ -56,7 +56,6 @@ Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
 [#200]: https://github.com/wheeler-microfluidics/microdrop/issues/200
 [#201]: https://github.com/wheeler-microfluidics/microdrop/issues/201
 [#202]: https://github.com/wheeler-microfluidics/microdrop/issues/202
-[#203]: https://github.com/wheeler-microfluidics/microdrop/issues/203
 [#204]: https://github.com/wheeler-microfluidics/microdrop/issues/204
 [#205]: https://github.com/wheeler-microfluidics/microdrop/issues/205
 [#213]: https://github.com/wheeler-microfluidics/microdrop/issues/213
