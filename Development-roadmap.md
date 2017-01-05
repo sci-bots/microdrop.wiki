@@ -41,19 +41,17 @@ Both [MicroDrop v1.0][v1.0-arch] and [MicroDrop v2.0][v2.0-arch] assume the Micr
  - High-level control software
  - Network connectivity (e.g., Wi-Fi)
 
-This introduces new software architecture possibilities, including **cloud-based control** of one or more **network-enabled instruments**.
+This introduces new software architecture possibilities, including **cloud-based control** of one or more **network-enabled instruments**. Note that prior to the v3.0 release, all GTK and PyUtilib plugin dependencies will have been removed from MicroDrop.
 
 Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
 
-**Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
-
- - **[i]** Develop web-browser based MicroDrop UI (see [webui-plugin][webui-plugin] and [#202])
- - **[ ]** Bundle MicroDrop and dependencies (after removing GTK code from core application) as [Conda][conda] packages that can run on embedded ARM processors (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip]) [#213]
- - **[ ]** Remote monitoring/control: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ARemote%20monitoring%2Fcontrol)
-     * **[ ]** Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin` API][zmq-plugin].
-     * **[ ]** Connect to remote WebRTC video stream from [MicroDrop web browser UI][webui-plugin].
-     * **[ ]** Send commands to remote DropBot WebRTC from [MicroDrop web browser UI][webui-plugin] through WebRTC data channels.
- - **[ ]** Develop new protocol format: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AProtocols)
+ - Develop web-browser based MicroDrop UI (see [webui-plugin][webui-plugin] and [#202])
+ - Bundle MicroDrop and dependencies as [Conda][conda] packages that can run on embedded ARM processors (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip]) [#213]
+ - Remote monitoring/control: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ARemote%20monitoring%2Fcontrol)
+     * Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin` API][zmq-plugin].
+     * Connect to remote WebRTC video stream from [MicroDrop web browser UI][webui-plugin].
+     * Send commands to remote DropBot WebRTC from [MicroDrop web browser UI][webui-plugin] through WebRTC data channels.
+ -Develop new protocol format: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AProtocols)
 
 [#200]: https://github.com/wheeler-microfluidics/microdrop/issues/200
 [#201]: https://github.com/wheeler-microfluidics/microdrop/issues/201
