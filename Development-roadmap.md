@@ -51,7 +51,7 @@ Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
      * Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin` API][zmq-plugin].
      * Connect to remote WebRTC video stream from [MicroDrop web browser UI][webui-plugin].
      * Send commands to remote DropBot WebRTC from [MicroDrop web browser UI][webui-plugin] through WebRTC data channels.
- -Develop new protocol format: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AProtocols)
+ - Develop new protocol format: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AProtocols)
 
 [#200]: https://github.com/wheeler-microfluidics/microdrop/issues/200
 [#201]: https://github.com/wheeler-microfluidics/microdrop/issues/201
