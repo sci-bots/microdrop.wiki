@@ -1,14 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [References](#references)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-References
-==========
-
  * 3 part series on Python testing frameworks ([1][1], [2][2], [3][3])
  * [Comparison][4] of Python unit testing frameworks
  * Python [doctest vs unittest][5]
