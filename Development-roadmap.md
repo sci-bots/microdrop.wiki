@@ -2,7 +2,7 @@
 
 [[images/microdrop-local.png]]
 
-See [here](MicroDrop-v1.0-SoftwareArchitecture) for more details.
+See [here](MicroDrop-v1.0-Software-Architecture) for more details.
 
  - All code written in Python (version 2.7).
  - Single process executing GTK 2.0 main run loop.
@@ -24,7 +24,7 @@ See [here](MicroDrop-v1.0-SoftwareArchitecture) for more details.
 
 [[images/plugins-hub-spoke.png]]
 
-See [here](MicroDrop-v2.0-SoftwareArchitecture) for more details.
+See [here](MicroDrop-v2.0-Software-Architecture) for more details.
 
 **Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
 
@@ -55,8 +55,8 @@ See [here](MicroDrop-v2.0-SoftwareArchitecture) for more details.
 
 [[images/microdrop-remote.png]]
 
-Both [MicroDrop v1.0](MicroDrop-v1.0-SoftwareArchitecture) and [MicroDrop
-v2.0](MicroDrop-v2.0-SoftwareArchitecture) assume the MicroDrop application is
+Both [MicroDrop v1.0](MicroDrop-v1.0-Software-Architecture) and [MicroDrop
+v2.0](MicroDrop-v2.0-Software-Architecture) assume the MicroDrop application is
 running one-to-one to a computer connected to an instrument.
 
 However, embedded systems such as the [Raspberry Pi][rasp-pi] and
