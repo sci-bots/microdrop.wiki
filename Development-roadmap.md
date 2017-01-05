@@ -4,20 +4,20 @@
 
 See [here](MicroDrop-v1.0-software-architecture) for more details.
 
- - All code written in Python (version 2.7).
- - Single process executing GTK 2.0 main run loop.
- - Functionality added to main run loop through **plugins**.
+ - All code written in Python (version 2.7)
+ - Single process executing GTK 2.0 main run loop
+ - Functionality added to main run loop through **plugins**
  - Each **plugin**:
      * is implemented as a **Python class**
      * **optionally** implements one or more **callback methods** corresponding
        to **signals** that may be emitted by any plugin
      * **optionally** specifies a set of **application fields** to persist
        across application launches (e.g., application window [width and
-       height][App]).
+       height][App])
      * **optionally** specifies a set of **step fields** to save for each
        step in a [protocol](Protocol) (e.g., actuation [voltage][Dmf1] and
-       [frequency][Dmf2]).
- - **Note: All plugin callbacks are executed within the main run loop process.**
+       [frequency][Dmf2])
+ - **Note: All plugin callbacks are executed within the main run loop process**
 
 
 # MicroDrop v2.0: pyutilib Python plugins + ZeroMQ plugins #
