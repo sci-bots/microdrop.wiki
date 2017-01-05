@@ -63,9 +63,9 @@ Component Architecture][pca] from the [PyUtilib project][pyutilib].
 
  - Python-specific; requires plugins to be written in Python
  - Plugins are automatically registered through Python import **"magic"**
- - No straight-forward mechanism to update a plugin while MicroDrop is running.
+ - No straight-forward mechanism to update a plugin while MicroDrop is running
  - All plugins run within single process; **any single plugin can cause
-   MicroDrop to crash**.
+   MicroDrop to crash**
 
 ## MicroDrop v2.0 plugins ##
 
@@ -84,15 +84,15 @@ in MicroDrop v2.0 we aim to replace the framework according to the following
 
  - The execution environment of each process can be managed completely
    independently as long as all process environments support connection to a
-   common network.
- - No single plugin process can crash the main MicroDrop process.
- - Plugins can be written in any language.
+   common network
+ - No single plugin process can crash the main MicroDrop process
+ - Plugins can be written in any language
 
 **Disadvantages**:
 
  - Existing MicroDrop v1.0 plugins must be ported to new MicroDrop v2.0 plugin
-   format.
- - If communicating over a public network, **security** must be addressed.
+   format
+ - If communicating over a public network, **security** must be addressed
 
 
 # Current status #
