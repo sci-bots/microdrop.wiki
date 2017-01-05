@@ -25,12 +25,12 @@ See [here][v1.0-arch] for more details.
 
 See [here][v2.0-arch] for more details. This is the current release branch and represents a transitional state between the existing MicroDrop [v1.0][v1.0-arch] and [v2.0][v2.0-arch] software architectures and lay the groundwork for the v3.0 release. The goals for this milestone include:
 
- - converting all plugins to a new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
- - packaging all MicroDrop dependencies as [Conda][conda] packages: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
-  - this will improve reliability [#201], and allow rollback after installing/updating MicroDrop or plugins [#200]
- - adding Linux support: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
- - transitioning the user interface to the browser: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AWeb%20UI)
-  - this will make it easier for users to install/update MicroDrop and should reduce support requirements
+ - Converting all plugins to a new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
+ - Packaging all MicroDrop dependencies as [Conda][conda] packages: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
+   - This will improve reliability [#201], and allow rollback after installing/updating MicroDrop or plugins [#200]
+ - Adding Linux support: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
+ - Transitioning the user interface to the browser: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AWeb%20UI)
+   - This will make it easier for users to install/update MicroDrop and should reduce support requirements
 
 # MicroDrop v3.0: ZeroMQ plugins (including cloud/web UI plugin) #
 
