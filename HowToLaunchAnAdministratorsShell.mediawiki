@@ -1,5 +1,0 @@
-= How to launch an Administrator's shell =
-# Press the Windows start key.
-# Type "cmd".
-# The "cmd" program should be listed under "Programs". Right click on it.
-# Select "Run as administrator".
