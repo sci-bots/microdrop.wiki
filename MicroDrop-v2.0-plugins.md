@@ -1,6 +1,6 @@
 This document describes details of the MicroDrop plugin framework.
 
-It will be updated according as progress proceeds along the [development roadmap](Development-roadmap) for [MicroDrop v2.0](MicroDrop-v2.0-Software-Architecture).
+It will be updated according as progress proceeds along the [development roadmap](Development-roadmap) for [MicroDrop v2.0](MicroDrop-v2.0-software-architecture).
 
 ## Plugin structure
 
