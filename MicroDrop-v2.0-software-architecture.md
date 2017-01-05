@@ -49,7 +49,7 @@ plugin framework, below we describe the properties of the plugin framework of
 MicroDrop v1.0 followed by the proposed MicroDrop v2.0 plugin framework.
 
 
-## MicroDrop v1.0 plugins ##
+## MicroDrop v1.0 (PyUtilib) plugins ##
 
 As described above, MicroDrop v1.0's plugin framework was based on the [Plugin
 Component Architecture][pca] from the [PyUtilib project][pyutilib].
@@ -67,7 +67,7 @@ Component Architecture][pca] from the [PyUtilib project][pyutilib].
  - All plugins run within single process; **any single plugin can cause
    MicroDrop to crash**
 
-## MicroDrop v2.0 plugins ##
+## MicroDrop v2.0 (ZeroMQ-based) plugins ##
 
 To address the short-comings of the existing MicroDrop v1.0 plugins framework,
 we are developing a new [ZeroMQ-based plugin framework](https://github.com/wheeler-microfluidics/microdrop/wiki/ZeroMQ-plugin-framework) for MicroDrop v2.0. This framework has to the following **goals**:
