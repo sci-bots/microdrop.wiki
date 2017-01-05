@@ -1,6 +1,6 @@
 # Motivation #
 
-As described [here](MicroDrop-v1.0-SoftwareArchitecture), all MicroDrop v1.0
+As described [here](MicroDrop-v1.0-Software-Architecture), all MicroDrop v1.0
 code:
 
  - is written in Python (version 2.7)
