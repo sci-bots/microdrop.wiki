@@ -19,91 +19,53 @@ See [here](MicroDrop-v1.0-software-architecture) for more details.
        [frequency][Dmf2])
  - **Note: All plugin callbacks are executed within the main run loop process**
 
-
 # MicroDrop v2.0: pyutilib Python plugins + ZeroMQ plugins #
 
 [[images/plugins-hub-spoke.png]]
 
 See [here](MicroDrop-v2.0-software-architecture) for more details.
 
-**Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
- - convert all plugins to new [ZeroMQ plugin framework](ZeroMQ-plugin-framework) ([open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20Framework))
-
-https://github.com/wheeler-microfluidics/microdrop/wiki/
-
- - **[i]** Bundle MicroDrop and dependencies as [Conda][conda] packages
-     * **[x]** Windows 32-bit
-     * **[i]** Linux 32-bit
-     * **[ ]** Configure continuous integration to build/test Conda packages
-       (see [issue 201][i201])
- - **[i]** **Language agnostic**, **network compatible** plugin
-   **communication** (see [project 1][p1] and [issue 203][i203])
-     * **[x]** Add [`zmq_hub_plugin`][md-zmq-hub] as a core MicroDrop plugin
-     * **[i]** Port **[PyUtilib Component Architecture][pca]**
-       [plugin](MicroDrop-v2.0-plugins) API in MicroDrop
-       [plugins](MicroDrop-v2.0-plugins) with [`zmq-plugin`][zmq-plugin] API.
- - **[i]** Support [plugins written in **any language**][p1] (see [issue 203][i203])
- - **[ ]** [**Process isolation**][1] through a [**multi-process architecture**][mpa]
-   (similar to the approach used in the [Chrome browser][mpa]):
-      - Run each plugin in a separate process
-      - Run main MicroDrop event loop in independent process
- - **[ ]** Switch to non-GUI main run loop (e.g., [Tornado IOLoop][ioloop]).
- - **[ ]** Migrate all UI (i.e., GTK 2.0) code to non-core plugins (i.e.,
-   remove all UI code from core MicroDrop application).
- - **[  ]** Allow rollback after installing/updating MicroDrop or plugins (see
-   [issue 200][i200])
-
+ - convert all plugins to new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework) | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20Framework)
+ - package all MicroDrop dependencies as [Conda][conda] packages | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
+  - [#201] Configure continuous integration to build/test [Conda][conda] packages
+  - this will allow rollback after installing/updating MicroDrop or plugins [#200]
+ - add Linux support | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
+ - transition user interface to the browser | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AWeb%20UI)
 
 # MicroDrop v3.0: ZeroMQ plugins (including cloud/web UI plugin) #
 
 [[images/microdrop-remote.png]]
 
-Both [MicroDrop v1.0](MicroDrop-v1.0-software-architecture) and [MicroDrop
-v2.0](MicroDrop-v2.0-software-architecture) assume the MicroDrop application is
-running one-to-one to a computer connected to an instrument.
-
-However, embedded systems such as the [Raspberry Pi][rasp-pi] and
-[C.H.I.P.][chip] challenge this paradigm by making it possible to integrate the
-following capabilities directly into an embedded instrument (e.g., DropBot):
+Both [MicroDrop v1.0](MicroDrop-v1.0-software-architecture) and [MicroDrop v2.0](MicroDrop-v2.0-software-architecture) assume the MicroDrop application is running one-to-one to a computer connected to an instrument. However, embedded systems such as the [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip] challenge this paradigm by making it possible to integrate the following capabilities directly into an embedded instrument (e.g., DropBot):
 
  - High-level control software
  - Network connectivity (e.g., Wi-Fi)
 
-This introduces new software architecture possibilities, including
-**cloud-based control** of one or more **network-enabled instruments**.
+This introduces new software architecture possibilities, including **cloud-based control** of one or more **network-enabled instruments**.
 
-Below, we list some milestones towards a **cloud-based** MicroDrop
-architecture:
+Below, we list some milestones towards a **cloud-based** MicroDrop architecture:
 
 **Legend** - **[x]**: Done, **[i]**: In progress, **[ ]**: To do
 
- - **[i]** Develop web-browser based MicroDrop UI (see
-   [webui-plugin][webui-plugin] and [issue 202][i202])
- - **[ ]** Bundle MicroDrop and dependencies (after removing GTK code from core
-   application) as [Conda][conda] packages
+ - **[i]** Develop web-browser based MicroDrop UI (see [webui-plugin][webui-plugin] and [issue 202][#202])
+ - **[ ]** Bundle MicroDrop and dependencies (after removing GTK code from core application) as [Conda][conda] packages
      * **[ ]** ARM (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip])
  - **[ ]** Remote monitoring
-     * **[ ]** WebRTC video stream from webcam connected to embedded computer
-       (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip])  (see [issue
-       #205][i205])
+     * **[ ]** WebRTC video stream from webcam connected to embedded computer (e.g., [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip])  (see [issue #205][#205])
      * **[ ]** Bridge from WebRTC data channel to MicroDrop v2.0 [`zmq-plugin`
        API][zmq-plugin].
      * **[ ]** Connect to remote WebRTC video stream from [MicroDrop web
        browser UI][webui-plugin].
      * **[ ]** Send commands to remote DropBot WebRTC from [MicroDrop web
        browser UI][webui-plugin] through WebRTC data channels.
- - **[ ]** Develop new protocol format (see [issue #204][i204])
+ - **[ ]** Develop new protocol format (see [issue #204][#204])
 
-
-[i200]: https://github.com/wheeler-microfluidics/microdrop/issues/200
-[i201]: https://github.com/wheeler-microfluidics/microdrop/issues/201
-[i202]: https://github.com/wheeler-microfluidics/microdrop/issues/202
-[i203]: https://github.com/wheeler-microfluidics/microdrop/issues/203
-[i204]: https://github.com/wheeler-microfluidics/microdrop/issues/204
-[i205]: https://github.com/wheeler-microfluidics/microdrop/issues/205
-[mpa]: https://blog.chromium.org/2008/09/multi-process-architecture.html
-[p1]: https://github.com/wheeler-microfluidics/microdrop/projects/1
-[1]: https://en.wikipedia.org/wiki/Process_isolation
+[#200]: https://github.com/wheeler-microfluidics/microdrop/issues/200
+[#201]: https://github.com/wheeler-microfluidics/microdrop/issues/201
+[#202]: https://github.com/wheeler-microfluidics/microdrop/issues/202
+[#203]: https://github.com/wheeler-microfluidics/microdrop/issues/203
+[#204]: https://github.com/wheeler-microfluidics/microdrop/issues/204
+[#205]: https://github.com/wheeler-microfluidics/microdrop/issues/205
 [App]: https://github.com/wheeler-microfluidics/microdrop/blob/4542b056397735ce1e7fbaec5f126c5a53e544a2/microdrop/app.py#L112-L113
 [Dmf1]: https://github.com/wheeler-microfluidics/dmf_control_board_plugin/blob/release-v1.0/__init__.py#L251-L253
 [Dmf2]: https://github.com/wheeler-microfluidics/dmf_control_board_plugin/blob/release-v1.0/__init__.py#L256-L258
