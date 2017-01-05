@@ -25,18 +25,18 @@ See [here](MicroDrop-v1.0-software-architecture) for more details.
 
 See [here](MicroDrop-v2.0-software-architecture) for more details.
 
- - convert all plugins to new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework) | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
- - package all MicroDrop dependencies as [Conda][conda] packages | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
-  - [#201] Configure continuous integration to build/test [Conda][conda] packages
-  - this will allow rollback after installing/updating MicroDrop or plugins [#200]
- - add Linux support | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
- - transition user interface to the browser | [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AWeb%20UI)
+ - convert all plugins to new [Language agnostic][#203], **network compatible** [ZeroMQ plugin framework](ZeroMQ-plugin-framework): [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APlugin%20framework)
+ - package all MicroDrop dependencies as [Conda][conda] packages: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3APackaging)
+  - configure continuous integration to build/test [Conda][conda] packages: [#201]
+  - this will allow rollback after installing/updating MicroDrop or plugins: [#200]
+ - add Linux support: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3ALinux%20support)
+ - transition user interface to the browser: [open issues](https://github.com/wheeler-microfluidics/microdrop/labels/cat%3AWeb%20UI)
 
 # MicroDrop v3.0: ZeroMQ plugins (including cloud/web UI plugin) #
 
 [[images/microdrop-remote.png]]
 
-Both [MicroDrop v1.0](MicroDrop-v1.0-software-architecture) and [MicroDrop v2.0](MicroDrop-v2.0-software-architecture) assume the MicroDrop application is running one-to-one to a computer connected to an instrument. However, embedded systems such as the [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip] challenge this paradigm by making it possible to integrate the following capabilities directly into an embedded instrument (e.g., DropBot):
+Both [MicroDrop v1.0](MicroDrop-v1.0-software-architecture) and [MicroDrop v2.0](MicroDrop-v2.0-software-architecture) assume the MicroDrop application is running one-to-one to a computer connected to an instrument; however, embedded systems such as the [Raspberry Pi][rasp-pi] and [C.H.I.P.][chip] challenge this paradigm by making it possible to integrate the following capabilities directly into an embedded instrument (e.g., DropBot):
 
  - High-level control software
  - Network connectivity (e.g., Wi-Fi)
