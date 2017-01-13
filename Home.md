@@ -15,7 +15,7 @@ Check out the **[Quick start guide](https://github.com/wheeler-microfluidics/mic
 
 ## Contributing
 
-All source-code code is open-source and released under the [GPL](https://github.com/wheeler-microfluidics/microdrop/blob/master/COPYING). If you would like to contribute to this software, please check out the **[Developer guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Developer-Guide)**.
+All source-code code is open-source and released under the [GPL](https://github.com/wheeler-microfluidics/microdrop/blob/master/COPYING). If you would like to contribute to this software, please check out the **[Developer guide](https://github.com/wheeler-microfluidics/microdrop/wiki/Developer-Guide)**. To see what we're working on and what's planned for future versions of MicroDrop, take a look at the **[Development roadmap](https://github.com/wheeler-microfluidics/microdrop/wiki/Development-roadmap)**.
 
 ## Troubleshooting
 
