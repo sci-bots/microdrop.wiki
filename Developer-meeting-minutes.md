@@ -1,14 +1,12 @@
-# (2017-01-05) #
+# [2017-01-05] #
 
-Attendees:
-
+## Attendees:
  - Michael Connolly
  - Michal Kurdziel
  - Ryan Fobel
  - Christian Fobel
 
-Topics:
-
+## Topics:
  - WebRTC video (see [#205][i205])
      * Michael discussed some info on Raspberry Pi Video Stream WebRTC (e.g., Janus gateway, etc.)
      * Michal read up on DropBot and MicroDrop documentation and is waiting for Raspberry Pi hardware to arrive to start working on WebRTC video
