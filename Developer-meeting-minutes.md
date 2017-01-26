@@ -27,6 +27,7 @@
  
 ## Next meeting
 - setup something on the week of Feb 23rd
+- will post invite to dropbot-dev list
 
 # [2017-01-05] #
 
