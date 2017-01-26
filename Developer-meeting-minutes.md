@@ -1,3 +1,33 @@
+# [2017-01-26]
+
+## Attendees:
+ - Christian Fobel
+ - Ryan Fobel
+ - Michal Kurdziel
+ - Michael Connoly
+
+## Christian:
+- lots of work on packaging
+- making MicroDrop plugins conda packages (conda package manager handles dependencies, provides ability to rollback)
+- new packages are being made w/ Linux support (still lots of old packages that will need work to support Linux)
+- looking at using MQTT as message broker/hub (replacing ZeroMQ hub)
+- MQTT broker handles establishing connections, keep alive
+- bindings available for lots of languages (e.g., Python, Javascript) and plenty of examples online
+- facilitates bridging (e.g., on broker on Raspberry pi bridged to another broker on PC or in cloud)
+ 
+## Michal:
+- received Raspberry Pi
+- has been busy with upcoming release
+- will have more of a chance to work on things after Feb 21
+ 
+## Michael:
+- been traveling/sick so not much of a chance to play with Raspberry Pi/camera
+- still working on getting DropBot systems up and running
+- will co-ordinate with Ryan/Christian over email
+ 
+## Next meeting
+- setup something on the week of Feb 23rd
+
 # [2017-01-05] #
 
 ## Attendees:
