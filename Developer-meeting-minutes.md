@@ -1,3 +1,31 @@
+# [2017-02-22]
+
+## Attendees:
+ - Christian Fobel
+ - Ryan Fobel
+ - Michal Kurdziel
+ - Michael Connoly
+ - Aeron Tynes Hammack
+ - Travis
+
+## 1. WebRTC video:
+ * Michal read through documentation on WebRTC, etc.
+ * will be trying to get a minimal example working with Raspberry pi camera over the next couple of weeks
+ * Michael Connoly found a nice Example Matrix Bot [Raspberry Pi WebRTC video streaming & control hack](http://blog.tadhack.com/2015/05/19/matrix-bot/).
+
+## 2. Toronto update:
+ * All MicroDrop dependencies are now conda packages
+ * PlatformIO firmware building
+   * tools not yet tested on Linux/ARM but supporting that platform is the goal
+ * new MicroDrop plugins specify conda package dependencies
+   * simplifies installation, rollback, etc.
+ * DropBot v3.0 update
+   * new hardware is tested/working
+   * currently pursuing EMC compliance
+   * hardware should be ready to ship by end of March/April
+
+## Next meeting in 2 weeks (March 8th at 11am EST/8am PT).
+
 # [2017-01-26]
 
 ## Attendees:
