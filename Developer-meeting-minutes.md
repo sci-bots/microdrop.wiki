@@ -8,12 +8,12 @@
  - Aeron Tynes Hammack
  - Travis
 
-## 1. WebRTC video:
+## WebRTC video
  * Michal read through documentation on WebRTC, etc.
  * will be trying to get a minimal example working with Raspberry pi camera over the next couple of weeks
  * Michael Connoly found a nice Example Matrix Bot [Raspberry Pi WebRTC video streaming & control hack](http://blog.tadhack.com/2015/05/19/matrix-bot/).
 
-## 2. Toronto update:
+## Toronto update
  * All MicroDrop dependencies are now conda packages
  * PlatformIO firmware building
    * tools not yet tested on Linux/ARM but supporting that platform is the goal
@@ -24,7 +24,8 @@
    * currently pursuing EMC compliance
    * hardware should be ready to ship by end of March/April
 
-## Next meeting in 2 weeks (March 8th at 11am EST/8am PT).
+## Next meeting
+March 8th at 11am EST/8am PT
 
 # [2017-01-26]
 
