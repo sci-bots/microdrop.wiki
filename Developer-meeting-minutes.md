@@ -11,7 +11,7 @@
 ## WebRTC video
  * Michal read through documentation on WebRTC, etc.
  * will be trying to get a minimal example working with Raspberry pi camera over the next couple of weeks
- * Michael Connoly found a nice Example Matrix Bot [Raspberry Pi WebRTC video streaming & control hack](http://blog.tadhack.com/2015/05/19/matrix-bot/).
+ * Michael Connoly found a nice example: [Matrix Bot Raspberry Pi WebRTC video streaming & control hack](http://blog.tadhack.com/2015/05/19/matrix-bot/).
 
 ## Toronto update
  * All MicroDrop dependencies are now conda packages
