@@ -1,1 +1,27 @@
-**TODO** Write description of MicroDrop v2.0 device file format.
+**WIP** Write description of MicroDrop v2.0 device file format.
+
+
+-----------------------------------
+
+# MicroDrop v2.0 device specification
+
+Requirement levels in this document are defined according to [International Engineering Task Force RFC 2119][rfc-2119].
+
+A device file **MUST** be a valid [Inkscape][inkscape] [Scalable Vector Graphic file][svg].
+
+A device file **MUST** include **at least** a **layer** named `"Device"`.
+
+The **"Device" layer** of the device file **MAY** include one or more [`svg:path`][path] or [`svg:polygon`][polygon] elements.
+
+The device **MAY** include a **layer** named `"Connections"` containing **ONLY** zero or more [`svg:line`][line] elements.  The two end-points of each [`svg:line`][line] element in the **"Connections"** layer **MUST** overlap two **distinct** [`svg:path`][path] or [`svg:polygon`][polygon] elements in the **"Device"** layer, indicating that the two corresponding elements are *"connected"*.
+
+Two **distinct** [`svg:path`][path] or [`svg:polygon`][polygon] elements in the **"Device"** layer are connected iff it is possible for a droplet to move between the respective electrodes on a fabricated DMF chip.
+
+
+[inkscape]: https://inkscape.org/en/
+[svg]: https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
+[svg-1.1]: https://www.w3.org/TR/2003/REC-SVG11-20030114/
+[rfc-2119]: https://www.ietf.org/rfc/rfc2119.txt
+[path]: https://developer.mozilla.org/en/docs/Web/SVG/Element/path
+[polygon]: https://developer.mozilla.org/en/docs/Web/SVG/Element/polygon
+[line]: https://developer.mozilla.org/en/docs/Web/SVG/Element/line
