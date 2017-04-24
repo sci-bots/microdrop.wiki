@@ -38,26 +38,36 @@ For these users, the following instructions describe the recommended method for 
     conda create -n v1.0 -c wheeler-microfluidics "microdrop>=1.0,<2.0" microdrop-launcher
     ```
 
-7. The above command creates a separate environment for MicroDrop v1.0 and a new set of Windows shortcuts with the suffix `(v1.0)`:
+7. Create a text file named `pinned` in the directory `<conda envs>/v1.0/conda-meta` (e.g., default path will be similar to `C:\Users\<user name>\Miniconda2\envs\v1.0\conda-meta`) with the following contents:
+
+    ```
+    microdrop <2.0,>=1.0
+    ```
+
+    This will ensure that MicroDrop will not be updated beyond the 1.0 major version.  See Conda [**pinning packages** documentation][pinning] for more details.
+
+[pinning]: https://conda.io/docs/faq.html#pinning-packages
+
+8. The above command creates a separate environment for MicroDrop v1.0 and a new set of Windows shortcuts with the suffix `(v1.0)`:
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-v1.0-shortcuts.png)
 
-8. Launch the MicroDrop Profile Manager (v1.0) shortcut:
+9. Launch the MicroDrop Profile Manager (v1.0) shortcut:
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-profile-manager-v1.0-shortcut.png)
 
-9. The Profile Manager should automatically find your **profile** directory (assuming that you copied it to `<Documents>\MicroDrop-v1.0`), but it will ask you to confirm that this is a v1.0 profile directory by clicking on the `Yes` button:
+10. The Profile Manager should automatically find your **profile** directory (assuming that you copied it to `<Documents>\MicroDrop-v1.0`), but it will ask you to confirm that this is a v1.0 profile directory by clicking on the `Yes` button:
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/confirm-microdrop-v1.0-profile.png)
 
-10. Next the Profile Manager will install dependencies for any plugins stored in your **profile** directory. Click `OK` once this is finished:
+11. Next the Profile Manager will install dependencies for any plugins stored in your **profile** directory. Click `OK` once this is finished:
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin-manager-install-dependencies.png)
 
-11. Finally, you can launch Microdrop v1.0 by clicking on the `Launch` button.
+12. Finally, you can launch Microdrop v1.0 by clicking on the `Launch` button.
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-profile-manager-v1.0.png)
 
-12. Once this process has been completed, you can launch the default MicroDrop v1.0 profile using the MicroDrop v1.0 shortcut:
+13. Once this process has been completed, you can launch the default MicroDrop v1.0 profile using the MicroDrop v1.0 shortcut:
 
     ![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-v1.0-shortcut.png)
