@@ -24,7 +24,7 @@ somewhere on your computer. Then from the MicroDrop menu, choose "File/Device/Lo
 
 ## Importing a new DMF device ##
 
-New device designs can be imported into MicroDrop from [svg](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics) files. To convert from dxf to svg, you can use the freely available [Inkscape](http://inkscape.org/). The first time that you start Inkscape, open the menu item "File/Inkscape Preferences...". Then click on "SVG output" and make sure that "Allow relative coordinates" is unchecked and that "Force repeat commands" is checked (as shown in the
+New device designs can be imported into MicroDrop from [svg](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics) files. To convert from dxf to svg, you can use the freely available [Inkscape](http://inkscape.org/). The first time that you start Inkscape, open the menu item "File/Inkscape Preferences...". Then click on "SVG output" and make sure that "Path string format" is set to "Absolute" and that "Force repeat commands" is checked (as shown in the
 image below).
 
 ![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/images/inkscape_prefs.png)
