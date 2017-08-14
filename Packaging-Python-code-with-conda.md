@@ -9,7 +9,6 @@ conda config --add channels wheeler-microfluidics
 ```
 
 ## Show channels 
-
 ```conda config --show-sources```
 
 ## Install a local package in development mode
