@@ -7,6 +7,7 @@ Below are a few common commands that are useful for developing/building conda pa
 ```
 conda config --add channels conda-forge
 conda config --add channels wheeler-microfluidics
+conda config --add channels sci-bots
 ```
 
 ## Show channels 
