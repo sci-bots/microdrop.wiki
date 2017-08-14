@@ -4,18 +4,21 @@ Below are a few common commands that are useful for developing/building conda pa
 
 ## Add channels
 
-```conda config --add channels conda-forge
+```
+conda config --add channels conda-forge
 conda config --add channels wheeler-microfluidics
 ```
 
 ## Show channels 
 
-```conda config --show-sources
+```
+conda config --show-sources
 ```
 
 ## Install a local package in development mode
 
-```conda develop PATH_TO_PACKAGE
+```
+conda develop PATH_TO_PACKAGE
 ```
 
 This works by creating a conda.pth file in site-packages.
