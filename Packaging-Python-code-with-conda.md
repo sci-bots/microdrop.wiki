@@ -2,45 +2,45 @@ Most of the custom conda packages required for MicroDrop are hosted on the [whee
 
 Below are a few common commands that are useful for developing conda packages for MicroDrop.
 
+
+## Add channels
+```conda config --add channels conda-forge
+conda config --add channels wheeler-microfluidics
+```
+
+## Show channels 
+
+```conda config --show-sources```
+
+## Install a local package in development mode
+```conda develop PATH_TO_PACKAGE
+```
+
+This works by creating a conda.pth file in site-packages.
+
+## Install build dependencies
+```conda install constructor conda-build git constructor-git nsis=3.0
+```
+
+## Build a package
+```conda clean --source
+conda build .conda-recipe```
+
+**Note:** built packages are cached in the `%CONDA_PREFIX%\conda-bld\win-32` directory.
+
 ## Install package from local cache
 
 You could use this, e.g., when you want to install a package that you have built using ```conda build .conda-recipe```.
 
 ```conda install --use-local PACKAGE_NAME```
 
-## show channels
-
-```conda config --show-sources```
-
-## add channels
-```conda config --add channels conda-forge
-conda config --add channels wheeler-microfluidics
-```
-
-## install build dependencies:
-```conda install constructor conda-build git constructor-git nsis=3.0
-```
-
-## build a package:
-```conda clean --source
-conda build .conda-recipe```
-
-**Note:** built packages are cached in the `%CONDA_PREFIX%\conda-bld\win-32` directory.
-
-## build the MicroDrop installer (uses ```miniconda-recipe```)
-```paver build_installer
-```
-
-## upload a package:
+## Upload a package
 ```anaconda upload -u wheeler-microfluidics XXX.tar.bz2
 ```
 
 ### Note:
 Need to delete git cache to prevent it being marked as a dev build (conda checks out a new branch if cache exists). Cache is located at: ```%CONDA_PREFIX%\conda-bld\git_cache\C_\Users\ryan\Documents\dev\python```.
 
-## install local package in development mode
-
-```conda develop PATH_TO_PACKAGE
+## Build the MicroDrop installer (uses ```miniconda-recipe```)
+```paver build_installer
 ```
-
-This works by creating a conda.pth file in site-packages.
