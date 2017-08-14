@@ -37,7 +37,8 @@ conda clean --source
 conda build .conda-recipe
 ```
 
-**Note:** built packages are cached in the `%CONDA_PREFIX%\conda-bld\win-32` directory.
+**Note 1**: Built packages are cached in the `%CONDA_PREFIX%\conda-bld\win-32` directory.
+**Note 2**: Running ```git clean --source``` is necessary to delete the git cache and prevent the package from being marked as a dev build (conda checks out a new branch if the cache exists). The cache is located at ```%CONDA_PREFIX%\conda-bld\git_cache\C_\Users\ryan\Documents\dev\python```.
 
 ## Install package from local cache
 
@@ -52,9 +53,6 @@ conda install --use-local PACKAGE_NAME
 ```
 anaconda upload -u wheeler-microfluidics XXX.tar.bz2
 ```
-
-### Note:
-Need to delete git cache to prevent it being marked as a dev build (conda checks out a new branch if cache exists). Cache is located at: ```%CONDA_PREFIX%\conda-bld\git_cache\C_\Users\ryan\Documents\dev\python```.
 
 ## Build the MicroDrop installer (uses ```miniconda-recipe```)
 
