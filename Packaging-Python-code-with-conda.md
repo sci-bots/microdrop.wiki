@@ -33,7 +33,7 @@ conda install constructor conda-build git constructor-git nsis=3.0
 ## Build a package
 
 ```
-conda clean --source
+conda clean --source &
 conda build .conda-recipe
 ```
 
