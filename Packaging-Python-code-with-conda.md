@@ -66,17 +66,22 @@ Specifically, these steps may be followed to configure a local channel:
 
  1. Activate Conda environment (e.g., `activate`).
  2. Change directory into `%CONDA_PREFIX%\pkgs`:
-     cd %CONDA_PREFIX%\pkgs
+
+        cd %CONDA_PREFIX%\pkgs
  3. Index `pkgs` directory as Conda channel:
-     conda index
+     
+        conda index
  4. Create a directory to act as local Conda channel, e.g.:
-     mkdir C:\pkg-cache
+     
+        mkdir C:\pkg-cache
  5. Link `pkgs` directory as `win-32` in new package cache directory:
-     mklink /J C:\pkg-cache\win-32 %CONDA_PREFIX%\pkgs
- 6. Create an empty `noarch` directory in package cache directory (see [here][i5576] for info on why):
-     mkdir C:\pkg-cache\noarch
-     echo {} > C:\pkg-cache\noarch\repodata.json
-     bzip2 -k C:\pkg-cache\noarch\repodata.json
+
+        mklink /J C:\pkg-cache\win-32 %CONDA_PREFIX%\pkgs
+ 6. Create an empty `noarch` directory in package cache directory (see [here][conda-i5576] for info on why):
+
+        mkdir C:\pkg-cache\noarch
+        echo {} > C:\pkg-cache\noarch\repodata.json
+        bzip2 -k C:\pkg-cache\noarch\repodata.json
 
 To build using the local channel, run:
 
