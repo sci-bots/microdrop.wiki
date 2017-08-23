@@ -117,14 +117,19 @@ local Conda environment, can be built using the following steps:
 
         cd %CONDA_PREFIX%\pkgs
  3. Index `pkgs` directory as Conda channel:
-     
+
         conda index
  4. Create a directory to act as local Conda channel, e.g.:
-     
-        mkdir C:\pkg-cache
- 5. Link `pkgs` directory as `win-32` in new package cache directory:
 
-        mklink /J C:\pkg-cache\win-32 %CONDA_PREFIX%\pkgs
+        mkdir C:\pkg-cache
+ 5. Copy `pkgs` directory as `win-32` in new package cache directory:
+
+        xcopy /I C:\pkg-cache\win-32 %CONDA_PREFIX%\pkgs
+
+    **Note** Using `mklink` seems to cause strange `CondaFileNotFoundError`
+    errors when building.  These errors do not seem to occur if the
+    `%CONDA_PREFIX%` is **actually copied** (e.g., using `xcopy ...`) to the
+    new package cache directory.
  6. Create an empty `noarch` directory in package cache directory (see [here][conda-i5576] for info on why):
 
         mkdir C:\pkg-cache\noarch
