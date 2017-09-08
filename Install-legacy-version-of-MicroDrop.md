@@ -38,7 +38,7 @@ For these users, the following instructions describe the recommended method for 
     conda create -n v1.0 -c wheeler-microfluidics "microdrop>=1.0,<2.0" microdrop-launcher
     ```
 
-7. Create a text file named `pinned` in the directory `<conda envs>/v1.0/conda-meta` (e.g., default path will be similar to `C:\Users\<user name>\Miniconda2\envs\v1.0\conda-meta`) with the following contents:
+7. Create a text file named `pinned` in the directory `<conda envs>/v1.0/conda-meta` (e.g., default path will be similar to `C:\Users\<user name>\MicroDrop\envs\v1.0\conda-meta`) with the following contents:
 
     ```
     microdrop <2.0,>=1.0
