@@ -1,7 +1,7 @@
 ## Uninstalling MicroDrop ##
 
  1. **Launch "Add or remove programs"** from the Windows Start menu
-    ![Open Add or remove programs](images/uninstall/01-open-add-remove.png)
+    ![Open Add or remove programs](images/uninstall/01-open-add-remove.png){width: "250px"}
  2. **Find MicroDrop** in list of installed **"Apps & features"**
      - **Note**: MicroDrop may be listed under **"Python 2.7.* (MicroDrop ...)".
 
