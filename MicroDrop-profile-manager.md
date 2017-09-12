@@ -2,8 +2,7 @@
 
 In environments where, for example, multiple users are using the same computer
 to perform MicroDrop experiments, it can be helpful to create separate
-MicroDrop **profiles**.  Each MicroDrop **profile** contains **devices** and
-**plugins**, as well as **experiment logs**.
+MicroDrop **profiles**.  Each MicroDrop **profile** contains **devices**, **configuration settings**, and **experiment logs**.
 
 The **MicroDrop profile manager** provides an interface to manage one or more
 MicroDrop profiles.  Initially, the **default profile path** (i.e.,
