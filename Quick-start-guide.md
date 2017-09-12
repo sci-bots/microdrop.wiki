@@ -25,8 +25,7 @@ The latest MicroDrop release is available [here][latest] (see
 
 For **detailed installation instructions** see the [[Install MicroDrop]] page.
 
-**Note: if you have previously installed MicroDrop, you should [[uninstall
-it|Uninstall MicroDrop]] before installing the latest version.**
+**Note: if you have previously installed MicroDrop, you should [[uninstall it|Uninstall MicroDrop]] before installing the latest version.**
 
 Once the installation has finished, you can **launch MicroDrop from the Windows
 Start Menu or from the Desktop shortcut**.
