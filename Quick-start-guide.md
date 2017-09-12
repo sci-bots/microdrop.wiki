@@ -11,16 +11,23 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+## See also ##
+
+ - [[Install MicroDrop]] (detailed installation instructions)
+ - [[Uninstall MicroDrop]] (uninstall instructions)
+
 ## Installing MicroDrop ##
 
 The latest MicroDrop release is available [here][latest] (see
 [what's new](ChangeLog) in this version).
 
-**Note: if you have previously installed MicroDrop, you should uninstall it
-before installing the latest version.**
+For **detailed installation instructions** see the [[Install MicroDrop]] page.
 
-Once the installation has finished, you can launch MicroDrop from the Windows
-Start Menu or from the Desktop shortcut.
+**Note: if you have previously installed MicroDrop, you should [[uninstall
+it|Uninstall MicroDrop]] before installing the latest version.**
+
+Once the installation has finished, you can **launch MicroDrop from the Windows
+Start Menu or from the Desktop shortcut**.
 
  <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
 
