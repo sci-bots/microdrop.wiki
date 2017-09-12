@@ -4,7 +4,7 @@
  * Display progress dialog during plugin install/uninstall
  * Go to first step when a new experiment is started.
  * Use Conda packages for MicroDrop plugins
-     - **Plugins are no longer loaded installed to/loaded from `MicroDrop`
+     - **Plugins are no longer installed to/loaded from `MicroDrop`
        documents profile directory.**
  * Add protocol JSON import/export
 
