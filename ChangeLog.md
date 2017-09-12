@@ -1,3 +1,13 @@
+## Version 2.12.2
+
+ * Change license to 3-clause BSD
+ * Display progress dialog during plugin install/uninstall
+ * Go to first step when a new experiment is started.
+ * Use Conda packages for MicroDrop plugins
+     - **Plugins are no longer loaded installed to/loaded from `MicroDrop`
+       documents profile directory.**
+ * Add protocol JSON import/export
+
 ## Version 2.0
 
 * Implement Device view as a separate window/plugin
