@@ -2,10 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [See also](#see-also)
 - [Installing MicroDrop](#installing-microdrop)
 - [Shortcuts](#shortcuts)
-- [Installing plugins](#installing-plugins)
-  - [Featured plugins](#featured-plugins)
+- [Plugins](#plugins)
+  - [Included plugins](#included-plugins)
+  - [Enable plugin(s) through MicroDrop GUI](#enable-plugins-through-microdrop-gui)
   - [Install plugins through MicroDrop GUI](#install-plugins-through-microdrop-gui)
 - [User guide](#user-guide)
 
