@@ -1,7 +1,7 @@
 ## Installing MicroDrop ##
 
  1. Download the latest MicroDrop installer release from [GitHub][1]  
- 2. [Uninstall any previously installed version of MicroDrop][uninstall]  
+ 2. [[Uninstall any previously installed version of MicroDrop|Uninstall MicroDrop]]
      - **Note**: By default, every time you launch MicroDrop, it will check for
        updates online.
  3. Launch MicroDrop installer  
