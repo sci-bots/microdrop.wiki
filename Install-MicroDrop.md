@@ -1,3 +1,8 @@
+**See also**:
+
+ - [[Quick start guide]]
+ - [[Uninstall MicroDrop]]
+
 ## Installing MicroDrop ##
 
  1. Download the latest MicroDrop installer release from [GitHub][1]  
