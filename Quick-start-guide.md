@@ -2,23 +2,27 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [See also](#see-also)
-- [Installing MicroDrop](#installing-microdrop)
-- [Shortcuts](#shortcuts)
-- [Plugins](#plugins)
-  - [Included plugins](#included-plugins)
-  - [Enable plugin(s) through MicroDrop GUI](#enable-plugins-through-microdrop-gui)
-  - [Install plugins through MicroDrop GUI](#install-plugins-through-microdrop-gui)
-- [User guide](#user-guide)
+- [Getting up and running](#getting-up-and-running)
+  - [1. Download and install the latest version of MicroDrop.](#1-download-and-install-the-latest-version-of-microdrop)
+  - [See also](#see-also)
+  - [2. Launch **`MicroDrop`** shortcut from Windows Start menu](#2-launch-microdrop-shortcut-from-windows-start-menu)
+  - [3. (optional) Install plugin(s)](#3-optional-install-plugins)
+    - [Included plugins](#included-plugins)
+    - [Enable/disable plugin(s) through MicroDrop GUI](#enabledisable-plugins-through-microdrop-gui)
+    - [Install plugins through MicroDrop GUI](#install-plugins-through-microdrop-gui)
+- [Next steps](#next-steps)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## See also ##
+# Getting up and running #
 
- - [[Install MicroDrop]] (detailed installation instructions)
- - [[Uninstall MicroDrop]] (uninstall instructions)
+**To start using MicroDrop:**
 
-## Installing MicroDrop ##
+ 1. Download and install the latest version of MicroDrop.
+ 2. Launch **`MicroDrop`** shortcut from Windows Start menu.
+ 3. (optional) Install plugin(s)
+
+## 1. Download and install the latest version of MicroDrop. ##
 
 The latest MicroDrop release is available [here][latest] (see
 [what's new](ChangeLog) in this version).
@@ -27,27 +31,33 @@ For **detailed installation instructions** see the [[Install MicroDrop]] page.
 
 **Note: if you have previously installed MicroDrop, you should [[uninstall it|Uninstall MicroDrop]] before installing the latest version.**
 
-Once the installation has finished, you can **launch MicroDrop from the Windows
-Start Menu or from the Desktop shortcut**.
+## See also ##
+
+ - [[Install MicroDrop]] (detailed installation instructions)
+ - [[Uninstall MicroDrop]] (uninstall instructions)
+
+##  2. Launch **`MicroDrop`** shortcut from Windows Start menu ##
+
+After installation, you can **launch MicroDrop** from:
+ - the **Windows Start Menu**; or
+ - the **Desktop shortcut**.
 
  <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
 
-## Shortcuts ##
+The following shortcuts are available in the **Windows Start Menu**:
 
-The following shortcuts are available:
-
- - **Documentation**: Open [online MicroDrop documentation][readthedocs].
- - **GitHub project**: Open MicroDrop [GitHub project page][github].
- - **MicroDrop Profile Manager**: Launch [[MicroDrop profile manager]]
- - **MicroDrop environment prompt**: Launch Windows command prompt with
-   MicroDrop Conda environment activated.
  - **MicroDrop**: Launch MicroDrop if only one **profile** is available
    *(default)*.  Otherwise, launch [[MicroDrop profile Manager]] to select
    **profile** to launch.
      * **Tip**: Right-click on shortcut to **pin** to **taskbar** for easy
        access.
+ - **Documentation**: Open [online MicroDrop documentation][readthedocs].
+ - **GitHub project**: Open MicroDrop [GitHub project page][github].
+ - **MicroDrop Profile Manager**: Launch [[MicroDrop profile manager]]
+ - **MicroDrop environment prompt**: Launch Windows command prompt with
+   MicroDrop Conda environment activated.
 
-## Plugins ##
+##  3. (optional) Install plugin(s) ##
 
 The MicroDrop installer includes several plugins.
 
@@ -83,7 +93,7 @@ The following plugins are included with the MicroDrop installer:
      * Protocol execution is paused until user confirms **OK** to proceed.
      * If user selects `Cancel`, protocol is stopped.
 
-### Enable plugin(s) through MicroDrop GUI ###
+### Enable/disable plugin(s) through MicroDrop GUI ###
 
  1. Select **"File/Manage Plugins..."** from the menu.
  2. Click the **"Enable"** button next to a plugin to enable it.
@@ -105,11 +115,14 @@ next time MicroDrop is launched.**
 
     ![Install MicroDrop plugins][install-plugins]
 
-## User guide ##
+# Next steps #
 
 If you've made it this far, you should have a working MicroDrop installation.
-For further details on how to use the software, please check out the [User
-guide](https://github.com/wheeler-microfluidics/microdrop/wiki/User-guide).
+
+For further details on how to use the software, please check out the [[User guide]].
+
+If you are using a **DropBot model `DB3-120`**, be sure to check out the
+[**DropBot MicroDrop plugin documentation**][dropbot_plugin].
 
 [github]: https://github.com/wheeler-microfluidics/microdrop/
 [readthedocs]: http://microdrop.readthedocs.io/
