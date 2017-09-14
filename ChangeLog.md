@@ -1,3 +1,9 @@
+## Version 2.14
+
+ * See [release notes][v2.14]
+
+[v2.14]: https://github.com/wheeler-microfluidics/microdrop/releases/tag/v2.14
+
 ## Version 2.12.2
 
  * Change license to 3-clause BSD
