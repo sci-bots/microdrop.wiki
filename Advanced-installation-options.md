@@ -36,19 +36,3 @@ To deactivate the MicroDrop `conda` environment, run:
 
 See ["Managing environments"][15] section of Conda documentation for more
 information.
-
-
-### Other Python 2.7 32-bit Windows installation (using `pip`, **not recommended**) ###
-
- 1. Update `pip`:
-
-        pip install -U pip
-
- 2. Install microdrop (find latest version number on [PyPi][3], e.g.,
-    `"2.0.post110.dev156674653"`):
-
-        pip install --find-links http://192.99.4.95/wheels --trusted-host 192.99.4.95 <microdrop version> microdrop-launcher dmf-device-ui
-
-**Note** *`192.99.4.95` is the IP address of the official MicroDrop update
-server where MicroDrop dependencies not available on PyPI are stored as
-wheels*.
