@@ -4,9 +4,9 @@ MicroDrop can be installed using any of the methods below.
 
 ### No existing Python 2.7 32-bit Windows installation **(recommended)** ###
 
-Download installer for latest [MicroDrop 2.0 release][4].
+Download installer for latest [MicroDrop release][https://github.com/wheeler-microfluidics/microdrop/releases].
 
-This installer is a customized distribution of the popular [`Miniconda`][5]
+This installer is a customized distribution of the popular [`Miniconda`](https://conda.io/miniconda.html)
 Python.
 
 
@@ -34,5 +34,5 @@ To deactivate the MicroDrop `conda` environment, run:
 
     deactivate
 
-See ["Managing environments"][15] section of Conda documentation for more
+See ["Managing environments"](https://conda.io/docs/user-guide/tasks/manage-environments.html) section of Conda documentation for more
 information.
