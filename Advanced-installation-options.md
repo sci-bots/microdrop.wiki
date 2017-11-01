@@ -4,7 +4,7 @@ MicroDrop can be installed using any of the methods below.
 
 ### No existing Python 2.7 32-bit Windows installation **(recommended)** ###
 
-Download installer for latest [MicroDrop release][https://github.com/wheeler-microfluidics/microdrop/releases].
+Download installer for latest [MicroDrop release](https://github.com/wheeler-microfluidics/microdrop/releases).
 
 This installer is a customized distribution of the popular [`Miniconda`](https://conda.io/miniconda.html)
 Python.
