@@ -18,7 +18,7 @@
 
 **To start using MicroDrop:**
 
- 1. Download and install the latest version of MicroDrop.
+ 1. Download and install the [latest version of MicroDrop][latest-microdrop].
  2. Launch **`MicroDrop`** shortcut from Windows Start menu.
  3. (optional) Install plugin(s)
 
@@ -136,3 +136,4 @@ If you are using a **DropBot model `DB3-120`**, be sure to check out the
 [metadata_plugin]: https://github.com/wheeler-microfluidics/metadata_plugin
 [step_label_plugin]: https://github.com/wheeler-microfluidics/step_label_plugin
 [user_prompt_plugin]: https://github.com/wheeler-microfluidics/user_prompt_plugin
+[latest-microdrop]: https://github.com/wheeler-microfluidics/microdrop/releases/tag/v2.14
