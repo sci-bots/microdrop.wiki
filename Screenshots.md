@@ -16,19 +16,19 @@ Screenshots
 Main window
 -----------
 
-![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/main window.png)
+![](https://github.com/sci-bots/microdrop/wiki/images/main window.png)
 
 Program options
 ---------------
 
-![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/options.png)
+![](https://github.com/sci-bots/microdrop/wiki/images/options.png)
 
 Device registration
 -------------------
 
-![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/device registration.png)
+![](https://github.com/sci-bots/microdrop/wiki/images/device registration.png)
 
 Plugin manager
 --------------
 
-![](https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugin manager.png)
+![](https://github.com/sci-bots/microdrop/wiki/images/plugin manager.png)
