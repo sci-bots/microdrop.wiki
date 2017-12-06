@@ -16,19 +16,19 @@ Screenshots
 Main window
 -----------
 
-![](https://github.com/sci-bots/microdrop/wiki/images/main window.png)
+![Main window](https://github.com/sci-bots/microdrop/wiki/images/main-window.png)
 
 Program options
 ---------------
 
-![](https://github.com/sci-bots/microdrop/wiki/images/options.png)
+![Options](https://github.com/sci-bots/microdrop/wiki/images/options.png)
 
 Device registration
 -------------------
 
-![](https://github.com/sci-bots/microdrop/wiki/images/device registration.png)
+![Device registration](https://github.com/sci-bots/microdrop/wiki/images/device-registration.png)
 
 Plugin manager
 --------------
 
-![](https://github.com/sci-bots/microdrop/wiki/images/plugin manager.png)
+![Plugin manager](https://github.com/sci-bots/microdrop/wiki/images/plugin-manager.png)
