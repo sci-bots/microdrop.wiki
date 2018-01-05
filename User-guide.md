@@ -55,7 +55,8 @@ Now from the MicroDrop application:
 
 ## Starting an experiment ##
 
-1.  Turn on Amplifier **(make sure that the amplifier is off before you launch MicroDrop, otherwise [you may cause damage to the system](http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/))**.
+1.  Turn on Amplifier (**not applicable for [DropBot `DB3-120` systems][db3]**)
+    * On **DropBot 2 systems** make sure that the **amplifier is off before you launch MicroDrop**, otherwise [you may cause damage to the system](http://microfluidics.utoronto.ca/dropbot/2015/01/14/always-make-sure-that-the-amplifier-is-off-when-you-launch-microdrop/)).
 2.  Insert device with the correct orientation.
 3.  Load your device in MicroDrop.
 4.  Turn on webcam lighting (if applicable).
@@ -81,7 +82,7 @@ Now from the MicroDrop application:
 
 ## Shut Down ##
 
-1.  Turn off Amplifier.
+1.  Turn off Amplifier on **DropBot 2 systems** (**not applicable for [DropBot `DB3-120` systems][db3]**).
 2.  Remove device.
 3.  Close the MicroDrop program.
 
@@ -92,3 +93,5 @@ Now from the MicroDrop application:
 3.  Feedback can be turned on/off for each step by checking/unchecking the "Feedback enabled" button in the list menu.
 4.  Feedback options can be accessed for each step from "Tools/Feedback options".
 5.  With feedback on, the program will run your step until either the feedback parameters have been satisfied (under options) AND the duration that is set for each step have been met. If the maximum number of repeats (under options) is exceeded, the protocol will fail.
+
+[db3]: https://github.com/sci-bots/dropbot-v3/wiki/UserGuide
