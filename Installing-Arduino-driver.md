@@ -2,7 +2,7 @@
 
 Open the "Device Manager" (right click on "My Computer" or "Computer" in the Windows start menu, click on "Properties", and you should be able to access "Device Manager" from the resulting window). It should look something like the following image:
 
-![Device manager](https://github.com/wheeler-microfluidics/microdrop/wiki/images/device%20manager.png)
+![Device manager](https://github.com/wheeler-microfluidics/microdrop/wiki/images/device-manager.png)
 
 1. Right click on the "Arduino Mega 2560" (DropBot) or "Arduino Uno" (OpenDrop) entry and click "Update Driver Software".
 2. Choose "Browse my computer for driver software".
