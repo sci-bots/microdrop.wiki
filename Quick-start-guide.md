@@ -18,7 +18,7 @@
 
 **To start using MicroDrop:**
 
- 1. Download and install the [latest version of MicroDrop][latest-microdrop].
+ 1. Download and install the [latest version of MicroDrop][latest].
  2. Launch **`MicroDrop`** shortcut from Windows Start menu.
  3. (optional) Install plugin(s)
 
@@ -42,7 +42,7 @@ After installation, you can **launch MicroDrop** from:
  - the **Windows Start Menu**; or
  - the **Desktop shortcut**.
 
- <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
+ <img align="right" src="https://github.com/sci-bots/microdrop/wiki/images/microdrop-shortcuts.png" />
 
 The following shortcuts are available in the **Windows Start Menu**:
 
@@ -124,16 +124,15 @@ For further details on how to use the software, please check out the [[User guid
 If you are using a **DropBot model `DB3-120`**, be sure to check out the
 [**DropBot MicroDrop plugin documentation**][dropbot_plugin].
 
-[github]: https://github.com/wheeler-microfluidics/microdrop/
+[github]: https://github.com/sci-bots/microdrop/
 [readthedocs]: http://microdrop.readthedocs.io/
-[install-plugins]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugins-install.gif
-[enable-plugins]: https://github.com/wheeler-microfluidics/microdrop/wiki/images/plugins-enable.gif
-[latest]: https://github.com/wheeler-microfluidics/microdrop/releases/latest
+[install-plugins]: https://github.com/sci-bots/microdrop/wiki/images/plugins-install.gif
+[enable-plugins]: https://github.com/sci-bots/microdrop/wiki/images/plugins-enable.gif
+[latest]: https://github.com/sci-bots/microdrop/releases/latest
 [dropbot]: http://microfluidics.utoronto.ca/dropbot/
-[dmf_device_ui_plugin]: https://github.com/wheeler-microfluidics/dmf_device_ui_plugin
+[dmf_device_ui_plugin]: https://github.com/sci-bots/dmf_device_ui_plugin
 [dropbot_plugin]: https://github.com/sci-bots/microdrop.dropbot-plugin/wiki
-[droplet_planning_plugin]: https://github.com/wheeler-microfluidics/droplet_planning_plugin
-[metadata_plugin]: https://github.com/wheeler-microfluidics/metadata_plugin
-[step_label_plugin]: https://github.com/wheeler-microfluidics/step_label_plugin
-[user_prompt_plugin]: https://github.com/wheeler-microfluidics/user_prompt_plugin
-[latest-microdrop]: https://github.com/wheeler-microfluidics/microdrop/releases/tag/v2.14
+[droplet_planning_plugin]: https://github.com/sci-bots/droplet_planning_plugin
+[metadata_plugin]: https://github.com/sci-bots/metadata_plugin
+[step_label_plugin]: https://github.com/sci-bots/step_label_plugin
+[user_prompt_plugin]: https://github.com/sci-bots/user_prompt_plugin
