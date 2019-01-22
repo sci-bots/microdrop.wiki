@@ -130,9 +130,8 @@ If you are using a **DropBot model `DB3-120`**, be sure to check out the
 [enable-plugins]: https://github.com/sci-bots/microdrop/wiki/images/plugins-enable.gif
 [latest]: https://github.com/sci-bots/microdrop/releases/latest
 [dropbot]: http://microfluidics.utoronto.ca/dropbot/
-[dmf_device_ui_plugin]: https://github.com/sci-bots/dmf_device_ui_plugin
+[dmf_device_ui_plugin]: https://github.com/sci-bots/microdrop.dmf-device-ui-plugin
 [dropbot_plugin]: https://github.com/sci-bots/microdrop.dropbot-plugin/wiki
-[droplet_planning_plugin]: https://github.com/sci-bots/droplet_planning_plugin
-[metadata_plugin]: https://github.com/sci-bots/metadata_plugin
-[step_label_plugin]: https://github.com/sci-bots/step_label_plugin
-[user_prompt_plugin]: https://github.com/sci-bots/user_prompt_plugin
+[droplet_planning_plugin]: https://github.com/sci-bots/microdrop.droplet-planning-plugin
+[step_label_plugin]: https://github.com/sci-bots/microdrop.step-label-plugin
+[user_prompt_plugin]: https://github.com/sci-bots/microdrop.user-prompt-plugin
