@@ -14,7 +14,7 @@
        message][2] because the [installer file is not signed][3].  
        Just click on the **"More info"** link and the **"Run anyway"** button
        to bypass this warning.  
-       ![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/images/smart-screen.png)
+       ![wikilink](https://github.com/sci-bots/microdrop/wiki/images/smart-screen.png)
 
     ![Launch installer](images/install/01-launch-installer.png)
  4. Accept the license agreement  
@@ -47,8 +47,8 @@
 Once the installation has finished, you can **launch MicroDrop from the Windows
 Start Menu or from the Desktop shortcut**.
 
- <img align="right" src="https://github.com/wheeler-microfluidics/microdrop/wiki/images/microdrop-shortcuts.png" />
+ <img align="right" src="https://github.com/sci-bots/microdrop/wiki/images/microdrop-shortcuts.png" />
 
-[1]: https://github.com/wheeler-microfluidics/microdrop/releases/latest
+[1]: https://github.com/sci-bots/microdrop/releases/latest
 [2]: https://en.wikipedia.org/wiki/Microsoft_SmartScreen
 [3]: http://www.davidegrayson.com/signing/#reqs
