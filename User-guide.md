@@ -19,7 +19,7 @@ The first time you plug in the Arduino, Windows will try to find the driver auto
 
 ## Loading a DMF device file ##
 
-To load an example device, download [this file](https://github.com/wheeler-microfluidics/microdrop/wiki/files/device)
+To load an example device, download [this file](https://github.com/sci-bots/microdrop/wiki/files/device)
 somewhere on your computer. Then from the MicroDrop menu, choose "File/Device/Load" and select the "device" file that you just downloaded. Once you've loaded a device for the first time, a copy of it will be stored in the MicroDrop **profile** directory in the "devices" sub-folder (i.e., `<Documents>\MicroDrop\devices`).
 
 ## Importing a new DMF device ##
@@ -29,7 +29,7 @@ somewhere on your computer. Then from the MicroDrop menu, choose "File/Device/Lo
 New device designs can be imported into MicroDrop from [svg](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics) files. To convert from dxf to svg, you can use the freely available [Inkscape](http://inkscape.org/). The first time that you start Inkscape, open the menu item "File/Inkscape Preferences...". Then click on "SVG output" and make sure that "Path string format" is set to "Absolute" and that "Force repeat commands" is checked (as shown in the
 image below).
 
-![wikilink](https://github.com/wheeler-microfluidics/microdrop/wiki/images/inkscape_prefs.png)
+![wikilink](https://github.com/sci-bots/microdrop/wiki/images/inkscape_prefs.png)
 
 Before converting a device mask to an svg file, you should apply some modifications. These can be performed in either AutoCAD or in Inkscape:
 
@@ -50,7 +50,7 @@ Now from the MicroDrop application:
 
 1.  Choose "File/device/import" from the menu and select your svg file.
 2.  Right click any electrode and edit the electrode area (mm2).
-3.  Right click and edit electrode channels according to the [90-pin](https://github.com/wheeler-microfluidics/microdrop/wiki/files/90-pin-map.pdf) or [120-pin](https://github.com/wheeler-microfluidics/microdrop/wiki/files/120-pin-map-v1.1.pdf) mappings. Assigned electrodes will change from red to your chosen color. Note: The number assignments of the 90/120 pin formats are very different
+3.  Right click and edit electrode channels according to the [90-pin](https://github.com/sci-bots/microdrop/wiki/files/90-pin-map.pdf) or [120-pin](https://github.com/sci-bots/microdrop/wiki/files/120-pin-map-v1.1.pdf) mappings. Assigned electrodes will change from red to your chosen color. Note: The number assignments of the 90/120 pin formats are very different
 4.  "File/device/save" your design.
 
 ## Starting an experiment ##
