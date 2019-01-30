@@ -17,6 +17,8 @@ MicroDrop is developed primarily in the [[Python|http://python.org/]] programmin
 
 If you're new to programming in Python, we've compiled a list of [Programming Resources](http://microfluidics.utoronto.ca/trac/dropbot/wiki/ProgrammingResources) that should help get you up to speed quickly.
 
+------------------------------------------------------------------------
+
 # Setting up the MicroDrop development environment
 
 MicroDrop is bundled as a Conda package, with all dependencies managed as Conda dependencies.  The easiest way to set up a development environment is to:
@@ -88,10 +90,13 @@ See the [`sci-bots/microdrop-squirrel` **README**][md-squirrel] for more informa
 [squirrel]: https://github.com/Squirrel/Squirrel.Windows/
 [md-squirrel]: https://github.com/sci-bots/microdrop-squirrel
 
+------------------------------------------------------------------------
 
 # Issue tracker and mailing list
 
 For viewing open tickets and reporting new issues, use the github [issue tracker](https://github.com/wheeler-microfluidics/microdrop/issues). You can also join the [DropBot ​development mailing list](https://groups.google.com/forum/#!forum/dropbot-dev) to report issues or ask questions related to DropBot and/or MicroDrop.
+
+------------------------------------------------------------------------
 
 # Plugin framework
 
