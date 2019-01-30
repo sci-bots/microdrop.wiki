@@ -6,7 +6,6 @@
     * [`sci-bots/microdrop`](#sci-botsmicrodrop)
     * [`sci-bots/microdrop-exe`](#sci-botsmicrodrop-exe)
     * [`sci-bots/microdrop-squirrel`](#sci-botsmicrodrop-squirrel)
-* [Build portable MicroDrop release](#build-portable-microdrop-release)
 * [Issue tracker and mailing list](#issue-tracker-and-mailing-list)
 * [Plugin framework](#plugin-framework)
 
@@ -89,7 +88,6 @@ See the [`sci-bots/microdrop-squirrel` **README**][md-squirrel] for more informa
 [squirrel]: https://github.com/Squirrel/Squirrel.Windows/
 [md-squirrel]: https://github.com/sci-bots/microdrop-squirrel
 
-# Build portable MicroDrop release
 
 # Issue tracker and mailing list
 
