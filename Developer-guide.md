@@ -89,6 +89,7 @@ See the [`sci-bots/microdrop-squirrel` **README**][md-squirrel] for more informa
 [mde-releases]: https://github.com/sci-bots/microdrop-exe/releases
 [squirrel]: https://github.com/Squirrel/Squirrel.Windows/
 [md-squirrel]: https://github.com/sci-bots/microdrop-squirrel
+[py2exe]: http://www.py2exe.org/
 
 ------------------------------------------------------------------------
 
