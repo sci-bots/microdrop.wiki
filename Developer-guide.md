@@ -52,11 +52,15 @@ MicroDrop is bundled as a Conda package, with all dependencies managed as Conda 
 [md-exe]: https://github.com/sci-bots/microdrop-exe#build
 [md-exe-build]: https://github.com/sci-bots/microdrop-exe#build
 
+------------------------------------------------------------------------
+
 # MicroDrop executable releases
 
 We use a three stage toolchain to go from a MicroDrop development environment to an auto-updating installer/application:
 
 [![](http://www.plantuml.com/plantuml/png/bOx1QiCm44Jl_WhzWADx32NGNWk17aCEQtcnHQLTLRigwTzNgWaO6afzMsPsPjv95BAM6BhZvRAe9ZbQEtjTodXm7Aqutu-iOgDtcQVCoVoMhbTp_jA5oJupJM0Ik7UOSUZw9_FQdbvQRlMGFdrcYaWw_7kpnnkQntBTLkRmixMZpMOC289YpfmLne0RqkgxiehhMrtP0IiVnUSQD7zuZx7lWTQy2TrPxHjgIGUyRM6XAFSbJQ2UPWCf1U_gpMGzYK88c1kzAAUXEo5D9OPl)](http://www.plantuml.com/plantuml/uml/bOx1QiCm44Jl_WhzWADx32NGNWk17aCEQtcnHQLTLRigwTzNgWaO6afzMsPsPjv95BAM6BhZvRAe9ZbQEtjTodXm7Aqutu-iOgDtcQVCoVoMhbTp_jA5oJupJM0Ik7UOSUZw9_FQdbvQRlMGFdrcYaWw_7kpnnkQntBTLkRmixMZpMOC289YpfmLne0RqkgxiehhMrtP0IiVnUSQD7zuZx7lWTQy2TrPxHjgIGUyRM6XAFSbJQ2UPWCf1U_gpMGzYK88c1kzAAUXEo5D9OPl)
+
+Each of the following three sections describes one of the stages in the MicroDrop application release toolchain.
 
 ## `sci-bots/microdrop`
 
