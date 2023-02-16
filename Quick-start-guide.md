@@ -18,14 +18,14 @@
 
 **To start using MicroDrop:**
 
- 1. Download and install the [latest version of MicroDrop](https://drive.google.com/file/d/1nE3YmDtVpdW2OlJynZsfa_iA0QfB6QBT/view?usp=sharing).
+ 1. Download and install the [latest version of MicroDrop][latest]. You may get a warning that "Google Drive has detected issues with your download". This is normal and you can safely click "Download anyway". 
  2. Launch **`MicroDrop`** shortcut from Windows Start menu.
  3. (optional) Install plugin(s)
 
 ## 1. Download and install the latest version of MicroDrop. ##
 
-The latest MicroDrop release is available [here](https://drive.google.com/file/d/1nE3YmDtVpdW2OlJynZsfa_iA0QfB6QBT/view?usp=sharing) (see
-[what's new](ChangeLog) in this version).
+The latest MicroDrop release is available [here][latest] (see
+[what's new](ChangeLog) in this version). You may get a warning that "Google Drive has detected issues with your download". This is normal and you can safely click "Download anyway".
 
 For **detailed installation instructions** see the [[Install MicroDrop]] page.
 
@@ -128,7 +128,7 @@ If you are using a **DropBot model `DB3-120`**, be sure to check out the
 [readthedocs]: http://microdrop.readthedocs.io/
 [install-plugins]: https://github.com/sci-bots/microdrop/wiki/images/plugins-install.gif
 [enable-plugins]: https://github.com/sci-bots/microdrop/wiki/images/plugins-enable.gif
-[latest]: https://github.com/sci-bots/microdrop/releases/latest
+[latest]: https://drive.google.com/file/d/1nE3YmDtVpdW2OlJynZsfa_iA0QfB6QBT/view?usp=sharing
 [dropbot]: http://microfluidics.utoronto.ca/dropbot/
 [dmf_device_ui_plugin]: https://github.com/sci-bots/microdrop.dmf-device-ui-plugin
 [dropbot_plugin]: https://github.com/sci-bots/microdrop.dropbot-plugin/wiki
