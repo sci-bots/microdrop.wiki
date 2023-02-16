@@ -27,13 +27,11 @@
 The latest MicroDrop release is available [here][latest] (see
 [what's new](ChangeLog) in this version). You may get a warning that "Google Drive has detected issues with your download". This is normal and you can safely click "Download anyway".
 
-For **detailed installation instructions** see the [[Install MicroDrop]] page.
 
 **Note: if you have previously installed MicroDrop, you should [[uninstall it|Uninstall MicroDrop]] before installing the latest version.**
 
 ## See also ##
 
- - [[Install MicroDrop]] (detailed installation instructions)
  - [[Uninstall MicroDrop]] (uninstall instructions)
 
 ##  2. Launch **`MicroDrop`** shortcut from Windows Start menu ##
