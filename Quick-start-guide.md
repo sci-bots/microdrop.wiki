@@ -18,13 +18,13 @@
 
 **To start using MicroDrop:**
 
- 1. Download and install the [latest version of MicroDrop][latest].
+ 1. Download and install the [latest version of MicroDrop](https://drive.google.com/file/d/1nE3YmDtVpdW2OlJynZsfa_iA0QfB6QBT/view?usp=sharing).
  2. Launch **`MicroDrop`** shortcut from Windows Start menu.
  3. (optional) Install plugin(s)
 
 ## 1. Download and install the latest version of MicroDrop. ##
 
-The latest MicroDrop release is available [here][latest] (see
+The latest MicroDrop release is available [here](https://drive.google.com/file/d/1nE3YmDtVpdW2OlJynZsfa_iA0QfB6QBT/view?usp=sharing) (see
 [what's new](ChangeLog) in this version).
 
 For **detailed installation instructions** see the [[Install MicroDrop]] page.
