@@ -1,3 +1,5 @@
+## Most recent versions of MicroDrop (>2.19) no longer use this installer style and everything is now automatically done by the installer found [here][1] ##
+
 **See also**:
 
  - [[Quick start guide]]
@@ -49,6 +51,6 @@ Start Menu or from the Desktop shortcut**.
 
  <img align="right" src="https://github.com/sci-bots/microdrop/wiki/images/microdrop-shortcuts.png" />
 
-[1]: https://github.com/sci-bots/microdrop/releases/latest
+[1]: https://drive.google.com/file/d/1nE3YmDtVpdW2OlJynZsfa_iA0QfB6QBT/view?usp=sharing
 [2]: https://en.wikipedia.org/wiki/Microsoft_SmartScreen
 [3]: http://www.davidegrayson.com/signing/#reqs
