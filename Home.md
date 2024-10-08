@@ -34,13 +34,6 @@ If you're having problems, see the **[Troubleshooting guide][troubleshooting]**
 and check the [issue tracker][issues] for any known issues or to report new
 ones.
 
-## Mailing lists
-
-Sign up for the [DropBot ​development mailing list][mailing-list] to
-report issues or ask questions related to DropBot and/or MicroDrop. For
-announcements concerning future releases/updates, join the [announcement
-list][announcements].
-
 ## Credits ##
 
 Ryan Fobel <ryan@fobel.net>  
@@ -56,8 +49,7 @@ Christian Fobel <christian@fobel.net>
 [user-guide]: https://github.com/sci-bots/microdrop/wiki/User-Guide
 [troubleshooting]: https://github.com/sci-bots/microdrop/wiki/Troubleshooting-Guide
 [issues]: https://github.com/sci-bots/microdrop/issues
-[mailing-list]: https://groups.google.com/forum/#!forum/dropbot-dev
-[announcements]: https://groups.google.com/forum/#!forum/dropbot-announce
+
 [0]: http://microfluidics.utoronto.ca/dropbot
 [1]: https://github.com/sci-bots/microdrop/blob/master/LICENSE.md
 [2]: https://github.com/sci-bots/microdrop/wiki/Developer-Guide
