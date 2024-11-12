@@ -1,4 +1,4 @@
-## Most recent versions of MicroDrop (>2.19) no longer use this installer style and everything is now automatically done by the installer found [here][1] ##
+## The latest versions of MicroDrop (2.19 and above) no longer require this installation style. The installer now handles everything automatically and can be found [here][1]. ##
 
 **See also**:
 
