@@ -51,6 +51,6 @@ Start Menu or from the Desktop shortcut**.
 
  <img align="right" src="https://github.com/sci-bots/microdrop/wiki/images/microdrop-shortcuts.png" />
 
-[1]: https://github.com/sci-bots/microdrop-exe/releases/tag/v3.1.2
+[1]: https://github.com/sci-bots/microdrop-exe/releases/tag/v3.1.3
 [2]: https://en.wikipedia.org/wiki/Microsoft_SmartScreen
 [3]: http://www.davidegrayson.com/signing/#reqs
